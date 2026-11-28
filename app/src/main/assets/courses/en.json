@@ -1,0 +1,2504 @@
+{
+ "name": "Angielski",
+ "locale": "en-GB",
+ "cards": [
+  {
+   "id": "en-pv-01",
+   "pl": "odwołać, np. spotkanie",
+   "target": "to call off",
+   "example": "They called off the meeting at the last minute.",
+   "examplePl": "Odwołali spotkanie w ostatniej chwili.",
+   "level": "B2"
+  },
+  {
+   "id": "en-biz-01",
+   "pl": "porządek obrad",
+   "target": "an agenda",
+   "example": "Let's stick to the agenda.",
+   "examplePl": "Trzymajmy się porządku obrad.",
+   "level": "B2"
+  },
+  {
+   "id": "en-neg-01",
+   "pl": "przetarg",
+   "target": "a tender",
+   "example": "We won the tender.",
+   "examplePl": "Wygraliśmy przetarg.",
+   "level": "C1"
+  },
+  {
+   "id": "en-ops-01",
+   "pl": "flota",
+   "target": "a fleet",
+   "example": "Our fleet consists of sixty vehicles.",
+   "examplePl": "Nasza flota liczy sześćdziesiąt pojazdów.",
+   "level": "B2"
+  },
+  {
+   "id": "en-vrb-01",
+   "pl": "osiągnąć",
+   "target": "to achieve",
+   "example": "We achieved our target.",
+   "examplePl": "Osiągnęliśmy cel.",
+   "level": "C1"
+  },
+  {
+   "id": "en-adj-01",
+   "pl": "niezawodny",
+   "target": "reliable",
+   "example": "We need a reliable supplier.",
+   "examplePl": "Potrzebujemy niezawodnego dostawcy.",
+   "level": "C1"
+  },
+  {
+   "id": "en-lnk-01",
+   "pl": "jednakże",
+   "target": "however",
+   "example": "However, the costs are high.",
+   "examplePl": "Jednakże koszty są wysokie.",
+   "level": "B2"
+  },
+  {
+   "id": "en-idi-01",
+   "pl": "w ostatniej chwili",
+   "target": "at the last minute",
+   "example": "They changed the plan at the last minute.",
+   "examplePl": "Zmienili plan w ostatniej chwili.",
+   "level": "C1"
+  },
+  {
+   "id": "en-pv-02",
+   "pl": "odkładać na później",
+   "target": "to put off",
+   "example": "Don't put off the inspection any longer.",
+   "examplePl": "Nie odkładaj już dłużej przeglądu.",
+   "level": "B2"
+  },
+  {
+   "id": "en-biz-02",
+   "pl": "protokół ze spotkania",
+   "target": "the minutes",
+   "example": "Who's taking the minutes?",
+   "examplePl": "Kto prowadzi protokół?",
+   "level": "B2"
+  },
+  {
+   "id": "en-neg-02",
+   "pl": "złożyć ofertę w przetargu",
+   "target": "to submit a bid",
+   "example": "We submitted our bid on Monday.",
+   "examplePl": "Złożyliśmy ofertę w poniedziałek.",
+   "level": "C1"
+  },
+  {
+   "id": "en-ops-02",
+   "pl": "przegląd techniczny",
+   "target": "a vehicle inspection",
+   "example": "The truck failed its inspection.",
+   "examplePl": "Ciężarówka nie przeszła przeglądu.",
+   "level": "B2"
+  },
+  {
+   "id": "en-vrb-02",
+   "pl": "ograniczyć ryzyko, złagodzić",
+   "target": "to mitigate",
+   "example": "How can we mitigate the risk?",
+   "examplePl": "Jak możemy ograniczyć ryzyko?",
+   "level": "C1"
+  },
+  {
+   "id": "en-adj-02",
+   "pl": "opłacalny",
+   "target": "cost-effective",
+   "example": "It's the most cost-effective option.",
+   "examplePl": "To najbardziej opłacalna opcja.",
+   "level": "C1"
+  },
+  {
+   "id": "en-lnk-02",
+   "pl": "ponadto",
+   "target": "moreover",
+   "example": "Moreover, the new trucks are quieter.",
+   "examplePl": "Ponadto nowe ciężarówki są cichsze.",
+   "level": "B2"
+  },
+  {
+   "id": "en-idi-02",
+   "pl": "wyjść na jaw",
+   "target": "to come to light",
+   "example": "New facts came to light.",
+   "examplePl": "Wyszły na jaw nowe fakty.",
+   "level": "C1"
+  },
+  {
+   "id": "en-pv-03",
+   "pl": "zająć się czymś",
+   "target": "to deal with",
+   "example": "Who is going to deal with this complaint?",
+   "examplePl": "Kto zajmie się tą skargą?",
+   "level": "B2"
+  },
+  {
+   "id": "en-biz-03",
+   "pl": "zadania do wykonania po spotkaniu",
+   "target": "action items",
+   "example": "Let's go over the action items.",
+   "examplePl": "Przejdźmy przez zadania do wykonania.",
+   "level": "B2"
+  },
+  {
+   "id": "en-neg-03",
+   "pl": "zamówienia publiczne",
+   "target": "public procurement",
+   "example": "Public procurement rules are very strict.",
+   "examplePl": "Zasady zamówień publicznych są bardzo rygorystyczne.",
+   "level": "C1"
+  },
+  {
+   "id": "en-ops-03",
+   "pl": "konserwacja zapobiegawcza",
+   "target": "preventive maintenance",
+   "example": "Preventive maintenance saves money.",
+   "examplePl": "Konserwacja zapobiegawcza oszczędza pieniądze.",
+   "level": "B2"
+  },
+  {
+   "id": "en-vrb-03",
+   "pl": "ułatwiać",
+   "target": "to facilitate",
+   "example": "The new app facilitates communication.",
+   "examplePl": "Nowa aplikacja ułatwia komunikację.",
+   "level": "C1"
+  },
+  {
+   "id": "en-adj-03",
+   "pl": "zrównoważony, ekologiczny",
+   "target": "sustainable",
+   "example": "We want a more sustainable fleet.",
+   "examplePl": "Chcemy bardziej ekologicznej floty.",
+   "level": "C1"
+  },
+  {
+   "id": "en-lnk-03",
+   "pl": "mimo że",
+   "target": "although",
+   "example": "Although it was late, we finished the job.",
+   "examplePl": "Mimo że było późno, skończyliśmy pracę.",
+   "level": "B2"
+  },
+  {
+   "id": "en-idi-03",
+   "pl": "lepiej dmuchać na zimne",
+   "target": "better safe than sorry",
+   "example": "Take a spare tyre, better safe than sorry.",
+   "examplePl": "Weź zapasowe koło, lepiej dmuchać na zimne.",
+   "level": "C1"
+  },
+  {
+   "id": "en-pv-04",
+   "pl": "przejąć obowiązki",
+   "target": "to take over",
+   "example": "Mark will take over the night shift.",
+   "examplePl": "Marek przejmie nocną zmianę.",
+   "level": "B2"
+  },
+  {
+   "id": "en-biz-04",
+   "pl": "interesariusz",
+   "target": "a stakeholder",
+   "example": "We need to keep all stakeholders informed.",
+   "examplePl": "Musimy informować wszystkich interesariuszy.",
+   "level": "B2"
+  },
+  {
+   "id": "en-neg-04",
+   "pl": "dostawca",
+   "target": "a supplier",
+   "example": "We're looking for a new supplier.",
+   "examplePl": "Szukamy nowego dostawcy.",
+   "level": "C1"
+  },
+  {
+   "id": "en-ops-04",
+   "pl": "przestój",
+   "target": "downtime",
+   "example": "Unplanned downtime costs us a lot.",
+   "examplePl": "Nieplanowane przestoje sporo nas kosztują.",
+   "level": "B2"
+  },
+  {
+   "id": "en-vrb-04",
+   "pl": "zapewnić, dopilnować",
+   "target": "to ensure",
+   "example": "Please ensure the gate is locked.",
+   "examplePl": "Proszę dopilnować, żeby brama była zamknięta.",
+   "level": "C1"
+  },
+  {
+   "id": "en-adj-04",
+   "pl": "kluczowy",
+   "target": "crucial",
+   "example": "Timing is crucial.",
+   "examplePl": "Kluczowy jest czas.",
+   "level": "C1"
+  },
+  {
+   "id": "en-lnk-04",
+   "pl": "mimo czegoś",
+   "target": "despite",
+   "example": "Despite the snow, all routes were completed.",
+   "examplePl": "Mimo śniegu wszystkie trasy zostały zrealizowane.",
+   "level": "B2"
+  },
+  {
+   "id": "en-idi-04",
+   "pl": "mieć na oku",
+   "target": "to keep an eye on",
+   "example": "Keep an eye on fuel costs.",
+   "examplePl": "Miej na oku koszty paliwa.",
+   "level": "C1"
+  },
+  {
+   "id": "en-pv-05",
+   "pl": "wymyślić rozwiązanie",
+   "target": "to come up with",
+   "example": "We need to come up with a better route.",
+   "examplePl": "Musimy wymyślić lepszą trasę.",
+   "level": "B2"
+  },
+  {
+   "id": "en-biz-05",
+   "pl": "traktować priorytetowo",
+   "target": "to prioritise",
+   "example": "We have to prioritise safety.",
+   "examplePl": "Musimy traktować bezpieczeństwo priorytetowo.",
+   "level": "B2"
+  },
+  {
+   "id": "en-neg-05",
+   "pl": "wycena, oferta cenowa",
+   "target": "a quote",
+   "example": "Could you send us a quote?",
+   "examplePl": "Czy mogą nam państwo przesłać wycenę?",
+   "level": "C1"
+  },
+  {
+   "id": "en-ops-05",
+   "pl": "zużycie paliwa",
+   "target": "fuel consumption",
+   "example": "Fuel consumption went up in winter.",
+   "examplePl": "Zimą zużycie paliwa wzrosło.",
+   "level": "B2"
+  },
+  {
+   "id": "en-vrb-05",
+   "pl": "uzasadnić",
+   "target": "to justify",
+   "example": "Can you justify the cost?",
+   "examplePl": "Czy możesz uzasadnić ten koszt?",
+   "level": "C1"
+  },
+  {
+   "id": "en-adj-05",
+   "pl": "nieunikniony",
+   "target": "inevitable",
+   "example": "Some delays are inevitable.",
+   "examplePl": "Pewne opóźnienia są nieuniknione.",
+   "level": "C1"
+  },
+  {
+   "id": "en-lnk-05",
+   "pl": "w konsekwencji",
+   "target": "consequently",
+   "example": "Consequently, we had to change the plan.",
+   "examplePl": "W konsekwencji musieliśmy zmienić plan.",
+   "level": "B2"
+  },
+  {
+   "id": "en-idi-05",
+   "pl": "iść na skróty, oszczędzać na jakości",
+   "target": "to cut corners",
+   "example": "We can't cut corners on safety.",
+   "examplePl": "Nie możemy iść na skróty w kwestii bezpieczeństwa.",
+   "level": "C1"
+  },
+  {
+   "id": "en-pv-06",
+   "pl": "przyjrzeć się sprawie",
+   "target": "to look into",
+   "example": "I'll look into the problem tomorrow.",
+   "examplePl": "Przyjrzę się temu problemowi jutro.",
+   "level": "B2"
+  },
+  {
+   "id": "en-biz-06",
+   "pl": "delegować",
+   "target": "to delegate",
+   "example": "A good manager knows how to delegate.",
+   "examplePl": "Dobry kierownik umie delegować zadania.",
+   "level": "B2"
+  },
+  {
+   "id": "en-neg-06",
+   "pl": "warunki płatności",
+   "target": "payment terms",
+   "example": "Our payment terms are thirty days.",
+   "examplePl": "Nasze warunki płatności to trzydzieści dni.",
+   "level": "C1"
+  },
+  {
+   "id": "en-ops-06",
+   "pl": "przebieg",
+   "target": "mileage",
+   "example": "This van has very high mileage.",
+   "examplePl": "Ten bus ma bardzo duży przebieg.",
+   "level": "B2"
+  },
+  {
+   "id": "en-vrb-06",
+   "pl": "ocenić",
+   "target": "to assess",
+   "example": "We need to assess the damage.",
+   "examplePl": "Musimy ocenić szkody.",
+   "level": "C1"
+  },
+  {
+   "id": "en-adj-06",
+   "pl": "znaczący",
+   "target": "significant",
+   "example": "There was a significant increase in costs.",
+   "examplePl": "Nastąpił znaczący wzrost kosztów.",
+   "level": "C1"
+  },
+  {
+   "id": "en-lnk-06",
+   "pl": "natomiast, podczas gdy",
+   "target": "whereas",
+   "example": "Paper is collected weekly, whereas glass is collected monthly.",
+   "examplePl": "Papier odbiera się co tydzień, natomiast szkło co miesiąc.",
+   "level": "B2"
+  },
+  {
+   "id": "en-idi-06",
+   "pl": "to oczywiste, nie trzeba mówić",
+   "target": "it goes without saying",
+   "example": "It goes without saying that safety comes first.",
+   "examplePl": "Oczywiste jest, że bezpieczeństwo jest najważniejsze.",
+   "level": "C1"
+  },
+  {
+   "id": "en-pv-07",
+   "pl": "poruszyć temat",
+   "target": "to bring up",
+   "example": "She brought up the budget at the meeting.",
+   "examplePl": "Poruszyła temat budżetu na spotkaniu.",
+   "level": "B2"
+  },
+  {
+   "id": "en-biz-07",
+   "pl": "odpowiedzialny, rozliczany z czegoś",
+   "target": "accountable",
+   "example": "Who is accountable for this?",
+   "examplePl": "Kto za to odpowiada?",
+   "level": "B2"
+  },
+  {
+   "id": "en-neg-07",
+   "pl": "kara umowna",
+   "target": "a contractual penalty",
+   "example": "The contract includes a penalty for delays.",
+   "examplePl": "Umowa przewiduje karę za opóźnienia.",
+   "level": "C1"
+  },
+  {
+   "id": "en-ops-07",
+   "pl": "części zamienne",
+   "target": "spare parts",
+   "example": "We're still waiting for spare parts.",
+   "examplePl": "Wciąż czekamy na części zamienne.",
+   "level": "B2"
+  },
+  {
+   "id": "en-vrb-07",
+   "pl": "nie docenić",
+   "target": "to underestimate",
+   "example": "Never underestimate the weather.",
+   "examplePl": "Nigdy nie lekceważ pogody.",
+   "level": "C1"
+  },
+  {
+   "id": "en-adj-07",
+   "pl": "odpowiedni",
+   "target": "suitable",
+   "example": "This truck isn't suitable for narrow streets.",
+   "examplePl": "Ta ciężarówka nie nadaje się na wąskie ulice.",
+   "level": "C1"
+  },
+  {
+   "id": "en-lnk-07",
+   "pl": "pod warunkiem że",
+   "target": "provided that",
+   "example": "We'll finish on Friday, provided that the weather is fine.",
+   "examplePl": "Skończymy w piątek, pod warunkiem że pogoda dopisze.",
+   "level": "B2"
+  },
+  {
+   "id": "en-idi-07",
+   "pl": "mieć dość czegoś",
+   "target": "to be fed up with",
+   "example": "I'm fed up with these excuses.",
+   "examplePl": "Mam dość tych wymówek.",
+   "level": "C1"
+  },
+  {
+   "id": "en-pv-08",
+   "pl": "wycofać się z umowy",
+   "target": "to back out of",
+   "example": "The supplier backed out of the deal.",
+   "examplePl": "Dostawca wycofał się z umowy.",
+   "level": "B2"
+  },
+  {
+   "id": "en-biz-08",
+   "pl": "kamień milowy, etap",
+   "target": "a milestone",
+   "example": "We've reached an important milestone.",
+   "examplePl": "Osiągnęliśmy ważny etap.",
+   "level": "B2"
+  },
+  {
+   "id": "en-neg-08",
+   "pl": "aneks do umowy",
+   "target": "an amendment to the contract",
+   "example": "We need to sign an amendment to the contract.",
+   "examplePl": "Musimy podpisać aneks do umowy.",
+   "level": "C1"
+  },
+  {
+   "id": "en-ops-08",
+   "pl": "awaria",
+   "target": "a breakdown",
+   "example": "We had three breakdowns this week.",
+   "examplePl": "W tym tygodniu mieliśmy trzy awarie.",
+   "level": "B2"
+  },
+  {
+   "id": "en-vrb-08",
+   "pl": "przekroczyć",
+   "target": "to exceed",
+   "example": "Costs exceeded our expectations.",
+   "examplePl": "Koszty przekroczyły nasze oczekiwania.",
+   "level": "C1"
+  },
+  {
+   "id": "en-adj-08",
+   "pl": "wymagający",
+   "target": "demanding",
+   "example": "It's a demanding job.",
+   "examplePl": "To wymagająca praca.",
+   "level": "C1"
+  },
+  {
+   "id": "en-lnk-08",
+   "pl": "chyba że",
+   "target": "unless",
+   "example": "We'll go ahead unless you object.",
+   "examplePl": "Ruszamy, chyba że masz coś przeciwko.",
+   "level": "B2"
+  },
+  {
+   "id": "en-idi-08",
+   "pl": "być w trudnym położeniu",
+   "target": "to be in a tight spot",
+   "example": "We're in a tight spot without that truck.",
+   "examplePl": "Bez tej ciężarówki jesteśmy w trudnym położeniu.",
+   "level": "C1"
+  },
+  {
+   "id": "en-pv-09",
+   "pl": "sprowadzać się do",
+   "target": "to boil down to",
+   "example": "It all boils down to money.",
+   "examplePl": "Wszystko sprowadza się do pieniędzy.",
+   "level": "B2"
+  },
+  {
+   "id": "en-biz-09",
+   "pl": "wąskie gardło",
+   "target": "a bottleneck",
+   "example": "The weighbridge is our main bottleneck.",
+   "examplePl": "Waga samochodowa to nasze główne wąskie gardło.",
+   "level": "B2"
+  },
+  {
+   "id": "en-neg-09",
+   "pl": "wiążący prawnie",
+   "target": "legally binding",
+   "example": "This agreement is legally binding.",
+   "examplePl": "To porozumienie jest prawnie wiążące.",
+   "level": "C1"
+  },
+  {
+   "id": "en-ops-09",
+   "pl": "trasa",
+   "target": "a route",
+   "example": "The new route saves twenty minutes.",
+   "examplePl": "Nowa trasa oszczędza dwadzieścia minut.",
+   "level": "B2"
+  },
+  {
+   "id": "en-vrb-09",
+   "pl": "zaniedbać",
+   "target": "to neglect",
+   "example": "The site has been neglected for years.",
+   "examplePl": "Teren był zaniedbany od lat.",
+   "level": "C1"
+  },
+  {
+   "id": "en-adj-09",
+   "pl": "nadmierny",
+   "target": "excessive",
+   "example": "Excessive idling wastes fuel.",
+   "examplePl": "Nadmierna praca na biegu jałowym marnuje paliwo.",
+   "level": "C1"
+  },
+  {
+   "id": "en-lnk-09",
+   "pl": "jeśli chodzi o",
+   "target": "as for",
+   "example": "As for the budget, it's still under review.",
+   "examplePl": "Jeśli chodzi o budżet, wciąż jest analizowany.",
+   "level": "B2"
+  },
+  {
+   "id": "en-idi-09",
+   "pl": "trafić w sedno",
+   "target": "to hit the nail on the head",
+   "example": "You've hit the nail on the head.",
+   "examplePl": "Trafiłeś w sedno.",
+   "level": "C1"
+  },
+  {
+   "id": "en-pv-10",
+   "pl": "przeprowadzić, zrealizować",
+   "target": "to carry out",
+   "example": "We carried out a full inspection.",
+   "examplePl": "Przeprowadziliśmy pełną kontrolę.",
+   "level": "B2"
+  },
+  {
+   "id": "en-biz-10",
+   "pl": "obciążenie pracą",
+   "target": "a workload",
+   "example": "My workload has doubled.",
+   "examplePl": "Moje obciążenie pracą się podwoiło.",
+   "level": "B2"
+  },
+  {
+   "id": "en-neg-10",
+   "pl": "zgodność z przepisami",
+   "target": "compliance",
+   "example": "Compliance with environmental law is essential.",
+   "examplePl": "Zgodność z prawem ochrony środowiska jest kluczowa.",
+   "level": "C1"
+  },
+  {
+   "id": "en-ops-10",
+   "pl": "harmonogram odbioru",
+   "target": "a collection schedule",
+   "example": "The collection schedule changes in January.",
+   "examplePl": "Harmonogram odbioru zmienia się w styczniu.",
+   "level": "B2"
+  },
+  {
+   "id": "en-vrb-10",
+   "pl": "przekazać wyżej, eskalować",
+   "target": "to escalate",
+   "example": "I'll escalate this to management.",
+   "examplePl": "Przekażę to kierownictwu.",
+   "level": "C1"
+  },
+  {
+   "id": "en-adj-10",
+   "pl": "przestarzały",
+   "target": "outdated",
+   "example": "Our software is outdated.",
+   "examplePl": "Nasze oprogramowanie jest przestarzałe.",
+   "level": "C1"
+  },
+  {
+   "id": "en-lnk-10",
+   "pl": "z powodu",
+   "target": "due to",
+   "example": "Due to roadworks, the route has changed.",
+   "examplePl": "Z powodu robót drogowych trasa się zmieniła.",
+   "level": "B2"
+  },
+  {
+   "id": "en-idi-10",
+   "pl": "zacząć od zera",
+   "target": "to start from scratch",
+   "example": "We had to start from scratch.",
+   "examplePl": "Musieliśmy zacząć od zera.",
+   "level": "C1"
+  },
+  {
+   "id": "en-pv-11",
+   "pl": "dotrzymać obietnicy, doprowadzić do końca",
+   "target": "to follow through on",
+   "example": "He never follows through on his promises.",
+   "examplePl": "On nigdy nie dotrzymuje obietnic.",
+   "level": "B2"
+  },
+  {
+   "id": "en-biz-11",
+   "pl": "zwiększyć skalę",
+   "target": "to scale up",
+   "example": "We plan to scale up the service.",
+   "examplePl": "Planujemy rozszerzyć usługę.",
+   "level": "B2"
+  },
+  {
+   "id": "en-neg-11",
+   "pl": "przewaga negocjacyjna",
+   "target": "leverage",
+   "example": "We don't have much leverage.",
+   "examplePl": "Nie mamy dużej przewagi negocjacyjnej.",
+   "level": "C1"
+  },
+  {
+   "id": "en-ops-11",
+   "pl": "odpady zmieszane",
+   "target": "residual waste",
+   "example": "Residual waste is collected every week.",
+   "examplePl": "Odpady zmieszane odbierane są co tydzień.",
+   "level": "B2"
+  },
+  {
+   "id": "en-vrb-11",
+   "pl": "podważać",
+   "target": "to undermine",
+   "example": "This undermines our credibility.",
+   "examplePl": "To podważa naszą wiarygodność.",
+   "level": "C1"
+  },
+  {
+   "id": "en-adj-11",
+   "pl": "obowiązkowy",
+   "target": "mandatory",
+   "example": "The training is mandatory.",
+   "examplePl": "Szkolenie jest obowiązkowe.",
+   "level": "C1"
+  },
+  {
+   "id": "en-lnk-11",
+   "pl": "innymi słowy",
+   "target": "in other words",
+   "example": "In other words, we need more time.",
+   "examplePl": "Innymi słowy, potrzebujemy więcej czasu.",
+   "level": "B2"
+  },
+  {
+   "id": "en-idi-11",
+   "pl": "tuż tuż",
+   "target": "just around the corner",
+   "example": "Winter is just around the corner.",
+   "examplePl": "Zima jest tuż tuż.",
+   "level": "C1"
+  },
+  {
+   "id": "en-pv-12",
+   "pl": "wrócić do sprawy, dopilnować",
+   "target": "to follow up on",
+   "example": "I'll follow up on that tomorrow.",
+   "examplePl": "Wrócę do tego jutro.",
+   "level": "B2"
+  },
+  {
+   "id": "en-biz-12",
+   "pl": "wdrożyć",
+   "target": "to implement",
+   "example": "We implemented a new system last year.",
+   "examplePl": "W zeszłym roku wdrożyliśmy nowy system.",
+   "level": "B2"
+  },
+  {
+   "id": "en-neg-12",
+   "pl": "ustępstwo",
+   "target": "a concession",
+   "example": "We're not ready to make any more concessions.",
+   "examplePl": "Nie jesteśmy gotowi na kolejne ustępstwa.",
+   "level": "C1"
+  },
+  {
+   "id": "en-ops-12",
+   "pl": "surowce wtórne",
+   "target": "recyclables",
+   "example": "Recyclables are collected separately.",
+   "examplePl": "Surowce wtórne zbiera się osobno.",
+   "level": "B2"
+  },
+  {
+   "id": "en-vrb-12",
+   "pl": "utrzymać w dłuższym okresie",
+   "target": "to sustain",
+   "example": "We can't sustain this pace.",
+   "examplePl": "Nie utrzymamy tego tempa.",
+   "level": "C1"
+  },
+  {
+   "id": "en-adj-12",
+   "pl": "tymczasowy",
+   "target": "temporary",
+   "example": "This is only a temporary solution.",
+   "examplePl": "To tylko tymczasowe rozwiązanie.",
+   "level": "C1"
+  },
+  {
+   "id": "en-lnk-12",
+   "pl": "w rzeczywistości",
+   "target": "in fact",
+   "example": "In fact, the costs went down.",
+   "examplePl": "W rzeczywistości koszty spadły.",
+   "level": "B2"
+  },
+  {
+   "id": "en-idi-12",
+   "pl": "grać na zwłokę",
+   "target": "to stall for time",
+   "example": "They're just stalling for time.",
+   "examplePl": "Oni po prostu grają na zwłokę.",
+   "level": "C1"
+  },
+  {
+   "id": "en-pv-13",
+   "pl": "stopniowo wycofywać",
+   "target": "to phase out",
+   "example": "We're phasing out the old trucks.",
+   "examplePl": "Stopniowo wycofujemy stare śmieciarki.",
+   "level": "B2"
+  },
+  {
+   "id": "en-biz-13",
+   "pl": "usprawnić",
+   "target": "to streamline",
+   "example": "We need to streamline the process.",
+   "examplePl": "Musimy usprawnić ten proces.",
+   "level": "B2"
+  },
+  {
+   "id": "en-neg-13",
+   "pl": "nie podlegający negocjacjom",
+   "target": "non-negotiable",
+   "example": "Safety is non-negotiable.",
+   "examplePl": "Bezpieczeństwo nie podlega negocjacjom.",
+   "level": "C1"
+  },
+  {
+   "id": "en-ops-13",
+   "pl": "składowisko",
+   "target": "a landfill",
+   "example": "Less waste goes to landfill now.",
+   "examplePl": "Teraz mniej odpadów trafia na składowisko.",
+   "level": "B2"
+  },
+  {
+   "id": "en-vrb-13",
+   "pl": "wyróżniać się",
+   "target": "to stand out",
+   "example": "Her report really stood out.",
+   "examplePl": "Jej raport naprawdę się wyróżniał.",
+   "level": "C1"
+  },
+  {
+   "id": "en-adj-13",
+   "pl": "spójny",
+   "target": "consistent",
+   "example": "We need consistent data.",
+   "examplePl": "Potrzebujemy spójnych danych.",
+   "level": "C1"
+  },
+  {
+   "id": "en-lnk-13",
+   "pl": "w końcu, ostatecznie",
+   "target": "eventually",
+   "example": "Eventually, we found the problem.",
+   "examplePl": "W końcu znaleźliśmy problem. Uwaga: eventually nie znaczy ewentualnie.",
+   "level": "B2"
+  },
+  {
+   "id": "en-idi-13",
+   "pl": "na pierwszy rzut oka",
+   "target": "at first glance",
+   "example": "At first glance, the offer looks good.",
+   "examplePl": "Na pierwszy rzut oka oferta wygląda dobrze.",
+   "level": "C1"
+  },
+  {
+   "id": "en-pv-14",
+   "pl": "stopniowo wprowadzać",
+   "target": "to phase in",
+   "example": "The new rules will be phased in next year.",
+   "examplePl": "Nowe zasady będą wprowadzane stopniowo od przyszłego roku.",
+   "level": "B2"
+  },
+  {
+   "id": "en-biz-14",
+   "pl": "kluczowy wskaźnik efektywności",
+   "target": "a key performance indicator",
+   "example": "Fuel consumption is one of our key performance indicators.",
+   "examplePl": "Zużycie paliwa to jeden z naszych kluczowych wskaźników.",
+   "level": "B2"
+  },
+  {
+   "id": "en-neg-14",
+   "pl": "przedłużyć umowę",
+   "target": "to renew a contract",
+   "example": "We decided to renew the contract.",
+   "examplePl": "Zdecydowaliśmy się przedłużyć umowę.",
+   "level": "C1"
+  },
+  {
+   "id": "en-ops-14",
+   "pl": "spalarnia",
+   "target": "an incinerator",
+   "example": "The incinerator produces electricity.",
+   "examplePl": "Spalarnia produkuje energię elektryczną.",
+   "level": "B2"
+  },
+  {
+   "id": "en-vrb-14",
+   "pl": "przypisywać czemuś",
+   "target": "to attribute",
+   "example": "The delay was attributed to bad weather.",
+   "examplePl": "Opóźnienie przypisano złej pogodzie.",
+   "level": "C1"
+  },
+  {
+   "id": "en-adj-14",
+   "pl": "dokładny, precyzyjny",
+   "target": "accurate",
+   "example": "Are these figures accurate?",
+   "examplePl": "Czy te liczby są dokładne?",
+   "level": "C1"
+  },
+  {
+   "id": "en-lnk-14",
+   "pl": "tymczasem",
+   "target": "in the meantime",
+   "example": "In the meantime, please use the old form.",
+   "examplePl": "Tymczasem proszę korzystać ze starego formularza.",
+   "level": "B2"
+  },
+  {
+   "id": "en-idi-14",
+   "pl": "w gruncie rzeczy, ostatecznie",
+   "target": "at the end of the day",
+   "example": "At the end of the day, it's the client's decision.",
+   "examplePl": "W gruncie rzeczy to decyzja klienta.",
+   "level": "C1"
+  },
+  {
+   "id": "en-pv-15",
+   "pl": "rozprawić się z czymś",
+   "target": "to crack down on",
+   "example": "The city is cracking down on illegal dumping.",
+   "examplePl": "Miasto rozprawia się z nielegalnym wyrzucaniem odpadów.",
+   "level": "B2"
+  },
+  {
+   "id": "en-biz-15",
+   "pl": "przekroczony budżet",
+   "target": "over budget",
+   "example": "The project is over budget.",
+   "examplePl": "Projekt przekroczył budżet.",
+   "level": "B2"
+  },
+  {
+   "id": "en-neg-15",
+   "pl": "rozwiązać umowę",
+   "target": "to terminate a contract",
+   "example": "They terminated the contract early.",
+   "examplePl": "Rozwiązali umowę przed terminem.",
+   "level": "C1"
+  },
+  {
+   "id": "en-ops-15",
+   "pl": "pojemnik na odpady",
+   "target": "a bin",
+   "example": "The bin was overflowing.",
+   "examplePl": "Pojemnik był przepełniony.",
+   "level": "B2"
+  },
+  {
+   "id": "en-vrb-15",
+   "pl": "przeoczyć",
+   "target": "to overlook",
+   "example": "We overlooked one important detail.",
+   "examplePl": "Przeoczyliśmy jeden ważny szczegół.",
+   "level": "C1"
+  },
+  {
+   "id": "en-adj-15",
+   "pl": "niejednoznaczny",
+   "target": "ambiguous",
+   "example": "The wording is ambiguous.",
+   "examplePl": "Sformułowanie jest niejednoznaczne.",
+   "level": "C1"
+  },
+  {
+   "id": "en-lnk-15",
+   "pl": "w związku z czym",
+   "target": "therefore",
+   "example": "The road is closed, therefore we'll take a detour.",
+   "examplePl": "Droga jest zamknięta, w związku z czym pojedziemy objazdem.",
+   "level": "B2"
+  },
+  {
+   "id": "en-idi-15",
+   "pl": "przespać się z czymś, przemyśleć",
+   "target": "to sleep on it",
+   "example": "Let me sleep on it.",
+   "examplePl": "Prześpię się z tym.",
+   "level": "C1"
+  },
+  {
+   "id": "en-pv-16",
+   "pl": "rozbić na składniki, rozpisać",
+   "target": "to break down",
+   "example": "Can you break down the costs?",
+   "examplePl": "Możesz rozpisać koszty?",
+   "level": "B2"
+  },
+  {
+   "id": "en-biz-16",
+   "pl": "zgodnie z planem, na dobrej drodze",
+   "target": "on track",
+   "example": "We're on track to finish by May.",
+   "examplePl": "Jesteśmy na dobrej drodze, by skończyć do maja.",
+   "level": "B2"
+  },
+  {
+   "id": "en-neg-16",
+   "pl": "roszczenie",
+   "target": "a claim",
+   "example": "We filed an insurance claim.",
+   "examplePl": "Złożyliśmy roszczenie ubezpieczeniowe.",
+   "level": "C1"
+  },
+  {
+   "id": "en-ops-16",
+   "pl": "załoga",
+   "target": "a crew",
+   "example": "Each crew has a driver and two loaders.",
+   "examplePl": "Każda załoga ma kierowcę i dwóch ładowaczy.",
+   "level": "B2"
+  },
+  {
+   "id": "en-vrb-16",
+   "pl": "zakładać",
+   "target": "to assume",
+   "example": "I assume the report is ready.",
+   "examplePl": "Zakładam, że raport jest gotowy.",
+   "level": "C1"
+  },
+  {
+   "id": "en-adj-16",
+   "pl": "wiarygodny",
+   "target": "credible",
+   "example": "We need credible evidence.",
+   "examplePl": "Potrzebujemy wiarygodnych dowodów.",
+   "level": "C1"
+  },
+  {
+   "id": "en-idi-16",
+   "pl": "rozumieć się tak samo",
+   "target": "to be on the same page",
+   "example": "Let's make sure we're on the same page.",
+   "examplePl": "Upewnijmy się, że tak samo to rozumiemy.",
+   "level": "C1"
+  },
+  {
+   "id": "en-pv-17",
+   "pl": "sporządzić dokument",
+   "target": "to draw up",
+   "example": "Let's draw up a new contract.",
+   "examplePl": "Sporządźmy nową umowę.",
+   "level": "B2"
+  },
+  {
+   "id": "en-biz-17",
+   "pl": "informacja zwrotna",
+   "target": "feedback",
+   "example": "Thanks for your feedback.",
+   "examplePl": "Dziękuję za informację zwrotną.",
+   "level": "B2"
+  },
+  {
+   "id": "en-neg-17",
+   "pl": "odszkodowanie",
+   "target": "compensation",
+   "example": "They paid compensation for the damage.",
+   "examplePl": "Zapłacili odszkodowanie za szkodę.",
+   "level": "C1"
+  },
+  {
+   "id": "en-ops-17",
+   "pl": "zmiana w pracy",
+   "target": "a shift",
+   "example": "I'm on the early shift this week.",
+   "examplePl": "W tym tygodniu jestem na porannej zmianie.",
+   "level": "B2"
+  },
+  {
+   "id": "en-vrb-17",
+   "pl": "wahać się",
+   "target": "to hesitate",
+   "example": "Don't hesitate to call me.",
+   "examplePl": "Proszę śmiało dzwonić.",
+   "level": "C1"
+  },
+  {
+   "id": "en-adj-17",
+   "pl": "rozsądny",
+   "target": "reasonable",
+   "example": "That's a reasonable price.",
+   "examplePl": "To rozsądna cena.",
+   "level": "C1"
+  },
+  {
+   "id": "en-idi-17",
+   "pl": "w punkt, idealnie trafny",
+   "target": "spot on",
+   "example": "Your estimate was spot on.",
+   "examplePl": "Twój szacunek był w punkt.",
+   "level": "C1"
+  },
+  {
+   "id": "en-pv-18",
+   "pl": "zrezygnować z czegoś, znieść",
+   "target": "to do away with",
+   "example": "We should do away with paper forms.",
+   "examplePl": "Powinniśmy zrezygnować z papierowych formularzy.",
+   "level": "B2"
+  },
+  {
+   "id": "en-biz-18",
+   "pl": "osiągnąć konsensus",
+   "target": "to reach a consensus",
+   "example": "We finally reached a consensus.",
+   "examplePl": "W końcu osiągnęliśmy konsensus.",
+   "level": "B2"
+  },
+  {
+   "id": "en-neg-18",
+   "pl": "faktura korygująca",
+   "target": "a credit note",
+   "example": "Please issue a credit note.",
+   "examplePl": "Proszę wystawić fakturę korygującą.",
+   "level": "C1"
+  },
+  {
+   "id": "en-ops-18",
+   "pl": "nadgodziny",
+   "target": "overtime",
+   "example": "Overtime has to be approved.",
+   "examplePl": "Nadgodziny muszą być zatwierdzone.",
+   "level": "B2"
+  },
+  {
+   "id": "en-vrb-18",
+   "pl": "dostosować",
+   "target": "to adjust",
+   "example": "We adjusted the schedule.",
+   "examplePl": "Dostosowaliśmy harmonogram.",
+   "level": "C1"
+  },
+  {
+   "id": "en-adj-18",
+   "pl": "gruntowny, dokładny",
+   "target": "thorough",
+   "example": "We did a thorough check.",
+   "examplePl": "Przeprowadziliśmy gruntowną kontrolę.",
+   "level": "C1"
+  },
+  {
+   "id": "en-idi-18",
+   "pl": "łeb w łeb",
+   "target": "neck and neck",
+   "example": "The two offers are neck and neck.",
+   "examplePl": "Obie oferty idą łeb w łeb.",
+   "level": "C1"
+  },
+  {
+   "id": "en-pv-19",
+   "pl": "ustąpić, ulec",
+   "target": "to give in",
+   "example": "Eventually, the client gave in.",
+   "examplePl": "W końcu klient ustąpił.",
+   "level": "B2"
+  },
+  {
+   "id": "en-biz-19",
+   "pl": "odłożyć temat na później",
+   "target": "to park something",
+   "example": "Let's park that for now.",
+   "examplePl": "Odłóżmy to na razie.",
+   "level": "B2"
+  },
+  {
+   "id": "en-neg-19",
+   "pl": "należyta staranność",
+   "target": "due diligence",
+   "example": "We did our due diligence before signing.",
+   "examplePl": "Przed podpisaniem dochowaliśmy należytej staranności.",
+   "level": "C1"
+  },
+  {
+   "id": "en-ops-19",
+   "pl": "dyspozytor",
+   "target": "a dispatcher",
+   "example": "Call the dispatcher if you're late.",
+   "examplePl": "Zadzwoń do dyspozytora, jeśli się spóźnisz.",
+   "level": "B2"
+  },
+  {
+   "id": "en-vrb-19",
+   "pl": "zapobiegać",
+   "target": "to prevent",
+   "example": "Regular checks prevent breakdowns.",
+   "examplePl": "Regularne kontrole zapobiegają awariom.",
+   "level": "C1"
+  },
+  {
+   "id": "en-adj-19",
+   "pl": "nieoczekiwany",
+   "target": "unexpected",
+   "example": "We had some unexpected costs.",
+   "examplePl": "Mieliśmy nieoczekiwane koszty.",
+   "level": "C1"
+  },
+  {
+   "id": "en-idi-19",
+   "pl": "ugryźć się w język",
+   "target": "to bite your tongue",
+   "example": "I had to bite my tongue.",
+   "examplePl": "Musiałem ugryźć się w język.",
+   "level": "C1"
+  },
+  {
+   "id": "en-pv-20",
+   "pl": "nadrobić, zrekompensować",
+   "target": "to make up for",
+   "example": "We need to make up for lost time.",
+   "examplePl": "Musimy nadrobić stracony czas.",
+   "level": "B2"
+  },
+  {
+   "id": "en-biz-20",
+   "pl": "podsumowując",
+   "target": "to sum up",
+   "example": "To sum up, costs went down by ten percent.",
+   "examplePl": "Podsumowując, koszty spadły o dziesięć procent.",
+   "level": "B2"
+  },
+  {
+   "id": "en-neg-20",
+   "pl": "wymóg",
+   "target": "a requirement",
+   "example": "The offer meets all the requirements.",
+   "examplePl": "Oferta spełnia wszystkie wymogi.",
+   "level": "C1"
+  },
+  {
+   "id": "en-ops-20",
+   "pl": "wydajność, przepustowość",
+   "target": "capacity",
+   "example": "We're running at full capacity.",
+   "examplePl": "Pracujemy na pełnych obrotach.",
+   "level": "B2"
+  },
+  {
+   "id": "en-vrb-20",
+   "pl": "spełniać wymagania",
+   "target": "to meet requirements",
+   "example": "The offer meets all requirements.",
+   "examplePl": "Oferta spełnia wszystkie wymagania.",
+   "level": "C1"
+  },
+  {
+   "id": "en-adj-20",
+   "pl": "dotychczas",
+   "target": "to date",
+   "example": "To date, we have recycled two thousand tonnes.",
+   "examplePl": "Dotychczas poddaliśmy recyklingowi dwa tysiące ton.",
+   "level": "C1"
+  },
+  {
+   "id": "en-idi-20",
+   "pl": "nie ma co płakać nad rozlanym mlekiem",
+   "target": "no use crying over spilt milk",
+   "example": "It's done, no use crying over spilt milk.",
+   "examplePl": "Stało się, nie ma co płakać nad rozlanym mlekiem.",
+   "level": "C1"
+  },
+  {
+   "id": "en-pv-21",
+   "pl": "znosić, tolerować",
+   "target": "to put up with",
+   "example": "I can't put up with these delays any longer.",
+   "examplePl": "Nie mogę dłużej znosić tych opóźnień.",
+   "level": "B2"
+  },
+  {
+   "id": "en-biz-21",
+   "pl": "zgodnie z ustaleniami",
+   "target": "as agreed",
+   "example": "As agreed, I'm sending you the report.",
+   "examplePl": "Zgodnie z ustaleniami przesyłam raport.",
+   "level": "B2"
+  },
+  {
+   "id": "en-ops-21",
+   "pl": "czas jazdy kierowcy",
+   "target": "driving hours",
+   "example": "Drivers must not exceed their driving hours.",
+   "examplePl": "Kierowcy nie mogą przekraczać czasu jazdy.",
+   "level": "B2"
+  },
+  {
+   "id": "en-vrb-21",
+   "pl": "radzić sobie z czymś",
+   "target": "to cope with",
+   "example": "We can't cope with this volume.",
+   "examplePl": "Nie dajemy rady przy takiej ilości.",
+   "level": "C1"
+  },
+  {
+   "id": "en-adj-21",
+   "pl": "w przybliżeniu",
+   "target": "approximately",
+   "example": "It takes approximately two hours.",
+   "examplePl": "Zajmuje to w przybliżeniu dwie godziny.",
+   "level": "C1"
+  },
+  {
+   "id": "en-pv-22",
+   "pl": "zastępować kogoś",
+   "target": "to stand in for",
+   "example": "Anna will stand in for me next week.",
+   "examplePl": "Anna zastąpi mnie w przyszłym tygodniu.",
+   "level": "B2"
+  },
+  {
+   "id": "en-biz-22",
+   "pl": "w nawiązaniu do",
+   "target": "further to",
+   "example": "Further to our call, here are the figures.",
+   "examplePl": "W nawiązaniu do naszej rozmowy przesyłam liczby.",
+   "level": "B2"
+  },
+  {
+   "id": "en-ops-22",
+   "pl": "przepisy BHP",
+   "target": "health and safety regulations",
+   "example": "Everyone must follow health and safety regulations.",
+   "examplePl": "Wszyscy muszą przestrzegać przepisów BHP.",
+   "level": "B2"
+  },
+  {
+   "id": "en-vrb-22",
+   "pl": "odzwierciedlać",
+   "target": "to reflect",
+   "example": "The figures reflect seasonal changes.",
+   "examplePl": "Liczby odzwierciedlają zmiany sezonowe.",
+   "level": "C1"
+  },
+  {
+   "id": "en-adj-22",
+   "pl": "w dużej mierze",
+   "target": "largely",
+   "example": "The delay was largely due to the weather.",
+   "examplePl": "Opóźnienie wynikało w dużej mierze z pogody.",
+   "level": "C1"
+  },
+  {
+   "id": "en-pv-23",
+   "pl": "wypracować rozwiązanie",
+   "target": "to work out",
+   "example": "We'll work out a solution.",
+   "examplePl": "Wypracujemy rozwiązanie.",
+   "level": "B2"
+  },
+  {
+   "id": "en-biz-23",
+   "pl": "w załączeniu przesyłam",
+   "target": "please find attached",
+   "example": "Please find attached the invoice.",
+   "examplePl": "W załączeniu przesyłam fakturę.",
+   "level": "B2"
+  },
+  {
+   "id": "en-ops-23",
+   "pl": "zgłoszenie incydentu",
+   "target": "an incident report",
+   "example": "Please fill in an incident report.",
+   "examplePl": "Proszę wypełnić zgłoszenie incydentu.",
+   "level": "B2"
+  },
+  {
+   "id": "en-vrb-23",
+   "pl": "rozwiać wątpliwości",
+   "target": "to dispel doubts",
+   "example": "The report dispelled our doubts.",
+   "examplePl": "Raport rozwiał nasze wątpliwości.",
+   "level": "C1"
+  },
+  {
+   "id": "en-adj-23",
+   "pl": "najprawdopodobniej",
+   "target": "most likely",
+   "example": "It will most likely rain.",
+   "examplePl": "Najprawdopodobniej będzie padać.",
+   "level": "C1"
+  },
+  {
+   "id": "en-pv-24",
+   "pl": "odrzucić ofertę",
+   "target": "to turn down",
+   "example": "They turned down our offer.",
+   "examplePl": "Odrzucili naszą ofertę.",
+   "level": "B2"
+  },
+  {
+   "id": "en-biz-24",
+   "pl": "delikatne przypomnienie",
+   "target": "a gentle reminder",
+   "example": "Just a gentle reminder about tomorrow's deadline.",
+   "examplePl": "Delikatnie przypominam o jutrzejszym terminie.",
+   "level": "B2"
+  },
+  {
+   "id": "en-ops-24",
+   "pl": "skarga mieszkańca",
+   "target": "a complaint from a resident",
+   "example": "We received a complaint from a resident.",
+   "examplePl": "Otrzymaliśmy skargę od mieszkańca.",
+   "level": "B2"
+  },
+  {
+   "id": "en-vrb-24",
+   "pl": "pogarszać się",
+   "target": "to deteriorate",
+   "example": "The road surface has deteriorated.",
+   "examplePl": "Nawierzchnia drogi się pogorszyła.",
+   "level": "C1"
+  },
+  {
+   "id": "en-adj-24",
+   "pl": "zasadniczo",
+   "target": "essentially",
+   "example": "Essentially, we need more drivers.",
+   "examplePl": "Zasadniczo potrzebujemy więcej kierowców.",
+   "level": "C1"
+  },
+  {
+   "id": "en-pv-25",
+   "pl": "ograniczyć coś",
+   "target": "to cut back on",
+   "example": "We have to cut back on overtime.",
+   "examplePl": "Musimy ograniczyć nadgodziny.",
+   "level": "B2"
+  },
+  {
+   "id": "en-biz-25",
+   "pl": "przełożyć na inny termin",
+   "target": "to reschedule",
+   "example": "Can we reschedule the meeting?",
+   "examplePl": "Czy możemy przełożyć spotkanie?",
+   "level": "B2"
+  },
+  {
+   "id": "en-ops-25",
+   "pl": "niedobór",
+   "target": "a shortage",
+   "example": "There's a shortage of drivers.",
+   "examplePl": "Brakuje kierowców.",
+   "level": "B2"
+  },
+  {
+   "id": "en-pv-26",
+   "pl": "wstępnie zarezerwować termin",
+   "target": "to pencil in",
+   "example": "I'll pencil you in for Thursday.",
+   "examplePl": "Wstępnie zapiszę pana na czwartek.",
+   "level": "B2"
+  },
+  {
+   "id": "en-biz-26",
+   "pl": "przewidywać, spodziewać się",
+   "target": "to anticipate",
+   "example": "We anticipate some delays in December.",
+   "examplePl": "Spodziewamy się opóźnień w grudniu.",
+   "level": "B2"
+  },
+  {
+   "id": "en-ops-26",
+   "pl": "zezwolenie",
+   "target": "a permit",
+   "example": "We need a permit to operate here.",
+   "examplePl": "Potrzebujemy zezwolenia, żeby tu działać.",
+   "level": "B2"
+  },
+  {
+   "id": "en-pv-27",
+   "pl": "kończy się zapas czegoś",
+   "target": "to run out of",
+   "example": "We're running out of spare parts.",
+   "examplePl": "Kończą nam się części zamienne.",
+   "level": "B2"
+  },
+  {
+   "id": "en-biz-27",
+   "pl": "wykonalny",
+   "target": "feasible",
+   "example": "Is this plan feasible?",
+   "examplePl": "Czy ten plan jest wykonalny?",
+   "level": "B2"
+  },
+  {
+   "id": "en-ops-27",
+   "pl": "emisja spalin",
+   "target": "emissions",
+   "example": "The new trucks cut emissions by half.",
+   "examplePl": "Nowe ciężarówki zmniejszają emisję o połowę.",
+   "level": "B2"
+  },
+  {
+   "id": "en-biz-28",
+   "pl": "kompromis, coś za coś",
+   "target": "a trade-off",
+   "example": "There's always a trade-off between cost and quality.",
+   "examplePl": "Zawsze jest coś za coś między kosztem a jakością.",
+   "level": "B2"
+  },
+  {
+   "id": "en-ops-28",
+   "pl": "plac, zaplecze",
+   "target": "a depot",
+   "example": "All vehicles return to the depot at night.",
+   "examplePl": "Wszystkie pojazdy wracają na noc do bazy.",
+   "level": "B2"
+  },
+  {
+   "id": "en-biz-29",
+   "pl": "proaktywny",
+   "target": "proactive",
+   "example": "We need a more proactive approach.",
+   "examplePl": "Potrzebujemy bardziej proaktywnego podejścia.",
+   "level": "B2"
+  },
+  {
+   "id": "en-biz-30",
+   "pl": "krótki termin, mało czasu",
+   "target": "at short notice",
+   "example": "Sorry to ask at such short notice.",
+   "examplePl": "Przepraszam, że proszę tak w ostatniej chwili.",
+   "level": "B2"
+  }
+ ],
+ "lectures": [
+  {
+   "id": "g01",
+   "title": "1. To be – być",
+   "segments": [
+    {
+     "lang": "pl",
+     "text": "Czasownik to be, czyli być, ma w czasie teraźniejszym trzy formy: am, is oraz are.",
+     "pause": 500
+    },
+    {
+     "lang": "en",
+     "text": "I am. You are. He is, she is, it is. We are. They are.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "W mowie prawie zawsze używamy skrótów.",
+     "pause": 500
+    },
+    {
+     "lang": "en",
+     "text": "I'm tired. She's at work. They're late.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Przeczenie: dodajemy not.",
+     "pause": 500
+    },
+    {
+     "lang": "en",
+     "text": "I'm not ready. He isn't here. We aren't sure.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Pytanie: zamieniamy kolejność podmiotu i czasownika.",
+     "pause": 500
+    },
+    {
+     "lang": "en",
+     "text": "Are you ready? Is he at work?",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "W czasie przeszłym: was dla I, he, she oraz it, a were dla you, we oraz they.",
+     "pause": 500
+    },
+    {
+     "lang": "en",
+     "text": "I was busy yesterday. Were you at the meeting?",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Sprawdź się. Jestem zmęczony.",
+     "pause": 3500
+    },
+    {
+     "lang": "en",
+     "text": "I'm tired.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Czy on jest w biurze?",
+     "pause": 3500
+    },
+    {
+     "lang": "en",
+     "text": "Is he in the office?",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Byliśmy spóźnieni.",
+     "pause": 3500
+    },
+    {
+     "lang": "en",
+     "text": "We were late.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Koniec wykładu.",
+     "pause": 500
+    }
+   ]
+  },
+  {
+   "id": "g02",
+   "title": "2. Present Simple",
+   "segments": [
+    {
+     "lang": "pl",
+     "text": "Present Simple opisuje rzeczy stałe, zwyczaje i fakty.",
+     "pause": 500
+    },
+    {
+     "lang": "en",
+     "text": "I work in an office. We start at six.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "W trzeciej osobie liczby pojedynczej dodajemy końcówkę s.",
+     "pause": 500
+    },
+    {
+     "lang": "en",
+     "text": "He works nights. The bus leaves at eight.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Przeczenia i pytania tworzymy z do oraz does.",
+     "pause": 500
+    },
+    {
+     "lang": "en",
+     "text": "I don't drive to work. Does she speak Italian?",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Słowa częstotliwości stoją przed czasownikiem: always, usually, often, sometimes, never.",
+     "pause": 500
+    },
+    {
+     "lang": "en",
+     "text": "I usually take the bus. He never drinks coffee.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Sprawdź się. Ona pracuje w banku.",
+     "pause": 3500
+    },
+    {
+     "lang": "en",
+     "text": "She works in a bank.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Nie pijam kawy.",
+     "pause": 3500
+    },
+    {
+     "lang": "en",
+     "text": "I don't drink coffee.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Czy on prowadzi ciężarówkę?",
+     "pause": 3500
+    },
+    {
+     "lang": "en",
+     "text": "Does he drive a truck?",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Koniec wykładu.",
+     "pause": 500
+    }
+   ]
+  },
+  {
+   "id": "g03",
+   "title": "3. Present Continuous",
+   "segments": [
+    {
+     "lang": "pl",
+     "text": "Present Continuous opisuje to, co dzieje się teraz albo w tym okresie. Budowa: am, is lub are oraz czasownik z końcówką ing.",
+     "pause": 500
+    },
+    {
+     "lang": "en",
+     "text": "I'm driving. She's talking on the phone.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Porównaj z Present Simple.",
+     "pause": 500
+    },
+    {
+     "lang": "en",
+     "text": "I usually drive to work, but today I'm taking the train.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Używamy go też do ustalonych planów.",
+     "pause": 500
+    },
+    {
+     "lang": "en",
+     "text": "I'm meeting the client on Friday.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Czasowniki stanu, takie jak know, want, like i need, zwykle nie występują z końcówką ing.",
+     "pause": 500
+    },
+    {
+     "lang": "en",
+     "text": "I know. I need help.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Sprawdź się. Teraz prowadzę.",
+     "pause": 3500
+    },
+    {
+     "lang": "en",
+     "text": "I'm driving now.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Zwykle zaczynam o szóstej, ale dziś zaczynam o ósmej.",
+     "pause": 3500
+    },
+    {
+     "lang": "en",
+     "text": "I usually start at six, but today I'm starting at eight.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "W piątek spotykam się z szefem.",
+     "pause": 3500
+    },
+    {
+     "lang": "en",
+     "text": "I'm meeting my boss on Friday.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Koniec wykładu.",
+     "pause": 500
+    }
+   ]
+  },
+  {
+   "id": "g04",
+   "title": "4. Past Simple",
+   "segments": [
+    {
+     "lang": "pl",
+     "text": "Past Simple opisuje zakończone wydarzenia w przeszłości. Czasowniki regularne dostają końcówkę ed.",
+     "pause": 500
+    },
+    {
+     "lang": "en",
+     "text": "worked, finished, called",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Czasowniki nieregularne trzeba zapamiętać. Najczęstsze to:",
+     "pause": 500
+    },
+    {
+     "lang": "en",
+     "text": "go, went. have, had. make, made. take, took. see, saw. get, got.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Przeczenie i pytanie tworzymy z did, a czasownik wraca do formy podstawowej.",
+     "pause": 500
+    },
+    {
+     "lang": "en",
+     "text": "I didn't see him. Did you call the supplier?",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Typowe określenia czasu to yesterday, last week oraz ago.",
+     "pause": 500
+    },
+    {
+     "lang": "en",
+     "text": "We finished the job two days ago.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Sprawdź się. Wczoraj zadzwoniłem do klienta.",
+     "pause": 3500
+    },
+    {
+     "lang": "en",
+     "text": "I called the client yesterday.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Nie widziałem go.",
+     "pause": 3500
+    },
+    {
+     "lang": "en",
+     "text": "I didn't see him.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Czy wziąłeś klucze?",
+     "pause": 3500
+    },
+    {
+     "lang": "en",
+     "text": "Did you take the keys?",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Koniec wykładu.",
+     "pause": 500
+    }
+   ]
+  },
+  {
+   "id": "g05",
+   "title": "5. Present Perfect czy Past Simple?",
+   "segments": [
+    {
+     "lang": "pl",
+     "text": "Past Simple używamy, gdy mówimy o zakończonym momencie w przeszłości, zwykle z określeniem czasu.",
+     "pause": 500
+    },
+    {
+     "lang": "en",
+     "text": "I sent the report yesterday.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Present Perfect używamy, gdy liczy się skutek teraz albo okres jeszcze trwa. Nie podajemy konkretnego momentu.",
+     "pause": 500
+    },
+    {
+     "lang": "en",
+     "text": "I have sent the report. You can check it now.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Słowa sygnałowe dla Present Perfect to między innymi already, yet, just, ever, never, so far i this week.",
+     "pause": 500
+    },
+    {
+     "lang": "en",
+     "text": "Have you finished yet? We have already fixed three trucks this week.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Słowa sygnałowe dla Past Simple to yesterday, last week, ago oraz konkretny rok.",
+     "pause": 500
+    },
+    {
+     "lang": "en",
+     "text": "The truck broke down two days ago.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Sprawdź się. Już skończyłem.",
+     "pause": 3500
+    },
+    {
+     "lang": "en",
+     "text": "I have already finished.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Wczoraj skończyłem raport.",
+     "pause": 3500
+    },
+    {
+     "lang": "en",
+     "text": "I finished the report yesterday.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Czy kiedykolwiek byłeś we Włoszech?",
+     "pause": 3500
+    },
+    {
+     "lang": "en",
+     "text": "Have you ever been to Italy?",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Koniec wykładu.",
+     "pause": 500
+    }
+   ]
+  },
+  {
+   "id": "g06",
+   "title": "6. Przyszłość: will, going to i plany",
+   "segments": [
+    {
+     "lang": "pl",
+     "text": "Will używamy do decyzji podjętych w chwili mówienia, obietnic i przewidywań.",
+     "pause": 500
+    },
+    {
+     "lang": "en",
+     "text": "I'll call you back. It will rain tomorrow.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Going to stosujemy, gdy mamy zamiar albo widzimy oznaki.",
+     "pause": 500
+    },
+    {
+     "lang": "en",
+     "text": "I'm going to buy a new car. Look at those clouds, it's going to rain.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Present Continuous wybieramy dla ustalonych planów z konkretnym terminem.",
+     "pause": 500
+    },
+    {
+     "lang": "en",
+     "text": "I'm flying to Rome on Monday.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Po when, if oraz as soon as, w zdaniu o przyszłości, używamy czasu teraźniejszego.",
+     "pause": 500
+    },
+    {
+     "lang": "en",
+     "text": "I'll call you when I arrive.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Sprawdź się. Oddzwonię do ciebie.",
+     "pause": 3500
+    },
+    {
+     "lang": "en",
+     "text": "I'll call you back.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Zamierzam zmienić pracę.",
+     "pause": 3500
+    },
+    {
+     "lang": "en",
+     "text": "I'm going to change jobs.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Zadzwonię, jak tylko skończę.",
+     "pause": 3500
+    },
+    {
+     "lang": "en",
+     "text": "I'll call you as soon as I finish.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Koniec wykładu.",
+     "pause": 500
+    }
+   ]
+  },
+  {
+   "id": "g07",
+   "title": "7. Przedimki a, an, the",
+   "segments": [
+    {
+     "lang": "pl",
+     "text": "Przedimek a albo an stawiamy przed rzeczownikiem policzalnym w liczbie pojedynczej, gdy mówimy o czymś po raz pierwszy. An stosujemy przed samogłoską w wymowie.",
+     "pause": 500
+    },
+    {
+     "lang": "en",
+     "text": "a truck, an hour, an email",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "The stosujemy, gdy wiadomo, o który przedmiot chodzi.",
+     "pause": 500
+    },
+    {
+     "lang": "en",
+     "text": "I bought a truck. The truck is red.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Bez przedimka mówimy ogólnie o rzeczach w liczbie mnogiej albo niepoliczalnych.",
+     "pause": 500
+    },
+    {
+     "lang": "en",
+     "text": "Trucks are expensive. Safety is important.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "The stoi przy rzeczach jedynych w swoim rodzaju.",
+     "pause": 500
+    },
+    {
+     "lang": "en",
+     "text": "the sun, the internet",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Bez przedimka używamy nazw miast, większości krajów i posiłków.",
+     "pause": 500
+    },
+    {
+     "lang": "en",
+     "text": "I live in Poland. Let's have lunch.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Sprawdź się. Mam pomysł.",
+     "pause": 3500
+    },
+    {
+     "lang": "en",
+     "text": "I have an idea.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Ten pomysł jest dobry.",
+     "pause": 3500
+    },
+    {
+     "lang": "en",
+     "text": "The idea is good.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Bezpieczeństwo jest najważniejsze.",
+     "pause": 3500
+    },
+    {
+     "lang": "en",
+     "text": "Safety comes first.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Koniec wykładu.",
+     "pause": 500
+    }
+   ]
+  },
+  {
+   "id": "g08",
+   "title": "8. Czasowniki modalne",
+   "segments": [
+    {
+     "lang": "pl",
+     "text": "Czasowniki modalne stoją przed bezokolicznikiem bez to i nie dostają końcówki s.",
+     "pause": 500
+    },
+    {
+     "lang": "pl",
+     "text": "Can znaczy umieć albo móc. Could to grzeczna prośba albo możliwość.",
+     "pause": 500
+    },
+    {
+     "lang": "en",
+     "text": "I can drive a truck. Could you help me?",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Must wyraża przekonanie mówiącego albo nakaz. Have to to konieczność narzucona z zewnątrz.",
+     "pause": 500
+    },
+    {
+     "lang": "en",
+     "text": "I must call my mother. Drivers have to take a break.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Uwaga: mustn't znaczy nie wolno, a don't have to znaczy nie trzeba.",
+     "pause": 500
+    },
+    {
+     "lang": "en",
+     "text": "You mustn't smoke here. You don't have to come.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Should to rada: powinieneś.",
+     "pause": 500
+    },
+    {
+     "lang": "en",
+     "text": "You should check the tyres.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Sprawdź się. Czy mógłbyś przesłać raport?",
+     "pause": 3500
+    },
+    {
+     "lang": "en",
+     "text": "Could you send the report?",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Nie musisz przychodzić.",
+     "pause": 3500
+    },
+    {
+     "lang": "en",
+     "text": "You don't have to come.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Nie wolno tu parkować.",
+     "pause": 3500
+    },
+    {
+     "lang": "en",
+     "text": "You mustn't park here.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Koniec wykładu.",
+     "pause": 500
+    }
+   ]
+  },
+  {
+   "id": "g09",
+   "title": "9. Zdania warunkowe",
+   "segments": [
+    {
+     "lang": "pl",
+     "text": "Typ zerowy opisuje prawdy ogólne: if i Present Simple w obu częściach.",
+     "pause": 500
+    },
+    {
+     "lang": "en",
+     "text": "If you heat water, it boils.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Typ pierwszy to realna przyszłość: if i Present Simple, a potem will.",
+     "pause": 500
+    },
+    {
+     "lang": "en",
+     "text": "If it rains, we'll finish later.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Typ drugi to sytuacje nierealne teraz: if i Past Simple, a potem would.",
+     "pause": 500
+    },
+    {
+     "lang": "en",
+     "text": "If I had more time, I would learn Italian.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Typ trzeci to nierealna przeszłość: if i had z trzecią formą, a potem would have.",
+     "pause": 500
+    },
+    {
+     "lang": "en",
+     "text": "If we had left earlier, we wouldn't have missed the train.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Zwrot gdybym był tobą:",
+     "pause": 500
+    },
+    {
+     "lang": "en",
+     "text": "If I were you, I'd take the job.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Sprawdź się. Jeśli spadnie śnieg, zaczniemy wcześniej.",
+     "pause": 3500
+    },
+    {
+     "lang": "en",
+     "text": "If it snows, we'll start earlier.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Gdybym miał pieniądze, kupiłbym dom.",
+     "pause": 3500
+    },
+    {
+     "lang": "en",
+     "text": "If I had the money, I'd buy a house.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Gdybyśmy zamówili części, ciężarówka byłaby gotowa.",
+     "pause": 3500
+    },
+    {
+     "lang": "en",
+     "text": "If we had ordered the parts, the truck would have been ready.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Koniec wykładu.",
+     "pause": 500
+    }
+   ]
+  },
+  {
+   "id": "g10",
+   "title": "10. Strona bierna",
+   "segments": [
+    {
+     "lang": "pl",
+     "text": "Strona bierna skupia się na tym, co się dzieje, a nie na tym, kto to robi. Budowa: to be w odpowiednim czasie i trzecia forma czasownika.",
+     "pause": 500
+    },
+    {
+     "lang": "en",
+     "text": "The waste is collected every Monday.",
+     "pause": 900
+    },
+    {
+     "lang": "en",
+     "text": "The contract was signed last week.",
+     "pause": 900
+    },
+    {
+     "lang": "en",
+     "text": "The trucks have been serviced.",
+     "pause": 900
+    },
+    {
+     "lang": "en",
+     "text": "The new route will be introduced in January.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Wykonawcę czynności, jeśli trzeba, dodajemy za pomocą by.",
+     "pause": 500
+    },
+    {
+     "lang": "en",
+     "text": "The report was prepared by the operations team.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Sprawdź się. Pojemniki są opróżniane codziennie.",
+     "pause": 3500
+    },
+    {
+     "lang": "en",
+     "text": "The bins are emptied every day.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Umowa została podpisana wczoraj.",
+     "pause": 3500
+    },
+    {
+     "lang": "en",
+     "text": "The contract was signed yesterday.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Problem zostanie rozwiązany.",
+     "pause": 3500
+    },
+    {
+     "lang": "en",
+     "text": "The problem will be solved.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Koniec wykładu.",
+     "pause": 500
+    }
+   ]
+  },
+  {
+   "id": "g11",
+   "title": "11. Mowa zależna",
+   "segments": [
+    {
+     "lang": "pl",
+     "text": "Mowa zależna to relacjonowanie czyichś słów. Po said czas zwykle cofa się o jeden krok w przeszłość. Zdanie I'm tired w mowie zależnej brzmi:",
+     "pause": 500
+    },
+    {
+     "lang": "en",
+     "text": "He said he was tired.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Will zmienia się w would, a can w could.",
+     "pause": 500
+    },
+    {
+     "lang": "en",
+     "text": "She said she would call. He said he could help.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Pytania w mowie zależnej mają szyk zdania twierdzącego.",
+     "pause": 500
+    },
+    {
+     "lang": "en",
+     "text": "She asked where I lived. He asked if I was ready.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Po tell podajemy osobę, a po say nie.",
+     "pause": 500
+    },
+    {
+     "lang": "en",
+     "text": "He told me he was busy. He said he was busy.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Sprawdź się. Powiedział, że zadzwoni.",
+     "pause": 3500
+    },
+    {
+     "lang": "en",
+     "text": "He said he would call.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Zapytała, czy jestem gotowy.",
+     "pause": 3500
+    },
+    {
+     "lang": "en",
+     "text": "She asked if I was ready.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Powiedział mi, że jest zajęty.",
+     "pause": 3500
+    },
+    {
+     "lang": "en",
+     "text": "He told me he was busy.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Koniec wykładu.",
+     "pause": 500
+    }
+   ]
+  },
+  {
+   "id": "g12",
+   "title": "12. Phrasal verbs – rozdzielne i nierozdzielne",
+   "segments": [
+    {
+     "lang": "pl",
+     "text": "Phrasal verbs to czasowniki z partykułą. Część z nich jest rozdzielna: dopełnienie może stać po partykule albo w środku.",
+     "pause": 500
+    },
+    {
+     "lang": "en",
+     "text": "Call off the meeting. Call the meeting off.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Jeśli dopełnieniem jest zaimek, na przykład it albo them, musi stać w środku.",
+     "pause": 500
+    },
+    {
+     "lang": "en",
+     "text": "Call it off. Fill it in.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Inne są nierozdzielne: partykuła zawsze stoi tuż przy czasowniku.",
+     "pause": 500
+    },
+    {
+     "lang": "en",
+     "text": "I'll look into it. Who will deal with it?",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Sprawdź się. Odwołaj to.",
+     "pause": 3500
+    },
+    {
+     "lang": "en",
+     "text": "Call it off.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Wypełnij go. Chodzi o formularz.",
+     "pause": 3500
+    },
+    {
+     "lang": "en",
+     "text": "Fill it in.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Zajmę się tym jutro.",
+     "pause": 3500
+    },
+    {
+     "lang": "en",
+     "text": "I'll deal with it tomorrow.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Koniec wykładu.",
+     "pause": 500
+    }
+   ]
+  }
+ ]
+}

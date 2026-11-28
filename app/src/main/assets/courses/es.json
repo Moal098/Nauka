@@ -1,0 +1,3159 @@
+{
+ "name": "Hiszpański",
+ "locale": "es-ES",
+ "cards": [
+  {
+   "id": "es-pow-01",
+   "pl": "cześć",
+   "target": "hola",
+   "example": "¡Hola! ¿Qué tal?",
+   "examplePl": "Cześć! Co słychać?",
+   "level": "A1"
+  },
+  {
+   "id": "es-pow-02",
+   "pl": "dzień dobry, rano",
+   "target": "buenos días",
+   "example": "Buenos días, señora.",
+   "examplePl": "Dzień dobry pani.",
+   "level": "A1"
+  },
+  {
+   "id": "es-pow-03",
+   "pl": "dzień dobry, po południu",
+   "target": "buenas tardes",
+   "example": "Buenas tardes a todos.",
+   "examplePl": "Dzień dobry wszystkim.",
+   "level": "A1"
+  },
+  {
+   "id": "es-pow-04",
+   "pl": "dobry wieczór, dobranoc",
+   "target": "buenas noches",
+   "example": "Buenas noches, hasta mañana.",
+   "examplePl": "Dobranoc, do jutra.",
+   "level": "A1"
+  },
+  {
+   "id": "es-pow-05",
+   "pl": "do widzenia",
+   "target": "adiós",
+   "example": "Adiós y gracias.",
+   "examplePl": "Do widzenia i dziękuję.",
+   "level": "A1"
+  },
+  {
+   "id": "es-pow-06",
+   "pl": "dziękuję",
+   "target": "gracias",
+   "example": "Muchas gracias.",
+   "examplePl": "Bardzo dziękuję.",
+   "level": "A1"
+  },
+  {
+   "id": "es-pow-07",
+   "pl": "proszę, prosząc o coś",
+   "target": "por favor",
+   "example": "Un café, por favor.",
+   "examplePl": "Kawę, proszę.",
+   "level": "A1"
+  },
+  {
+   "id": "es-pow-08",
+   "pl": "proszę, w odpowiedzi na dziękuję",
+   "target": "de nada",
+   "example": "Gracias. De nada.",
+   "examplePl": "Dziękuję. Proszę bardzo.",
+   "level": "A1"
+  },
+  {
+   "id": "es-pow-09",
+   "pl": "przepraszam, zaczepiając kogoś",
+   "target": "perdone",
+   "example": "Perdone, ¿dónde está la estación?",
+   "examplePl": "Przepraszam, gdzie jest dworzec?",
+   "level": "A1"
+  },
+  {
+   "id": "es-pow-10",
+   "pl": "przykro mi",
+   "target": "lo siento",
+   "example": "Lo siento, no lo sabía.",
+   "examplePl": "Przykro mi, nie wiedziałem.",
+   "level": "A1"
+  },
+  {
+   "id": "es-pow-11",
+   "pl": "tak",
+   "target": "sí",
+   "example": "Sí, claro.",
+   "examplePl": "Tak, oczywiście.",
+   "level": "A1"
+  },
+  {
+   "id": "es-pow-12",
+   "pl": "nie",
+   "target": "no",
+   "example": "No, gracias.",
+   "examplePl": "Nie, dziękuję.",
+   "level": "A1"
+  },
+  {
+   "id": "es-pow-13",
+   "pl": "jak się masz?",
+   "target": "¿cómo estás?",
+   "example": "Hola, Carlos, ¿cómo estás?",
+   "examplePl": "Cześć Carlos, jak się masz?",
+   "level": "A1"
+  },
+  {
+   "id": "es-pow-14",
+   "pl": "dobrze, dziękuję",
+   "target": "bien, gracias",
+   "example": "Estoy bien, gracias. ¿Y tú?",
+   "examplePl": "Mam się dobrze, dziękuję. A ty?",
+   "level": "A1"
+  },
+  {
+   "id": "es-pow-15",
+   "pl": "jak masz na imię?",
+   "target": "¿cómo te llamas?",
+   "example": "¿Cómo te llamas? Me llamo Carlos.",
+   "examplePl": "Jak masz na imię? Mam na imię Carlos.",
+   "level": "A1"
+  },
+  {
+   "id": "es-pow-16",
+   "pl": "miło mi",
+   "target": "encantado",
+   "example": "Encantado de conocerte.",
+   "examplePl": "Miło mi cię poznać.",
+   "level": "A1"
+  },
+  {
+   "id": "es-pow-17",
+   "pl": "skąd jesteś?",
+   "target": "¿de dónde eres?",
+   "example": "¿De dónde eres? Soy polaco.",
+   "examplePl": "Skąd jesteś? Jestem Polakiem.",
+   "level": "A1"
+  },
+  {
+   "id": "es-pow-18",
+   "pl": "do zobaczenia",
+   "target": "hasta luego",
+   "example": "Hasta luego, nos vemos.",
+   "examplePl": "Na razie, do zobaczenia.",
+   "level": "A1"
+  },
+  {
+   "id": "es-pow-19",
+   "pl": "smacznego",
+   "target": "que aproveche",
+   "example": "¡Que aproveche!",
+   "examplePl": "Smacznego!",
+   "level": "A1"
+  },
+  {
+   "id": "es-pow-20",
+   "pl": "nie mówię po hiszpańsku",
+   "target": "no hablo español",
+   "example": "Perdone, no hablo bien español.",
+   "examplePl": "Przepraszam, nie mówię dobrze po hiszpańsku.",
+   "level": "A1"
+  },
+  {
+   "id": "es-pyt-01",
+   "pl": "co?",
+   "target": "¿qué?",
+   "example": "¿Qué quieres?",
+   "examplePl": "Czego chcesz?",
+   "level": "A1"
+  },
+  {
+   "id": "es-pyt-02",
+   "pl": "kto?",
+   "target": "¿quién?",
+   "example": "¿Quién es?",
+   "examplePl": "Kto to?",
+   "level": "A1"
+  },
+  {
+   "id": "es-pyt-03",
+   "pl": "gdzie?",
+   "target": "¿dónde?",
+   "example": "¿Dónde vives?",
+   "examplePl": "Gdzie mieszkasz?",
+   "level": "A1"
+  },
+  {
+   "id": "es-pyt-04",
+   "pl": "kiedy?",
+   "target": "¿cuándo?",
+   "example": "¿Cuándo sales?",
+   "examplePl": "Kiedy wychodzisz?",
+   "level": "A1"
+  },
+  {
+   "id": "es-pyt-05",
+   "pl": "dlaczego?",
+   "target": "¿por qué?",
+   "example": "¿Por qué no?",
+   "examplePl": "Dlaczego nie?",
+   "level": "A1"
+  },
+  {
+   "id": "es-pyt-06",
+   "pl": "jak?",
+   "target": "¿cómo?",
+   "example": "¿Cómo se dice en español?",
+   "examplePl": "Jak to się mówi po hiszpańsku?",
+   "level": "A1"
+  },
+  {
+   "id": "es-pyt-07",
+   "pl": "ile?",
+   "target": "¿cuánto?",
+   "example": "¿Cuánto cuesta?",
+   "examplePl": "Ile to kosztuje?",
+   "level": "A1"
+  },
+  {
+   "id": "es-pyt-08",
+   "pl": "który?",
+   "target": "¿cuál?",
+   "example": "¿Cuál prefieres?",
+   "examplePl": "Który wolisz?",
+   "level": "A1"
+  },
+  {
+   "id": "es-pyt-09",
+   "pl": "i",
+   "target": "y",
+   "example": "Pan y agua, por favor.",
+   "examplePl": "Chleb i wodę, proszę.",
+   "level": "A1"
+  },
+  {
+   "id": "es-pyt-10",
+   "pl": "ale",
+   "target": "pero",
+   "example": "Es bueno, pero caro.",
+   "examplePl": "Jest dobre, ale drogie.",
+   "level": "A1"
+  },
+  {
+   "id": "es-pyt-11",
+   "pl": "albo, czy",
+   "target": "o",
+   "example": "¿Té o café?",
+   "examplePl": "Herbata czy kawa?",
+   "level": "A1"
+  },
+  {
+   "id": "es-pyt-12",
+   "pl": "bardzo",
+   "target": "mucho",
+   "example": "Me gusta mucho.",
+   "examplePl": "Bardzo mi się podoba.",
+   "level": "A1"
+  },
+  {
+   "id": "es-pyt-13",
+   "pl": "trochę",
+   "target": "un poco",
+   "example": "Hablo un poco de español.",
+   "examplePl": "Mówię trochę po hiszpańsku.",
+   "level": "A1"
+  },
+  {
+   "id": "es-pyt-14",
+   "pl": "też",
+   "target": "también",
+   "example": "Yo también.",
+   "examplePl": "Ja też.",
+   "level": "A1"
+  },
+  {
+   "id": "es-pyt-15",
+   "pl": "jeszcze",
+   "target": "todavía",
+   "example": "Todavía no.",
+   "examplePl": "Jeszcze nie.",
+   "level": "A1"
+  },
+  {
+   "id": "es-lic-01",
+   "pl": "jeden",
+   "target": "uno",
+   "level": "A1"
+  },
+  {
+   "id": "es-lic-02",
+   "pl": "dwa",
+   "target": "dos",
+   "level": "A1"
+  },
+  {
+   "id": "es-lic-03",
+   "pl": "trzy",
+   "target": "tres",
+   "level": "A1"
+  },
+  {
+   "id": "es-lic-04",
+   "pl": "cztery",
+   "target": "cuatro",
+   "level": "A1"
+  },
+  {
+   "id": "es-lic-05",
+   "pl": "pięć",
+   "target": "cinco",
+   "level": "A1"
+  },
+  {
+   "id": "es-lic-06",
+   "pl": "sześć",
+   "target": "seis",
+   "level": "A1"
+  },
+  {
+   "id": "es-lic-07",
+   "pl": "siedem",
+   "target": "siete",
+   "level": "A1"
+  },
+  {
+   "id": "es-lic-08",
+   "pl": "osiem",
+   "target": "ocho",
+   "level": "A1"
+  },
+  {
+   "id": "es-lic-09",
+   "pl": "dziewięć",
+   "target": "nueve",
+   "level": "A1"
+  },
+  {
+   "id": "es-lic-10",
+   "pl": "dziesięć",
+   "target": "diez",
+   "level": "A1"
+  },
+  {
+   "id": "es-lic-11",
+   "pl": "jedenaście",
+   "target": "once",
+   "level": "A1"
+  },
+  {
+   "id": "es-lic-12",
+   "pl": "dwanaście",
+   "target": "doce",
+   "level": "A1"
+  },
+  {
+   "id": "es-lic-13",
+   "pl": "piętnaście",
+   "target": "quince",
+   "level": "A1"
+  },
+  {
+   "id": "es-lic-14",
+   "pl": "dwadzieścia",
+   "target": "veinte",
+   "level": "A1"
+  },
+  {
+   "id": "es-lic-15",
+   "pl": "dwadzieścia jeden",
+   "target": "veintiuno",
+   "level": "A1"
+  },
+  {
+   "id": "es-lic-16",
+   "pl": "trzydzieści",
+   "target": "treinta",
+   "level": "A1"
+  },
+  {
+   "id": "es-lic-17",
+   "pl": "pięćdziesiąt",
+   "target": "cincuenta",
+   "level": "A1"
+  },
+  {
+   "id": "es-lic-18",
+   "pl": "sto",
+   "target": "cien",
+   "example": "Cuesta cien euros.",
+   "examplePl": "Kosztuje sto euro.",
+   "level": "A1"
+  },
+  {
+   "id": "es-lic-19",
+   "pl": "tysiąc",
+   "target": "mil",
+   "level": "A1"
+  },
+  {
+   "id": "es-lic-20",
+   "pl": "pierwszy",
+   "target": "primero",
+   "example": "Es la primera vez en España.",
+   "examplePl": "To pierwszy raz w Hiszpanii.",
+   "level": "A1"
+  },
+  {
+   "id": "es-cza-01",
+   "pl": "być, cecha stała",
+   "target": "ser",
+   "example": "Soy polaco.",
+   "examplePl": "Jestem Polakiem.",
+   "level": "A1"
+  },
+  {
+   "id": "es-cza-02",
+   "pl": "być, stan i miejsce",
+   "target": "estar",
+   "example": "Estoy en casa.",
+   "examplePl": "Jestem w domu.",
+   "level": "A1"
+  },
+  {
+   "id": "es-cza-03",
+   "pl": "mieć",
+   "target": "tener",
+   "example": "Tengo dos hijos.",
+   "examplePl": "Mam dwoje dzieci.",
+   "level": "A1"
+  },
+  {
+   "id": "es-cza-04",
+   "pl": "robić",
+   "target": "hacer",
+   "example": "¿Qué haces esta noche?",
+   "examplePl": "Co robisz dziś wieczorem?",
+   "level": "A1"
+  },
+  {
+   "id": "es-cza-05",
+   "pl": "iść, jechać",
+   "target": "ir",
+   "example": "Voy a casa.",
+   "examplePl": "Idę do domu.",
+   "level": "A1"
+  },
+  {
+   "id": "es-cza-06",
+   "pl": "przychodzić",
+   "target": "venir",
+   "example": "¿Vienes conmigo?",
+   "examplePl": "Pójdziesz ze mną?",
+   "level": "A1"
+  },
+  {
+   "id": "es-cza-07",
+   "pl": "mówić",
+   "target": "hablar",
+   "example": "Hablo un poco de español.",
+   "examplePl": "Mówię trochę po hiszpańsku.",
+   "level": "A1"
+  },
+  {
+   "id": "es-cza-08",
+   "pl": "jeść",
+   "target": "comer",
+   "example": "¿Dónde podemos comer?",
+   "examplePl": "Gdzie możemy zjeść?",
+   "level": "A1"
+  },
+  {
+   "id": "es-cza-09",
+   "pl": "pić",
+   "target": "beber",
+   "example": "¿Qué quieres beber?",
+   "examplePl": "Co chcesz do picia?",
+   "level": "A1"
+  },
+  {
+   "id": "es-cza-10",
+   "pl": "chcieć",
+   "target": "querer",
+   "example": "Quiero un helado.",
+   "examplePl": "Chcę lody.",
+   "level": "A1"
+  },
+  {
+   "id": "es-cza-11",
+   "pl": "móc",
+   "target": "poder",
+   "example": "¿Puedo entrar?",
+   "examplePl": "Czy mogę wejść?",
+   "level": "A1"
+  },
+  {
+   "id": "es-cza-12",
+   "pl": "musieć",
+   "target": "tener que",
+   "example": "Mañana tengo que trabajar.",
+   "examplePl": "Jutro muszę pracować.",
+   "level": "A1"
+  },
+  {
+   "id": "es-cza-13",
+   "pl": "wiedzieć",
+   "target": "saber",
+   "example": "No lo sé.",
+   "examplePl": "Nie wiem.",
+   "level": "A1"
+  },
+  {
+   "id": "es-cza-14",
+   "pl": "widzieć",
+   "target": "ver",
+   "example": "Nos vemos mañana.",
+   "examplePl": "Do zobaczenia jutro.",
+   "level": "A1"
+  },
+  {
+   "id": "es-cza-15",
+   "pl": "brać, pić coś",
+   "target": "tomar",
+   "example": "Tomo un café.",
+   "examplePl": "Piję kawę.",
+   "level": "A1"
+  },
+  {
+   "id": "es-cza-16",
+   "pl": "dawać",
+   "target": "dar",
+   "example": "¿Me das la sal?",
+   "examplePl": "Podasz mi sól?",
+   "level": "A1"
+  },
+  {
+   "id": "es-cza-17",
+   "pl": "mieszkać",
+   "target": "vivir",
+   "example": "Vivo en Polonia.",
+   "examplePl": "Mieszkam w Polsce.",
+   "level": "A1"
+  },
+  {
+   "id": "es-cza-18",
+   "pl": "pracować",
+   "target": "trabajar",
+   "example": "Trabajo en una empresa.",
+   "examplePl": "Pracuję w firmie.",
+   "level": "A1"
+  },
+  {
+   "id": "es-cza-19",
+   "pl": "rozumieć",
+   "target": "entender",
+   "example": "¿Entiendes?",
+   "examplePl": "Rozumiesz?",
+   "level": "A1"
+  },
+  {
+   "id": "es-cza-20",
+   "pl": "kupować",
+   "target": "comprar",
+   "example": "Compro el pan.",
+   "examplePl": "Kupuję chleb.",
+   "level": "A1"
+  },
+  {
+   "id": "es-cza-21",
+   "pl": "płacić",
+   "target": "pagar",
+   "example": "¿Puedo pagar con tarjeta?",
+   "examplePl": "Czy mogę zapłacić kartą?",
+   "level": "A1"
+  },
+  {
+   "id": "es-cza-22",
+   "pl": "czekać",
+   "target": "esperar",
+   "example": "¡Espera un momento!",
+   "examplePl": "Poczekaj chwilę!",
+   "level": "A1"
+  },
+  {
+   "id": "es-cza-23",
+   "pl": "szukać",
+   "target": "buscar",
+   "example": "Busco un hotel.",
+   "examplePl": "Szukam hotelu.",
+   "level": "A1"
+  },
+  {
+   "id": "es-cza-24",
+   "pl": "znaleźć",
+   "target": "encontrar",
+   "example": "No encuentro las llaves.",
+   "examplePl": "Nie mogę znaleźć kluczy.",
+   "level": "A1"
+  },
+  {
+   "id": "es-cza-25",
+   "pl": "otwierać",
+   "target": "abrir",
+   "example": "Abre la puerta, por favor.",
+   "examplePl": "Otwórz drzwi, proszę.",
+   "level": "A1"
+  },
+  {
+   "id": "es-cza-26",
+   "pl": "zamykać",
+   "target": "cerrar",
+   "example": "La tienda cierra a las ocho.",
+   "examplePl": "Sklep zamykają o ósmej.",
+   "level": "A1"
+  },
+  {
+   "id": "es-cza-27",
+   "pl": "zaczynać",
+   "target": "empezar",
+   "example": "La película empieza a las nueve.",
+   "examplePl": "Film zaczyna się o dziewiątej.",
+   "level": "A1"
+  },
+  {
+   "id": "es-cza-28",
+   "pl": "kończyć",
+   "target": "terminar",
+   "example": "Termino a las cinco.",
+   "examplePl": "Kończę o piątej.",
+   "level": "A1"
+  },
+  {
+   "id": "es-cza-29",
+   "pl": "spać",
+   "target": "dormir",
+   "example": "He dormido bien.",
+   "examplePl": "Dobrze spałem.",
+   "level": "A1"
+  },
+  {
+   "id": "es-cza-30",
+   "pl": "lubię, podoba mi się",
+   "target": "me gusta",
+   "example": "Me gusta la paella.",
+   "examplePl": "Lubię paellę.",
+   "level": "A1"
+  },
+  {
+   "id": "es-cza-31",
+   "pl": "dzwonić",
+   "target": "llamar",
+   "example": "Te llamo luego.",
+   "examplePl": "Zadzwonię później.",
+   "level": "A1"
+  },
+  {
+   "id": "es-cza-32",
+   "pl": "pisać",
+   "target": "escribir",
+   "example": "Escribo un correo.",
+   "examplePl": "Piszę maila.",
+   "level": "A1"
+  },
+  {
+   "id": "es-cza-33",
+   "pl": "czytać",
+   "target": "leer",
+   "example": "Leo el periódico.",
+   "examplePl": "Czytam gazetę.",
+   "level": "A1"
+  },
+  {
+   "id": "es-cza-34",
+   "pl": "słuchać",
+   "target": "escuchar",
+   "example": "Escucho la radio en el coche.",
+   "examplePl": "Słucham radia w samochodzie.",
+   "level": "A1"
+  },
+  {
+   "id": "es-cza-35",
+   "pl": "uczyć się",
+   "target": "aprender",
+   "example": "Estoy aprendiendo español.",
+   "examplePl": "Uczę się hiszpańskiego.",
+   "level": "A1"
+  },
+  {
+   "id": "es-cza-36",
+   "pl": "wracać",
+   "target": "volver",
+   "example": "Vuelvo enseguida.",
+   "examplePl": "Zaraz wracam.",
+   "level": "A1"
+  },
+  {
+   "id": "es-cza-37",
+   "pl": "wychodzić",
+   "target": "salir",
+   "example": "Salgo a las ocho.",
+   "examplePl": "Wychodzę o ósmej.",
+   "level": "A1"
+  },
+  {
+   "id": "es-rod-01",
+   "pl": "mężczyzna",
+   "target": "el hombre",
+   "example": "Ese hombre es mi jefe.",
+   "examplePl": "Ten mężczyzna to mój szef.",
+   "level": "A1"
+  },
+  {
+   "id": "es-rod-02",
+   "pl": "kobieta",
+   "target": "la mujer",
+   "example": "La mujer habla por teléfono.",
+   "examplePl": "Kobieta rozmawia przez telefon.",
+   "level": "A1"
+  },
+  {
+   "id": "es-rod-03",
+   "pl": "dziecko",
+   "target": "el niño",
+   "example": "El niño duerme.",
+   "examplePl": "Dziecko śpi.",
+   "level": "A1"
+  },
+  {
+   "id": "es-rod-04",
+   "pl": "matka",
+   "target": "la madre",
+   "example": "Mi madre vive en Varsovia.",
+   "examplePl": "Moja mama mieszka w Warszawie.",
+   "level": "A1"
+  },
+  {
+   "id": "es-rod-05",
+   "pl": "ojciec",
+   "target": "el padre",
+   "example": "Mi padre está jubilado.",
+   "examplePl": "Mój tata jest na emeryturze.",
+   "level": "A1"
+  },
+  {
+   "id": "es-rod-06",
+   "pl": "brat",
+   "target": "el hermano",
+   "example": "Tengo un hermano.",
+   "examplePl": "Mam brata.",
+   "level": "A1"
+  },
+  {
+   "id": "es-rod-07",
+   "pl": "siostra",
+   "target": "la hermana",
+   "example": "Mi hermana es más joven.",
+   "examplePl": "Moja siostra jest młodsza.",
+   "level": "A1"
+  },
+  {
+   "id": "es-rod-08",
+   "pl": "syn",
+   "target": "el hijo",
+   "example": "Mi hijo va al colegio.",
+   "examplePl": "Mój syn chodzi do szkoły.",
+   "level": "A1"
+  },
+  {
+   "id": "es-rod-09",
+   "pl": "córka",
+   "target": "la hija",
+   "example": "Tengo una hija.",
+   "examplePl": "Mam córkę.",
+   "level": "A1"
+  },
+  {
+   "id": "es-rod-10",
+   "pl": "żona",
+   "target": "la esposa",
+   "example": "Te presento a mi esposa.",
+   "examplePl": "Przedstawiam ci moją żonę.",
+   "level": "A1"
+  },
+  {
+   "id": "es-rod-11",
+   "pl": "mąż",
+   "target": "el marido",
+   "example": "Su marido trabaja en un banco.",
+   "examplePl": "Jej mąż pracuje w banku.",
+   "level": "A1"
+  },
+  {
+   "id": "es-rod-12",
+   "pl": "przyjaciel",
+   "target": "el amigo",
+   "example": "Él es mi mejor amigo.",
+   "examplePl": "On jest moim najlepszym przyjacielem.",
+   "level": "A1"
+  },
+  {
+   "id": "es-rod-13",
+   "pl": "rodzina",
+   "target": "la familia",
+   "example": "Mi familia es grande.",
+   "examplePl": "Moja rodzina jest duża.",
+   "level": "A1"
+  },
+  {
+   "id": "es-rod-14",
+   "pl": "rodzice",
+   "target": "los padres",
+   "example": "Mis padres están de vacaciones.",
+   "examplePl": "Moi rodzice są na wakacjach.",
+   "level": "A1"
+  },
+  {
+   "id": "es-rod-15",
+   "pl": "kolega z pracy",
+   "target": "el compañero de trabajo",
+   "example": "Mi compañero de trabajo está enfermo.",
+   "examplePl": "Mój kolega z pracy jest chory.",
+   "level": "A1"
+  },
+  {
+   "id": "es-czas-01",
+   "pl": "poniedziałek",
+   "target": "el lunes",
+   "example": "Los lunes trabajo mucho.",
+   "examplePl": "W poniedziałki dużo pracuję.",
+   "level": "A1"
+  },
+  {
+   "id": "es-czas-02",
+   "pl": "wtorek",
+   "target": "el martes",
+   "level": "A1"
+  },
+  {
+   "id": "es-czas-03",
+   "pl": "środa",
+   "target": "el miércoles",
+   "level": "A1"
+  },
+  {
+   "id": "es-czas-04",
+   "pl": "czwartek",
+   "target": "el jueves",
+   "level": "A1"
+  },
+  {
+   "id": "es-czas-05",
+   "pl": "piątek",
+   "target": "el viernes",
+   "example": "El viernes por la noche salgo con amigos.",
+   "examplePl": "W piątek wieczorem wychodzę z przyjaciółmi.",
+   "level": "A1"
+  },
+  {
+   "id": "es-czas-06",
+   "pl": "sobota",
+   "target": "el sábado",
+   "level": "A1"
+  },
+  {
+   "id": "es-czas-07",
+   "pl": "niedziela",
+   "target": "el domingo",
+   "example": "Los domingos descanso.",
+   "examplePl": "W niedziele odpoczywam.",
+   "level": "A1"
+  },
+  {
+   "id": "es-czas-08",
+   "pl": "dzień",
+   "target": "el día",
+   "example": "Trabajo ocho horas al día.",
+   "examplePl": "Pracuję osiem godzin dziennie.",
+   "level": "A1"
+  },
+  {
+   "id": "es-czas-09",
+   "pl": "tydzień",
+   "target": "la semana",
+   "example": "Trabajo cinco días a la semana.",
+   "examplePl": "Pracuję pięć dni w tygodniu.",
+   "level": "A1"
+  },
+  {
+   "id": "es-czas-10",
+   "pl": "miesiąc",
+   "target": "el mes",
+   "example": "El mes que viene voy a España.",
+   "examplePl": "W przyszłym miesiącu jadę do Hiszpanii.",
+   "level": "A1"
+  },
+  {
+   "id": "es-czas-11",
+   "pl": "rok",
+   "target": "el año",
+   "example": "Este año estudio español.",
+   "examplePl": "W tym roku uczę się hiszpańskiego.",
+   "level": "A1"
+  },
+  {
+   "id": "es-czas-12",
+   "pl": "dzisiaj",
+   "target": "hoy",
+   "example": "Hoy hace calor.",
+   "examplePl": "Dzisiaj jest gorąco.",
+   "level": "A1"
+  },
+  {
+   "id": "es-czas-13",
+   "pl": "jutro",
+   "target": "mañana",
+   "example": "Nos vemos mañana.",
+   "examplePl": "Do zobaczenia jutro.",
+   "level": "A1"
+  },
+  {
+   "id": "es-czas-14",
+   "pl": "wczoraj",
+   "target": "ayer",
+   "example": "Ayer trabajé mucho.",
+   "examplePl": "Wczoraj dużo pracowałem.",
+   "level": "A1"
+  },
+  {
+   "id": "es-czas-15",
+   "pl": "rano",
+   "target": "por la mañana",
+   "example": "Por la mañana tomo un café.",
+   "examplePl": "Rano piję kawę.",
+   "level": "A1"
+  },
+  {
+   "id": "es-czas-16",
+   "pl": "po południu",
+   "target": "por la tarde",
+   "example": "Nos vemos por la tarde.",
+   "examplePl": "Widzimy się po południu.",
+   "level": "A1"
+  },
+  {
+   "id": "es-czas-17",
+   "pl": "noc",
+   "target": "la noche",
+   "example": "Esta noche estoy en casa.",
+   "examplePl": "Dziś wieczorem jestem w domu.",
+   "level": "A1"
+  },
+  {
+   "id": "es-czas-18",
+   "pl": "teraz",
+   "target": "ahora",
+   "example": "Ahora no puedo.",
+   "examplePl": "Teraz nie mogę.",
+   "level": "A1"
+  },
+  {
+   "id": "es-czas-19",
+   "pl": "która godzina?",
+   "target": "¿qué hora es?",
+   "example": "Perdone, ¿qué hora es? Son las tres.",
+   "examplePl": "Przepraszam, która godzina? Jest trzecia.",
+   "level": "A1"
+  },
+  {
+   "id": "es-czas-20",
+   "pl": "godzina",
+   "target": "la hora",
+   "example": "El viaje dura una hora.",
+   "examplePl": "Podróż trwa godzinę.",
+   "level": "A1"
+  },
+  {
+   "id": "es-czas-21",
+   "pl": "minuta",
+   "target": "el minuto",
+   "example": "Llego en cinco minutos.",
+   "examplePl": "Będę za pięć minut.",
+   "level": "A1"
+  },
+  {
+   "id": "es-czas-22",
+   "pl": "później",
+   "target": "más tarde",
+   "example": "Te llamo más tarde.",
+   "examplePl": "Zadzwonię do ciebie później.",
+   "level": "A1"
+  },
+  {
+   "id": "es-czas-23",
+   "pl": "późno",
+   "target": "tarde",
+   "example": "Es tarde, tengo que irme.",
+   "examplePl": "Jest późno, muszę iść.",
+   "level": "A1"
+  },
+  {
+   "id": "es-czas-24",
+   "pl": "wcześnie",
+   "target": "temprano",
+   "example": "Mañana me levanto temprano.",
+   "examplePl": "Jutro wstaję wcześnie.",
+   "level": "A1"
+  },
+  {
+   "id": "es-czas-25",
+   "pl": "zawsze",
+   "target": "siempre",
+   "example": "Él siempre llega tarde.",
+   "examplePl": "On zawsze się spóźnia.",
+   "level": "A1"
+  },
+  {
+   "id": "es-czas-26",
+   "pl": "nigdy",
+   "target": "nunca",
+   "example": "Nunca bebo café por la noche.",
+   "examplePl": "Nigdy nie piję kawy wieczorem.",
+   "level": "A1"
+  },
+  {
+   "id": "es-jed-01",
+   "pl": "woda",
+   "target": "el agua",
+   "example": "Quiero un vaso de agua.",
+   "examplePl": "Chcę szklankę wody.",
+   "level": "A1"
+  },
+  {
+   "id": "es-jed-02",
+   "pl": "kawa",
+   "target": "el café",
+   "example": "Un café con leche, por favor.",
+   "examplePl": "Kawę z mlekiem, proszę.",
+   "level": "A1"
+  },
+  {
+   "id": "es-jed-03",
+   "pl": "herbata",
+   "target": "el té",
+   "example": "Tomo un té con limón.",
+   "examplePl": "Piję herbatę z cytryną.",
+   "level": "A1"
+  },
+  {
+   "id": "es-jed-04",
+   "pl": "piwo",
+   "target": "la cerveza",
+   "example": "Una cerveza, por favor.",
+   "examplePl": "Piwo, proszę.",
+   "level": "A1"
+  },
+  {
+   "id": "es-jed-05",
+   "pl": "wino",
+   "target": "el vino",
+   "example": "¿Vino tinto o blanco?",
+   "examplePl": "Wino czerwone czy białe?",
+   "level": "A1"
+  },
+  {
+   "id": "es-jed-06",
+   "pl": "mleko",
+   "target": "la leche",
+   "example": "No tomo leche.",
+   "examplePl": "Nie piję mleka.",
+   "level": "A1"
+  },
+  {
+   "id": "es-jed-07",
+   "pl": "chleb",
+   "target": "el pan",
+   "example": "El pan está fresco.",
+   "examplePl": "Chleb jest świeży.",
+   "level": "A1"
+  },
+  {
+   "id": "es-jed-08",
+   "pl": "ser",
+   "target": "el queso",
+   "example": "Me gusta el queso.",
+   "examplePl": "Lubię ser.",
+   "level": "A1"
+  },
+  {
+   "id": "es-jed-09",
+   "pl": "mięso",
+   "target": "la carne",
+   "example": "No como carne.",
+   "examplePl": "Nie jem mięsa.",
+   "level": "A1"
+  },
+  {
+   "id": "es-jed-10",
+   "pl": "ryba",
+   "target": "el pescado",
+   "example": "El pescado está muy rico.",
+   "examplePl": "Ryba jest bardzo smaczna.",
+   "level": "A1"
+  },
+  {
+   "id": "es-jed-11",
+   "pl": "kurczak",
+   "target": "el pollo",
+   "example": "Pollo con patatas.",
+   "examplePl": "Kurczak z ziemniakami.",
+   "level": "A1"
+  },
+  {
+   "id": "es-jed-12",
+   "pl": "jajko",
+   "target": "el huevo",
+   "example": "Dos huevos fritos.",
+   "examplePl": "Dwa jajka sadzone.",
+   "level": "A1"
+  },
+  {
+   "id": "es-jed-13",
+   "pl": "owoce",
+   "target": "la fruta",
+   "example": "Como fruta todos los días.",
+   "examplePl": "Codziennie jem owoce.",
+   "level": "A1"
+  },
+  {
+   "id": "es-jed-14",
+   "pl": "warzywa",
+   "target": "la verdura",
+   "example": "La verdura es sana.",
+   "examplePl": "Warzywa są zdrowe.",
+   "level": "A1"
+  },
+  {
+   "id": "es-jed-15",
+   "pl": "jabłko",
+   "target": "la manzana",
+   "example": "Una manzana al día.",
+   "examplePl": "Jedno jabłko dziennie.",
+   "level": "A1"
+  },
+  {
+   "id": "es-jed-16",
+   "pl": "ziemniaki",
+   "target": "las patatas",
+   "example": "Patatas fritas, por favor.",
+   "examplePl": "Frytki, proszę.",
+   "level": "A1"
+  },
+  {
+   "id": "es-jed-17",
+   "pl": "makaron",
+   "target": "la pasta",
+   "example": "La pasta está lista.",
+   "examplePl": "Makaron jest gotowy.",
+   "level": "A1"
+  },
+  {
+   "id": "es-jed-18",
+   "pl": "ryż",
+   "target": "el arroz",
+   "example": "Arroz con verduras.",
+   "examplePl": "Ryż z warzywami.",
+   "level": "A1"
+  },
+  {
+   "id": "es-jed-19",
+   "pl": "sól",
+   "target": "la sal",
+   "example": "¿Me pasas la sal?",
+   "examplePl": "Podasz mi sól?",
+   "level": "A1"
+  },
+  {
+   "id": "es-jed-20",
+   "pl": "cukier",
+   "target": "el azúcar",
+   "example": "El café sin azúcar.",
+   "examplePl": "Kawa bez cukru.",
+   "level": "A1"
+  },
+  {
+   "id": "es-jed-21",
+   "pl": "śniadanie",
+   "target": "el desayuno",
+   "example": "El desayuno es a las siete.",
+   "examplePl": "Śniadanie jest o siódmej.",
+   "level": "A1"
+  },
+  {
+   "id": "es-jed-22",
+   "pl": "obiad, główny posiłek",
+   "target": "la comida",
+   "example": "La comida es a las dos.",
+   "examplePl": "Obiad jest o drugiej.",
+   "level": "A1"
+  },
+  {
+   "id": "es-jed-23",
+   "pl": "kolacja",
+   "target": "la cena",
+   "example": "¿Salimos a cenar?",
+   "examplePl": "Idziemy na kolację na miasto?",
+   "level": "A1"
+  },
+  {
+   "id": "es-jed-24",
+   "pl": "karta dań",
+   "target": "la carta",
+   "example": "La carta, por favor.",
+   "examplePl": "Kartę, proszę.",
+   "level": "A1"
+  },
+  {
+   "id": "es-jed-25",
+   "pl": "rachunek w restauracji",
+   "target": "la cuenta",
+   "example": "La cuenta, por favor.",
+   "examplePl": "Rachunek, proszę.",
+   "level": "A1"
+  },
+  {
+   "id": "es-jed-26",
+   "pl": "stolik dla dwóch osób",
+   "target": "una mesa para dos",
+   "example": "Quisiera una mesa para dos.",
+   "examplePl": "Poproszę stolik dla dwóch osób.",
+   "level": "A1"
+  },
+  {
+   "id": "es-jed-27",
+   "pl": "pyszny",
+   "target": "riquísimo",
+   "example": "¡La paella está riquísima!",
+   "examplePl": "Paella jest pyszna!",
+   "level": "A1"
+  },
+  {
+   "id": "es-jed-28",
+   "pl": "jestem głodny",
+   "target": "tengo hambre",
+   "example": "Tengo hambre, vamos a comer.",
+   "examplePl": "Jestem głodny, chodźmy coś zjeść.",
+   "level": "A1"
+  },
+  {
+   "id": "es-jed-29",
+   "pl": "chce mi się pić",
+   "target": "tengo sed",
+   "example": "Tengo sed, ¿hay agua?",
+   "examplePl": "Chce mi się pić, jest woda?",
+   "level": "A1"
+  },
+  {
+   "id": "es-dom-01",
+   "pl": "dom",
+   "target": "la casa",
+   "example": "Mi casa está cerca del centro.",
+   "examplePl": "Mój dom jest blisko centrum.",
+   "level": "A1"
+  },
+  {
+   "id": "es-dom-02",
+   "pl": "mieszkanie",
+   "target": "el piso",
+   "example": "Vivo en un piso en el centro.",
+   "examplePl": "Mieszkam w mieszkaniu w centrum.",
+   "level": "A1"
+  },
+  {
+   "id": "es-dom-03",
+   "pl": "pokój",
+   "target": "la habitación",
+   "example": "La habitación es pequeña.",
+   "examplePl": "Pokój jest mały.",
+   "level": "A1"
+  },
+  {
+   "id": "es-dom-04",
+   "pl": "kuchnia",
+   "target": "la cocina",
+   "example": "Mi esposa está en la cocina.",
+   "examplePl": "Moja żona jest w kuchni.",
+   "level": "A1"
+  },
+  {
+   "id": "es-dom-05",
+   "pl": "łazienka",
+   "target": "el baño",
+   "example": "¿Dónde está el baño?",
+   "examplePl": "Gdzie jest łazienka?",
+   "level": "A1"
+  },
+  {
+   "id": "es-dom-06",
+   "pl": "sypialnia",
+   "target": "el dormitorio",
+   "example": "El dormitorio es grande.",
+   "examplePl": "Sypialnia jest duża.",
+   "level": "A1"
+  },
+  {
+   "id": "es-dom-07",
+   "pl": "drzwi",
+   "target": "la puerta",
+   "example": "Cierra la puerta, por favor.",
+   "examplePl": "Zamknij drzwi, proszę.",
+   "level": "A1"
+  },
+  {
+   "id": "es-dom-08",
+   "pl": "okno",
+   "target": "la ventana",
+   "example": "¡Abre la ventana!",
+   "examplePl": "Otwórz okno!",
+   "level": "A1"
+  },
+  {
+   "id": "es-dom-09",
+   "pl": "stół",
+   "target": "la mesa",
+   "example": "Las llaves están en la mesa.",
+   "examplePl": "Klucze są na stole.",
+   "level": "A1"
+  },
+  {
+   "id": "es-dom-10",
+   "pl": "krzesło",
+   "target": "la silla",
+   "example": "Coge una silla.",
+   "examplePl": "Weź krzesło.",
+   "level": "A1"
+  },
+  {
+   "id": "es-dom-11",
+   "pl": "łóżko",
+   "target": "la cama",
+   "example": "Me voy a la cama.",
+   "examplePl": "Idę do łóżka.",
+   "level": "A1"
+  },
+  {
+   "id": "es-dom-12",
+   "pl": "klucz",
+   "target": "la llave",
+   "example": "He perdido las llaves.",
+   "examplePl": "Zgubiłem klucze.",
+   "level": "A1"
+  },
+  {
+   "id": "es-dom-13",
+   "pl": "ogród",
+   "target": "el jardín",
+   "example": "Los niños juegan en el jardín.",
+   "examplePl": "Dzieci bawią się w ogrodzie.",
+   "level": "A1"
+  },
+  {
+   "id": "es-dom-14",
+   "pl": "schody",
+   "target": "las escaleras",
+   "example": "Subo por las escaleras.",
+   "examplePl": "Wchodzę schodami.",
+   "level": "A1"
+  },
+  {
+   "id": "es-dom-15",
+   "pl": "telefon",
+   "target": "el teléfono",
+   "example": "El teléfono no funciona.",
+   "examplePl": "Telefon nie działa.",
+   "level": "A1"
+  },
+  {
+   "id": "es-mia-01",
+   "pl": "miasto",
+   "target": "la ciudad",
+   "example": "Madrid es una ciudad muy bonita.",
+   "examplePl": "Madryt to bardzo ładne miasto.",
+   "level": "A1"
+  },
+  {
+   "id": "es-mia-02",
+   "pl": "ulica",
+   "target": "la calle",
+   "example": "Vivo en la calle Mayor.",
+   "examplePl": "Mieszkam przy ulicy Mayor.",
+   "level": "A1"
+  },
+  {
+   "id": "es-mia-03",
+   "pl": "plac",
+   "target": "la plaza",
+   "example": "Nos vemos en la plaza.",
+   "examplePl": "Spotkajmy się na placu.",
+   "level": "A1"
+  },
+  {
+   "id": "es-mia-04",
+   "pl": "dworzec",
+   "target": "la estación",
+   "example": "¿Dónde está la estación?",
+   "examplePl": "Gdzie jest dworzec?",
+   "level": "A1"
+  },
+  {
+   "id": "es-mia-05",
+   "pl": "sklep",
+   "target": "la tienda",
+   "example": "La tienda está cerrada.",
+   "examplePl": "Sklep jest zamknięty.",
+   "level": "A1"
+  },
+  {
+   "id": "es-mia-06",
+   "pl": "supermarket",
+   "target": "el supermercado",
+   "example": "Voy al supermercado.",
+   "examplePl": "Idę do supermarketu.",
+   "level": "A1"
+  },
+  {
+   "id": "es-mia-07",
+   "pl": "apteka",
+   "target": "la farmacia",
+   "example": "¿Hay una farmacia cerca?",
+   "examplePl": "Czy jest tu w pobliżu apteka?",
+   "level": "A1"
+  },
+  {
+   "id": "es-mia-08",
+   "pl": "szpital",
+   "target": "el hospital",
+   "example": "El hospital está lejos.",
+   "examplePl": "Szpital jest daleko.",
+   "level": "A1"
+  },
+  {
+   "id": "es-mia-09",
+   "pl": "bank",
+   "target": "el banco",
+   "example": "El banco abre a las nueve.",
+   "examplePl": "Bank otwierają o dziewiątej.",
+   "level": "A1"
+  },
+  {
+   "id": "es-mia-10",
+   "pl": "poczta",
+   "target": "la oficina de correos",
+   "example": "Busco la oficina de correos.",
+   "examplePl": "Szukam poczty.",
+   "level": "A1"
+  },
+  {
+   "id": "es-mia-11",
+   "pl": "kościół",
+   "target": "la iglesia",
+   "example": "La iglesia está en el centro.",
+   "examplePl": "Kościół jest w centrum.",
+   "level": "A1"
+  },
+  {
+   "id": "es-mia-12",
+   "pl": "hotel",
+   "target": "el hotel",
+   "example": "El hotel está cerca de la playa.",
+   "examplePl": "Hotel jest blisko plaży.",
+   "level": "A1"
+  },
+  {
+   "id": "es-mia-13",
+   "pl": "restauracja",
+   "target": "el restaurante",
+   "example": "¿Conoces un buen restaurante?",
+   "examplePl": "Znasz dobrą restaurację?",
+   "level": "A1"
+  },
+  {
+   "id": "es-mia-14",
+   "pl": "gdzie jest?",
+   "target": "¿dónde está?",
+   "example": "¿Dónde está el baño?",
+   "examplePl": "Gdzie jest łazienka?",
+   "level": "A1"
+  },
+  {
+   "id": "es-mia-15",
+   "pl": "w lewo",
+   "target": "a la izquierda",
+   "example": "Gire a la izquierda en el semáforo.",
+   "examplePl": "Proszę skręcić w lewo na światłach.",
+   "level": "A1"
+  },
+  {
+   "id": "es-mia-16",
+   "pl": "w prawo",
+   "target": "a la derecha",
+   "example": "El bar está a la derecha.",
+   "examplePl": "Bar jest po prawej.",
+   "level": "A1"
+  },
+  {
+   "id": "es-mia-17",
+   "pl": "prosto",
+   "target": "todo recto",
+   "example": "Siga todo recto.",
+   "examplePl": "Proszę jechać cały czas prosto.",
+   "level": "A1"
+  },
+  {
+   "id": "es-mia-18",
+   "pl": "blisko",
+   "target": "cerca",
+   "example": "La estación está cerca.",
+   "examplePl": "Dworzec jest blisko.",
+   "level": "A1"
+  },
+  {
+   "id": "es-mia-19",
+   "pl": "daleko",
+   "target": "lejos",
+   "example": "¿Está lejos de aquí?",
+   "examplePl": "Czy to daleko stąd?",
+   "level": "A1"
+  },
+  {
+   "id": "es-mia-20",
+   "pl": "tutaj",
+   "target": "aquí",
+   "example": "Espero aquí.",
+   "examplePl": "Czekam tutaj.",
+   "level": "A1"
+  },
+  {
+   "id": "es-mia-21",
+   "pl": "tam",
+   "target": "allí",
+   "example": "El aparcamiento está allí.",
+   "examplePl": "Parking jest tam.",
+   "level": "A1"
+  },
+  {
+   "id": "es-mia-22",
+   "pl": "skrzyżowanie",
+   "target": "el cruce",
+   "example": "En el próximo cruce, gire a la derecha.",
+   "examplePl": "Na następnym skrzyżowaniu proszę skręcić w prawo.",
+   "level": "A1"
+  },
+  {
+   "id": "es-mia-23",
+   "pl": "światła drogowe",
+   "target": "el semáforo",
+   "example": "El semáforo está en rojo.",
+   "examplePl": "Światło jest czerwone.",
+   "level": "A1"
+  },
+  {
+   "id": "es-tra-01",
+   "pl": "samochód",
+   "target": "el coche",
+   "example": "El coche está en el garaje.",
+   "examplePl": "Samochód jest w garażu.",
+   "level": "A1"
+  },
+  {
+   "id": "es-tra-02",
+   "pl": "autobus",
+   "target": "el autobús",
+   "example": "Cojo el autobús número tres.",
+   "examplePl": "Jadę autobusem numer trzy.",
+   "level": "A1"
+  },
+  {
+   "id": "es-tra-03",
+   "pl": "pociąg",
+   "target": "el tren",
+   "example": "El tren sale a las nueve.",
+   "examplePl": "Pociąg odjeżdża o dziewiątej.",
+   "level": "A1"
+  },
+  {
+   "id": "es-tra-04",
+   "pl": "samolot",
+   "target": "el avión",
+   "example": "El avión llega con retraso.",
+   "examplePl": "Samolot jest opóźniony.",
+   "level": "A1"
+  },
+  {
+   "id": "es-tra-05",
+   "pl": "lotnisko",
+   "target": "el aeropuerto",
+   "example": "¿Cómo llego al aeropuerto?",
+   "examplePl": "Jak dojadę na lotnisko?",
+   "level": "A1"
+  },
+  {
+   "id": "es-tra-06",
+   "pl": "bilet",
+   "target": "el billete",
+   "example": "Un billete para Madrid, por favor.",
+   "examplePl": "Bilet do Madrytu, proszę.",
+   "level": "A1"
+  },
+  {
+   "id": "es-tra-07",
+   "pl": "kierowca",
+   "target": "el conductor",
+   "example": "El conductor es muy bueno.",
+   "examplePl": "Kierowca jest bardzo dobry.",
+   "level": "A1"
+  },
+  {
+   "id": "es-tra-08",
+   "pl": "prowadzić samochód",
+   "target": "conducir",
+   "example": "Conduzco todos los días.",
+   "examplePl": "Prowadzę codziennie.",
+   "level": "A1"
+  },
+  {
+   "id": "es-tra-09",
+   "pl": "parking",
+   "target": "el aparcamiento",
+   "example": "¿Hay un aparcamiento cerca?",
+   "examplePl": "Czy jest w pobliżu parking?",
+   "level": "A1"
+  },
+  {
+   "id": "es-tra-10",
+   "pl": "benzyna",
+   "target": "la gasolina",
+   "example": "Lleno de gasolina, por favor.",
+   "examplePl": "Do pełna benzyną, proszę.",
+   "level": "A1"
+  },
+  {
+   "id": "es-tra-11",
+   "pl": "olej napędowy",
+   "target": "el gasóleo",
+   "example": "Este coche es de gasóleo.",
+   "examplePl": "Ten samochód jeździ na olej napędowy.",
+   "level": "A1"
+  },
+  {
+   "id": "es-tra-12",
+   "pl": "stacja benzynowa",
+   "target": "la gasolinera",
+   "example": "¿Hay una gasolinera cerca de aquí?",
+   "examplePl": "Czy jest tu w pobliżu stacja benzynowa?",
+   "level": "A1"
+  },
+  {
+   "id": "es-tra-13",
+   "pl": "autostrada",
+   "target": "la autopista",
+   "example": "Vamos por la autopista.",
+   "examplePl": "Jedziemy autostradą.",
+   "level": "A1"
+  },
+  {
+   "id": "es-tra-14",
+   "pl": "korek uliczny",
+   "target": "el atasco",
+   "example": "Hay un atasco en la autopista.",
+   "examplePl": "Na autostradzie jest korek.",
+   "level": "A1"
+  },
+  {
+   "id": "es-tra-15",
+   "pl": "koło, opona",
+   "target": "la rueda",
+   "example": "Tengo una rueda pinchada.",
+   "examplePl": "Mam przebitą oponę.",
+   "level": "A1"
+  },
+  {
+   "id": "es-tra-16",
+   "pl": "wypadek",
+   "target": "el accidente",
+   "example": "Ha habido un accidente.",
+   "examplePl": "Był wypadek.",
+   "level": "A1"
+  },
+  {
+   "id": "es-tra-17",
+   "pl": "podróż",
+   "target": "el viaje",
+   "example": "¡Buen viaje!",
+   "examplePl": "Szerokiej drogi!",
+   "level": "A1"
+  },
+  {
+   "id": "es-tra-18",
+   "pl": "walizka",
+   "target": "la maleta",
+   "example": "Mi maleta pesa mucho.",
+   "examplePl": "Moja walizka jest bardzo ciężka.",
+   "level": "A1"
+  },
+  {
+   "id": "es-tra-19",
+   "pl": "odjazd",
+   "target": "la salida",
+   "example": "La salida es a las ocho.",
+   "examplePl": "Odjazd jest o ósmej.",
+   "level": "A1"
+  },
+  {
+   "id": "es-tra-20",
+   "pl": "przyjazd",
+   "target": "la llegada",
+   "example": "La llegada es a las diez.",
+   "examplePl": "Przyjazd jest o dziesiątej.",
+   "level": "A1"
+  },
+  {
+   "id": "es-tra-21",
+   "pl": "ciężarówka",
+   "target": "el camión",
+   "example": "El camión es demasiado grande.",
+   "examplePl": "Ciężarówka jest za duża.",
+   "level": "A1"
+  },
+  {
+   "id": "es-tra-22",
+   "pl": "śmieciarka",
+   "target": "el camión de la basura",
+   "example": "El camión de la basura pasa los martes.",
+   "examplePl": "Śmieciarka przyjeżdża we wtorki.",
+   "level": "A1"
+  },
+  {
+   "id": "es-prz-01",
+   "pl": "duży",
+   "target": "grande",
+   "example": "La casa es grande.",
+   "examplePl": "Dom jest duży.",
+   "level": "A1"
+  },
+  {
+   "id": "es-prz-02",
+   "pl": "mały",
+   "target": "pequeño",
+   "example": "Una habitación pequeña.",
+   "examplePl": "Mały pokój.",
+   "level": "A1"
+  },
+  {
+   "id": "es-prz-03",
+   "pl": "dobry",
+   "target": "bueno",
+   "example": "Un buen café.",
+   "examplePl": "Dobra kawa.",
+   "level": "A1"
+  },
+  {
+   "id": "es-prz-04",
+   "pl": "zły",
+   "target": "malo",
+   "example": "Hace mal tiempo.",
+   "examplePl": "Jest zła pogoda.",
+   "level": "A1"
+  },
+  {
+   "id": "es-prz-05",
+   "pl": "ładny",
+   "target": "bonito",
+   "example": "¡Qué día tan bonito!",
+   "examplePl": "Jaki ładny dzień!",
+   "level": "A1"
+  },
+  {
+   "id": "es-prz-06",
+   "pl": "brzydki",
+   "target": "feo",
+   "example": "El edificio es feo.",
+   "examplePl": "Budynek jest brzydki.",
+   "level": "A1"
+  },
+  {
+   "id": "es-prz-07",
+   "pl": "nowy",
+   "target": "nuevo",
+   "example": "Tengo un coche nuevo.",
+   "examplePl": "Mam nowy samochód.",
+   "level": "A1"
+  },
+  {
+   "id": "es-prz-08",
+   "pl": "stary",
+   "target": "viejo",
+   "example": "El camión es viejo.",
+   "examplePl": "Ciężarówka jest stara.",
+   "level": "A1"
+  },
+  {
+   "id": "es-prz-09",
+   "pl": "młody",
+   "target": "joven",
+   "example": "Mi jefe es joven.",
+   "examplePl": "Mój szef jest młody.",
+   "level": "A1"
+  },
+  {
+   "id": "es-prz-10",
+   "pl": "drogi",
+   "target": "caro",
+   "example": "Es demasiado caro.",
+   "examplePl": "To za drogie.",
+   "level": "A1"
+  },
+  {
+   "id": "es-prz-11",
+   "pl": "tani",
+   "target": "barato",
+   "example": "Este hotel es barato.",
+   "examplePl": "Ten hotel jest tani.",
+   "level": "A1"
+  },
+  {
+   "id": "es-prz-12",
+   "pl": "gorąco, o pogodzie",
+   "target": "hace calor",
+   "example": "Hoy hace calor.",
+   "examplePl": "Dzisiaj jest gorąco.",
+   "level": "A1"
+  },
+  {
+   "id": "es-prz-13",
+   "pl": "zimny",
+   "target": "frío",
+   "example": "Hoy hace frío.",
+   "examplePl": "Dzisiaj jest zimno.",
+   "level": "A1"
+  },
+  {
+   "id": "es-prz-14",
+   "pl": "szybki",
+   "target": "rápido",
+   "example": "El tren es rápido.",
+   "examplePl": "Pociąg jest szybki.",
+   "level": "A1"
+  },
+  {
+   "id": "es-prz-15",
+   "pl": "powolny",
+   "target": "lento",
+   "example": "El tráfico es lento.",
+   "examplePl": "Ruch jest powolny.",
+   "level": "A1"
+  },
+  {
+   "id": "es-prz-16",
+   "pl": "łatwy",
+   "target": "fácil",
+   "example": "El español es fácil.",
+   "examplePl": "Hiszpański jest łatwy.",
+   "level": "A1"
+  },
+  {
+   "id": "es-prz-17",
+   "pl": "trudny",
+   "target": "difícil",
+   "example": "Es un trabajo difícil.",
+   "examplePl": "To trudna praca.",
+   "level": "A1"
+  },
+  {
+   "id": "es-prz-18",
+   "pl": "zmęczony",
+   "target": "cansado",
+   "example": "Hoy estoy muy cansado.",
+   "examplePl": "Dzisiaj jestem bardzo zmęczony.",
+   "level": "A1"
+  },
+  {
+   "id": "es-prz-19",
+   "pl": "zadowolony",
+   "target": "contento",
+   "example": "Estoy contento de verte.",
+   "examplePl": "Cieszę się, że cię widzę.",
+   "level": "A1"
+  },
+  {
+   "id": "es-prz-20",
+   "pl": "chory",
+   "target": "enfermo",
+   "example": "Mi hijo está enfermo.",
+   "examplePl": "Mój syn jest chory.",
+   "level": "A1"
+  },
+  {
+   "id": "es-prz-21",
+   "pl": "wolny, niezajęty",
+   "target": "libre",
+   "example": "¿Está libre este asiento?",
+   "examplePl": "Czy to miejsce jest wolne?",
+   "level": "A1"
+  },
+  {
+   "id": "es-prz-22",
+   "pl": "zajęty",
+   "target": "ocupado",
+   "example": "El baño está ocupado.",
+   "examplePl": "Łazienka jest zajęta.",
+   "level": "A1"
+  },
+  {
+   "id": "es-prz-23",
+   "pl": "otwarty",
+   "target": "abierto",
+   "example": "La tienda está abierta.",
+   "examplePl": "Sklep jest otwarty.",
+   "level": "A1"
+  },
+  {
+   "id": "es-prz-24",
+   "pl": "zamknięty",
+   "target": "cerrado",
+   "example": "El museo está cerrado los lunes.",
+   "examplePl": "Muzeum jest zamknięte w poniedziałki.",
+   "level": "A1"
+  },
+  {
+   "id": "es-prz-25",
+   "pl": "pełny",
+   "target": "lleno",
+   "example": "El depósito está lleno.",
+   "examplePl": "Bak jest pełny.",
+   "level": "A1"
+  },
+  {
+   "id": "es-prz-26",
+   "pl": "pusty",
+   "target": "vacío",
+   "example": "El contenedor está vacío.",
+   "examplePl": "Kontener jest pusty.",
+   "level": "A1"
+  },
+  {
+   "id": "es-zak-01",
+   "pl": "ile kosztuje?",
+   "target": "¿cuánto cuesta?",
+   "example": "¿Cuánto cuesta esto?",
+   "examplePl": "Ile to kosztuje?",
+   "level": "A1"
+  },
+  {
+   "id": "es-zak-02",
+   "pl": "chciałbym",
+   "target": "quisiera",
+   "example": "Quisiera esto, por favor.",
+   "examplePl": "Chciałbym to, proszę.",
+   "level": "A1"
+  },
+  {
+   "id": "es-zak-03",
+   "pl": "pieniądze",
+   "target": "el dinero",
+   "example": "No tengo dinero.",
+   "examplePl": "Nie mam pieniędzy.",
+   "level": "A1"
+  },
+  {
+   "id": "es-zak-04",
+   "pl": "karta płatnicza",
+   "target": "la tarjeta",
+   "example": "¿Puedo pagar con tarjeta?",
+   "examplePl": "Czy mogę zapłacić kartą?",
+   "level": "A1"
+  },
+  {
+   "id": "es-zak-05",
+   "pl": "gotówką",
+   "target": "en efectivo",
+   "example": "Pago en efectivo.",
+   "examplePl": "Płacę gotówką.",
+   "level": "A1"
+  },
+  {
+   "id": "es-zak-06",
+   "pl": "paragon",
+   "target": "el recibo",
+   "example": "Aquí tiene el recibo.",
+   "examplePl": "Oto paragon.",
+   "level": "A1"
+  },
+  {
+   "id": "es-zak-07",
+   "pl": "kasa",
+   "target": "la caja",
+   "example": "Se paga en la caja.",
+   "examplePl": "Płaci się przy kasie.",
+   "level": "A1"
+  },
+  {
+   "id": "es-zak-08",
+   "pl": "zniżka",
+   "target": "el descuento",
+   "example": "¿Hay descuento?",
+   "examplePl": "Czy jest zniżka?",
+   "level": "A1"
+  },
+  {
+   "id": "es-zak-09",
+   "pl": "rozmiar",
+   "target": "la talla",
+   "example": "¿Qué talla tiene?",
+   "examplePl": "Jaki ma pan rozmiar?",
+   "level": "A1"
+  },
+  {
+   "id": "es-zak-10",
+   "pl": "za dużo, zbyt",
+   "target": "demasiado",
+   "example": "Es demasiado grande.",
+   "examplePl": "To jest za duże.",
+   "level": "A1"
+  },
+  {
+   "id": "es-pra-01",
+   "pl": "praca",
+   "target": "el trabajo",
+   "example": "Voy al trabajo a las ocho.",
+   "examplePl": "Idę do pracy o ósmej.",
+   "level": "A1"
+  },
+  {
+   "id": "es-pra-02",
+   "pl": "biuro",
+   "target": "la oficina",
+   "example": "Estoy en la oficina.",
+   "examplePl": "Jestem w biurze.",
+   "level": "A1"
+  },
+  {
+   "id": "es-pra-03",
+   "pl": "szef",
+   "target": "el jefe",
+   "example": "El jefe está en una reunión.",
+   "examplePl": "Szef jest na spotkaniu.",
+   "level": "A1"
+  },
+  {
+   "id": "es-pra-04",
+   "pl": "spotkanie",
+   "target": "la reunión",
+   "example": "Tengo una reunión a las diez.",
+   "examplePl": "Mam spotkanie o dziesiątej.",
+   "level": "A1"
+  },
+  {
+   "id": "es-pra-05",
+   "pl": "firma",
+   "target": "la empresa",
+   "example": "Trabajo en una empresa grande.",
+   "examplePl": "Pracuję w dużej firmie.",
+   "level": "A1"
+  },
+  {
+   "id": "es-pra-06",
+   "pl": "pracownik",
+   "target": "el empleado",
+   "example": "La empresa tiene cien empleados.",
+   "examplePl": "Firma ma stu pracowników.",
+   "level": "A1"
+  },
+  {
+   "id": "es-pra-07",
+   "pl": "e-mail",
+   "target": "el correo electrónico",
+   "example": "Te mando un correo electrónico.",
+   "examplePl": "Wyślę ci maila.",
+   "level": "A1"
+  },
+  {
+   "id": "es-pra-08",
+   "pl": "komputer",
+   "target": "el ordenador",
+   "example": "El ordenador va muy lento.",
+   "examplePl": "Komputer działa bardzo wolno.",
+   "level": "A1"
+  },
+  {
+   "id": "es-pra-09",
+   "pl": "problem",
+   "target": "el problema",
+   "example": "¡No hay problema!",
+   "examplePl": "Żaden problem!",
+   "level": "A1"
+  },
+  {
+   "id": "es-pra-10",
+   "pl": "zmiana w pracy",
+   "target": "el turno",
+   "example": "Hoy tengo el turno de noche.",
+   "examplePl": "Dzisiaj mam nocną zmianę.",
+   "level": "A1"
+  },
+  {
+   "id": "es-pra-11",
+   "pl": "urlop, wakacje",
+   "target": "las vacaciones",
+   "example": "Me voy de vacaciones en agosto.",
+   "examplePl": "W sierpniu jadę na urlop.",
+   "level": "A1"
+  },
+  {
+   "id": "es-pra-12",
+   "pl": "odpady",
+   "target": "los residuos",
+   "example": "Los residuos se recogen por la mañana.",
+   "examplePl": "Odpady odbierane są rano.",
+   "level": "A1"
+  },
+  {
+   "id": "es-pra-13",
+   "pl": "recykling",
+   "target": "el reciclaje",
+   "example": "El reciclaje es muy importante.",
+   "examplePl": "Recykling jest bardzo ważny.",
+   "level": "A1"
+  }
+ ],
+ "lectures": [
+  {
+   "id": "g01",
+   "title": "1. Wymowa – jak czytać po hiszpańsku",
+   "segments": [
+    {
+     "lang": "pl",
+     "text": "Hiszpański czyta się bardzo regularnie. Poznaj kilka różnic w stosunku do polskiego.",
+     "pause": 500
+    },
+    {
+     "lang": "pl",
+     "text": "Litera h jest zawsze niema.",
+     "pause": 500
+    },
+    {
+     "lang": "es",
+     "text": "hola, hotel, hablar",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Litera j, a także g przed e oraz i, brzmią jak mocne polskie ch.",
+     "pause": 500
+    },
+    {
+     "lang": "es",
+     "text": "jamón, Juan, gente, girar",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Podwójne l czytamy podobnie do polskiego j.",
+     "pause": 500
+    },
+    {
+     "lang": "es",
+     "text": "llamar, calle, paella",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Litera ñ to polskie ń.",
+     "pause": 500
+    },
+    {
+     "lang": "es",
+     "text": "España, mañana, niño",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "C przed e oraz i, a także z, w Hiszpanii wymawiamy jak angielskie th, z językiem między zębami.",
+     "pause": 500
+    },
+    {
+     "lang": "es",
+     "text": "cena, gracias, zapato",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "W pozostałych przypadkach c to k. Qu przed e oraz i to też k.",
+     "pause": 500
+    },
+    {
+     "lang": "es",
+     "text": "casa, queso, aquí",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Pojedyncze r jest krótkie, a podwójne r albo r na początku słowa mocno wibruje. Porównaj.",
+     "pause": 500
+    },
+    {
+     "lang": "es",
+     "text": "pero, perro. rápido.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Litery v i b brzmią niemal tak samo.",
+     "pause": 500
+    },
+    {
+     "lang": "es",
+     "text": "vaso, bueno, vino",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Kreska nad samogłoską pokazuje, którą sylabę akcentujemy.",
+     "pause": 500
+    },
+    {
+     "lang": "es",
+     "text": "café, teléfono, inglés",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Teraz powtarzaj za lektorem.",
+     "pause": 500
+    },
+    {
+     "lang": "es",
+     "text": "Hola, ¿qué tal?",
+     "pause": 3500
+    },
+    {
+     "lang": "es",
+     "text": "Me llamo Juan.",
+     "pause": 3500
+    },
+    {
+     "lang": "es",
+     "text": "La calle está cerca.",
+     "pause": 3500
+    },
+    {
+     "lang": "pl",
+     "text": "Koniec wykładu.",
+     "pause": 500
+    }
+   ]
+  },
+  {
+   "id": "g02",
+   "title": "2. Rodzajniki i liczba mnoga",
+   "segments": [
+    {
+     "lang": "pl",
+     "text": "Rodzajniki określone w hiszpańskim to el dla rodzaju męskiego i la dla żeńskiego.",
+     "pause": 500
+    },
+    {
+     "lang": "es",
+     "text": "el coche, la casa",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "W liczbie mnogiej: los i las.",
+     "pause": 500
+    },
+    {
+     "lang": "es",
+     "text": "los coches, las casas",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Liczbę mnogą tworzymy, dodając s po samogłosce albo es po spółgłosce.",
+     "pause": 500
+    },
+    {
+     "lang": "es",
+     "text": "el tren, los trenes. la calle, las calles.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Rodzajniki nieokreślone to un i una, a w liczbie mnogiej unos i unas.",
+     "pause": 500
+    },
+    {
+     "lang": "es",
+     "text": "un coche, una casa, unos amigos",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Wyjątek: agua jest rodzaju żeńskiego, ale mówimy el agua, bo słowo zaczyna się od akcentowanego a.",
+     "pause": 500
+    },
+    {
+     "lang": "es",
+     "text": "el agua fría",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Sprawdź się. Ulice.",
+     "pause": 3500
+    },
+    {
+     "lang": "es",
+     "text": "las calles",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Pociągi.",
+     "pause": 3500
+    },
+    {
+     "lang": "es",
+     "text": "los trenes",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Jakiś dom.",
+     "pause": 3500
+    },
+    {
+     "lang": "es",
+     "text": "una casa",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Koniec wykładu.",
+     "pause": 500
+    }
+   ]
+  },
+  {
+   "id": "g03",
+   "title": "3. Ser czy estar?",
+   "segments": [
+    {
+     "lang": "pl",
+     "text": "Ser i estar – oba czasowniki znaczą być. Ser opisuje cechy stałe: kim ktoś jest, skąd pochodzi, jaki ma zawód, jaka jest rzecz.",
+     "pause": 500
+    },
+    {
+     "lang": "es",
+     "text": "Soy polaco. Soy ingeniero. La casa es grande.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Estar opisuje stany chwilowe i położenie.",
+     "pause": 500
+    },
+    {
+     "lang": "es",
+     "text": "Estoy cansado. Estoy en el coche. El café está frío.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Odmiana ser.",
+     "pause": 500
+    },
+    {
+     "lang": "es",
+     "text": "yo soy, tú eres, él es, nosotros somos, vosotros sois, ellos son",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Odmiana estar.",
+     "pause": 500
+    },
+    {
+     "lang": "es",
+     "text": "yo estoy, tú estás, él está, nosotros estamos, vosotros estáis, ellos están",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Sprawdź się. Jestem w pracy.",
+     "pause": 3500
+    },
+    {
+     "lang": "es",
+     "text": "Estoy en el trabajo.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Jestem Polakiem.",
+     "pause": 3500
+    },
+    {
+     "lang": "es",
+     "text": "Soy polaco.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Kawa jest zimna.",
+     "pause": 3500
+    },
+    {
+     "lang": "es",
+     "text": "El café está frío.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Koniec wykładu.",
+     "pause": 500
+    }
+   ]
+  },
+  {
+   "id": "g04",
+   "title": "4. Tener i hay – mieć i jest",
+   "segments": [
+    {
+     "lang": "pl",
+     "text": "Tener znaczy mieć. To czasownik nieregularny.",
+     "pause": 500
+    },
+    {
+     "lang": "es",
+     "text": "yo tengo, tú tienes, él tiene, nosotros tenemos, vosotros tenéis, ellos tienen",
+     "pause": 900
+    },
+    {
+     "lang": "es",
+     "text": "Tengo dos hijos. ¿Tienes tiempo?",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Hiszpanie mają głód, pragnienie, zimno i lata.",
+     "pause": 500
+    },
+    {
+     "lang": "es",
+     "text": "Tengo hambre. Tengo sed. Tengo frío. Tengo treinta años.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Tener que z bezokolicznikiem znaczy musieć.",
+     "pause": 500
+    },
+    {
+     "lang": "es",
+     "text": "Tengo que trabajar mañana.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Hay znaczy jest albo są, w sensie: coś się gdzieś znajduje.",
+     "pause": 500
+    },
+    {
+     "lang": "es",
+     "text": "Hay un bar aquí cerca. Hay muchos coches.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Sprawdź się. Mam samochód.",
+     "pause": 3500
+    },
+    {
+     "lang": "es",
+     "text": "Tengo un coche.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Jestem głodny.",
+     "pause": 3500
+    },
+    {
+     "lang": "es",
+     "text": "Tengo hambre.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Czy jest tu apteka?",
+     "pause": 3500
+    },
+    {
+     "lang": "es",
+     "text": "¿Hay una farmacia aquí?",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Muszę pracować.",
+     "pause": 3500
+    },
+    {
+     "lang": "es",
+     "text": "Tengo que trabajar.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Koniec wykładu.",
+     "pause": 500
+    }
+   ]
+  },
+  {
+   "id": "g05",
+   "title": "5. Czasowniki regularne na -ar",
+   "segments": [
+    {
+     "lang": "pl",
+     "text": "Hiszpańskie czasowniki dzielą się na trzy grupy: ar, er oraz ir. Najliczniejsza jest grupa ar, na przykład hablar, czyli mówić.",
+     "pause": 500
+    },
+    {
+     "lang": "es",
+     "text": "yo hablo, tú hablas, él habla, nosotros hablamos, vosotros habláis, ellos hablan",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Zaimki zwykle pomijamy, bo końcówka mówi, kto działa.",
+     "pause": 500
+    },
+    {
+     "lang": "es",
+     "text": "Hablo español. Trabajamos juntos.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Tak samo odmieniają się trabajar, comprar, escuchar, llegar i tomar.",
+     "pause": 500
+    },
+    {
+     "lang": "es",
+     "text": "Escucho la radio. Llegamos a las ocho.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Sprawdź się. Pracuję w biurze.",
+     "pause": 3500
+    },
+    {
+     "lang": "es",
+     "text": "Trabajo en una oficina.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Mówisz po angielsku?",
+     "pause": 3500
+    },
+    {
+     "lang": "es",
+     "text": "¿Hablas inglés?",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Oni kupują chleb.",
+     "pause": 3500
+    },
+    {
+     "lang": "es",
+     "text": "Compran pan.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Koniec wykładu.",
+     "pause": 500
+    }
+   ]
+  },
+  {
+   "id": "g06",
+   "title": "6. Czasowniki na -er i -ir",
+   "segments": [
+    {
+     "lang": "pl",
+     "text": "Grupa er: comer, czyli jeść.",
+     "pause": 500
+    },
+    {
+     "lang": "es",
+     "text": "como, comes, come, comemos, coméis, comen",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Grupa ir: vivir, czyli mieszkać.",
+     "pause": 500
+    },
+    {
+     "lang": "es",
+     "text": "vivo, vives, vive, vivimos, vivís, viven",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Końcówki er oraz ir różnią się tylko w formach my i wy.",
+     "pause": 500
+    },
+    {
+     "lang": "es",
+     "text": "Comemos a las dos. Vivimos en Polonia.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Tak odmieniają się też beber, leer, aprender, escribir i abrir.",
+     "pause": 500
+    },
+    {
+     "lang": "es",
+     "text": "Bebo agua. Leo el periódico.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Sprawdź się. Mieszkam w Polsce.",
+     "pause": 3500
+    },
+    {
+     "lang": "es",
+     "text": "Vivo en Polonia.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Co pijesz?",
+     "pause": 3500
+    },
+    {
+     "lang": "es",
+     "text": "¿Qué bebes?",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Jemy o drugiej.",
+     "pause": 3500
+    },
+    {
+     "lang": "es",
+     "text": "Comemos a las dos.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Koniec wykładu.",
+     "pause": 500
+    }
+   ]
+  },
+  {
+   "id": "g07",
+   "title": "7. Przeczenie i pytania",
+   "segments": [
+    {
+     "lang": "pl",
+     "text": "Przeczenie: no przed czasownikiem.",
+     "pause": 500
+    },
+    {
+     "lang": "es",
+     "text": "No entiendo. Hoy no trabajo.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Tak jak w polskim, podwójne przeczenie jest poprawne.",
+     "pause": 500
+    },
+    {
+     "lang": "es",
+     "text": "No bebo nunca café. No hay nadie.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Pytanie zaznaczamy intonacją. W piśmie Hiszpanie stawiają też odwrócony znak zapytania na początku zdania.",
+     "pause": 500
+    },
+    {
+     "lang": "es",
+     "text": "Hablas español. ¿Hablas español?",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Słowa pytające to qué, quién, dónde, cuándo, por qué, cómo i cuánto.",
+     "pause": 500
+    },
+    {
+     "lang": "es",
+     "text": "¿Dónde vives? ¿Cuándo llegas? ¿Cuánto cuesta?",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Odpowiedź na pytanie dlaczego zaczynamy od porque, pisanego razem.",
+     "pause": 500
+    },
+    {
+     "lang": "es",
+     "text": "¿Por qué? Porque estoy cansado.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Sprawdź się. Nie rozumiem.",
+     "pause": 3500
+    },
+    {
+     "lang": "es",
+     "text": "No entiendo.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Gdzie pracujesz?",
+     "pause": 3500
+    },
+    {
+     "lang": "es",
+     "text": "¿Dónde trabajas?",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Kiedy przyjeżdżasz?",
+     "pause": 3500
+    },
+    {
+     "lang": "es",
+     "text": "¿Cuándo llegas?",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Koniec wykładu.",
+     "pause": 500
+    }
+   ]
+  },
+  {
+   "id": "g08",
+   "title": "8. Przymiotniki",
+   "segments": [
+    {
+     "lang": "pl",
+     "text": "Przymiotnik zgadza się z rzeczownikiem w rodzaju i liczbie i zwykle stoi po nim.",
+     "pause": 500
+    },
+    {
+     "lang": "es",
+     "text": "un coche rojo, una casa roja, coches rojos, casas rojas",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Przymiotniki zakończone na e albo na spółgłoskę mają tę samą formę dla obu rodzajów.",
+     "pause": 500
+    },
+    {
+     "lang": "es",
+     "text": "un hombre amable, una mujer amable, un examen difícil",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Liczba mnoga: s po samogłosce, es po spółgłosce.",
+     "pause": 500
+    },
+    {
+     "lang": "es",
+     "text": "amables, difíciles",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Bardzo to muy.",
+     "pause": 500
+    },
+    {
+     "lang": "es",
+     "text": "La casa es muy grande.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Sprawdź się. Czerwony samochód.",
+     "pause": 3500
+    },
+    {
+     "lang": "es",
+     "text": "un coche rojo",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Nowe domy.",
+     "pause": 3500
+    },
+    {
+     "lang": "es",
+     "text": "casas nuevas",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "To jest bardzo drogie.",
+     "pause": 3500
+    },
+    {
+     "lang": "es",
+     "text": "Es muy caro.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Koniec wykładu.",
+     "pause": 500
+    }
+   ]
+  },
+  {
+   "id": "g09",
+   "title": "9. Najważniejsze czasowniki nieregularne",
+   "segments": [
+    {
+     "lang": "pl",
+     "text": "Ir, czyli iść albo jechać.",
+     "pause": 500
+    },
+    {
+     "lang": "es",
+     "text": "voy, vas, va, vamos, vais, van",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Hacer, czyli robić.",
+     "pause": 500
+    },
+    {
+     "lang": "es",
+     "text": "hago, haces, hace, hacemos, hacéis, hacen",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "W części czasowników samogłoska w temacie się zmienia. Querer, czyli chcieć: e zmienia się w ie.",
+     "pause": 500
+    },
+    {
+     "lang": "es",
+     "text": "quiero, quieres, quiere, queremos, queréis, quieren",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Poder, czyli móc: o zmienia się w ue.",
+     "pause": 500
+    },
+    {
+     "lang": "es",
+     "text": "puedo, puedes, puede, podemos, podéis, pueden",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Venir, czyli przychodzić.",
+     "pause": 500
+    },
+    {
+     "lang": "es",
+     "text": "vengo, vienes, viene, venimos, venís, vienen",
+     "pause": 900
+    },
+    {
+     "lang": "es",
+     "text": "Quiero comer. ¿Puedo entrar? Voy a casa.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Sprawdź się. Jadę do domu.",
+     "pause": 3500
+    },
+    {
+     "lang": "es",
+     "text": "Voy a casa.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Co robisz?",
+     "pause": 3500
+    },
+    {
+     "lang": "es",
+     "text": "¿Qué haces?",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Czy możemy zapłacić kartą?",
+     "pause": 3500
+    },
+    {
+     "lang": "es",
+     "text": "¿Podemos pagar con tarjeta?",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Koniec wykładu.",
+     "pause": 500
+    }
+   ]
+  },
+  {
+   "id": "g10",
+   "title": "10. Me gusta – jak mówić, co lubimy",
+   "segments": [
+    {
+     "lang": "pl",
+     "text": "Lubić po hiszpańsku to gustar, ale konstrukcja jest odwrócona: coś mi się podoba.",
+     "pause": 500
+    },
+    {
+     "lang": "es",
+     "text": "Me gusta el café. Me gusta viajar.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Gdy lubimy wiele rzeczy: me gustan.",
+     "pause": 500
+    },
+    {
+     "lang": "es",
+     "text": "Me gustan las películas españolas.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Te gusta to lubisz, le gusta to on albo ona lubi, nos gusta to lubimy.",
+     "pause": 500
+    },
+    {
+     "lang": "es",
+     "text": "¿Te gusta el vino? Nos gusta el mar.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Przeczenie: no me gusta.",
+     "pause": 500
+    },
+    {
+     "lang": "es",
+     "text": "No me gusta el café frío.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Sprawdź się. Lubię kawę.",
+     "pause": 3500
+    },
+    {
+     "lang": "es",
+     "text": "Me gusta el café.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Lubisz piłkę nożną?",
+     "pause": 3500
+    },
+    {
+     "lang": "es",
+     "text": "¿Te gusta el fútbol?",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Nie lubię korków.",
+     "pause": 3500
+    },
+    {
+     "lang": "es",
+     "text": "No me gustan los atascos.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Koniec wykładu.",
+     "pause": 500
+    }
+   ]
+  },
+  {
+   "id": "g11",
+   "title": "11. Przyszłość z ir a",
+   "segments": [
+    {
+     "lang": "pl",
+     "text": "Najprostszy sposób, by mówić o przyszłości: ir a i bezokolicznik. To jak polskie zamierzam albo będę.",
+     "pause": 500
+    },
+    {
+     "lang": "es",
+     "text": "Voy a trabajar. Vamos a comer.",
+     "pause": 900
+    },
+    {
+     "lang": "es",
+     "text": "Mañana voy a llamar al cliente. ¿Qué vas a hacer el sábado?",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Sprawdź się. Zamierzam kupić samochód.",
+     "pause": 3500
+    },
+    {
+     "lang": "es",
+     "text": "Voy a comprar un coche.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Jutro będziemy pracować.",
+     "pause": 3500
+    },
+    {
+     "lang": "es",
+     "text": "Mañana vamos a trabajar.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Co będziesz robić w sobotę?",
+     "pause": 3500
+    },
+    {
+     "lang": "es",
+     "text": "¿Qué vas a hacer el sábado?",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Koniec wykładu.",
+     "pause": 500
+    }
+   ]
+  },
+  {
+   "id": "g12",
+   "title": "12. Czas przeszły pretérito perfecto",
+   "segments": [
+    {
+     "lang": "pl",
+     "text": "Pretérito perfecto to czas przeszły, którego w Hiszpanii używamy dla wydarzeń z dzisiaj, z tego tygodnia albo bez podanego momentu. Tworzymy go z czasownika haber i imiesłowu.",
+     "pause": 500
+    },
+    {
+     "lang": "es",
+     "text": "he, has, ha, hemos, habéis, han",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Imiesłów: ar zmienia się w ado, a er oraz ir w ido.",
+     "pause": 500
+    },
+    {
+     "lang": "es",
+     "text": "hablar, hablado. comer, comido. vivir, vivido.",
+     "pause": 900
+    },
+    {
+     "lang": "es",
+     "text": "Hoy he trabajado mucho. ¿Has comido?",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Częste imiesłowy nieregularne to hecho, dicho, visto, escrito i vuelto.",
+     "pause": 500
+    },
+    {
+     "lang": "es",
+     "text": "¿Qué has hecho? He visto a Carlos.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Sprawdź się. Dzisiaj dużo pracowałem.",
+     "pause": 3500
+    },
+    {
+     "lang": "es",
+     "text": "Hoy he trabajado mucho.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Zjedliście?",
+     "pause": 3500
+    },
+    {
+     "lang": "es",
+     "text": "¿Habéis comido?",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Co zrobiłeś?",
+     "pause": 3500
+    },
+    {
+     "lang": "es",
+     "text": "¿Qué has hecho?",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Koniec wykładu.",
+     "pause": 500
+    }
+   ]
+  }
+ ]
+}

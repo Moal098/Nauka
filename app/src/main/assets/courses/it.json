@@ -1,0 +1,3287 @@
+{
+ "name": "Włoski",
+ "locale": "it-IT",
+ "cards": [
+  {
+   "id": "it-pow-01",
+   "pl": "cześć (na powitanie i pożegnanie)",
+   "target": "ciao",
+   "example": "Ciao, come stai?",
+   "examplePl": "Cześć, jak się masz?",
+   "level": "A1"
+  },
+  {
+   "id": "it-pow-02",
+   "pl": "dzień dobry",
+   "target": "buongiorno",
+   "example": "Buongiorno, signora!",
+   "examplePl": "Dzień dobry pani!",
+   "level": "A1"
+  },
+  {
+   "id": "it-pow-03",
+   "pl": "dobry wieczór",
+   "target": "buonasera",
+   "example": "Buonasera a tutti.",
+   "examplePl": "Dobry wieczór wszystkim.",
+   "level": "A1"
+  },
+  {
+   "id": "it-pow-04",
+   "pl": "dobranoc",
+   "target": "buonanotte",
+   "example": "Buonanotte, a domani.",
+   "examplePl": "Dobranoc, do jutra.",
+   "level": "A1"
+  },
+  {
+   "id": "it-pow-05",
+   "pl": "do widzenia",
+   "target": "arrivederci",
+   "example": "Arrivederci e grazie.",
+   "examplePl": "Do widzenia i dziękuję.",
+   "level": "A1"
+  },
+  {
+   "id": "it-pow-06",
+   "pl": "dziękuję",
+   "target": "grazie",
+   "example": "Grazie mille!",
+   "examplePl": "Bardzo dziękuję!",
+   "level": "A1"
+  },
+  {
+   "id": "it-pow-07",
+   "pl": "proszę, prosząc o coś",
+   "target": "per favore",
+   "example": "Un caffè, per favore.",
+   "examplePl": "Kawę, proszę.",
+   "level": "A1"
+  },
+  {
+   "id": "it-pow-08",
+   "pl": "proszę, w odpowiedzi na dziękuję",
+   "target": "prego",
+   "example": "Grazie! Prego.",
+   "examplePl": "Dziękuję! Proszę.",
+   "level": "A1"
+  },
+  {
+   "id": "it-pow-09",
+   "pl": "przepraszam, zaczepiając kogoś",
+   "target": "scusi",
+   "example": "Scusi, dov'è la stazione?",
+   "examplePl": "Przepraszam, gdzie jest dworzec?",
+   "level": "A1"
+  },
+  {
+   "id": "it-pow-10",
+   "pl": "przykro mi",
+   "target": "mi dispiace",
+   "example": "Mi dispiace, non lo sapevo.",
+   "examplePl": "Przykro mi, nie wiedziałem.",
+   "level": "A1"
+  },
+  {
+   "id": "it-pow-11",
+   "pl": "tak",
+   "target": "sì",
+   "example": "Sì, certo.",
+   "examplePl": "Tak, oczywiście.",
+   "level": "A1"
+  },
+  {
+   "id": "it-pow-12",
+   "pl": "nie",
+   "target": "no",
+   "example": "No, grazie.",
+   "examplePl": "Nie, dziękuję.",
+   "level": "A1"
+  },
+  {
+   "id": "it-pow-13",
+   "pl": "jak się masz?",
+   "target": "come stai?",
+   "example": "Ciao Marco, come stai?",
+   "examplePl": "Cześć Marco, jak się masz?",
+   "level": "A1"
+  },
+  {
+   "id": "it-pow-14",
+   "pl": "dobrze, dziękuję",
+   "target": "bene, grazie",
+   "example": "Sto bene, grazie. E tu?",
+   "examplePl": "Mam się dobrze, dziękuję. A ty?",
+   "level": "A1"
+  },
+  {
+   "id": "it-pow-15",
+   "pl": "jak masz na imię?",
+   "target": "come ti chiami?",
+   "example": "Come ti chiami? Mi chiamo Marco.",
+   "examplePl": "Jak masz na imię? Mam na imię Marco.",
+   "level": "A1"
+  },
+  {
+   "id": "it-pow-16",
+   "pl": "miło mi",
+   "target": "piacere",
+   "example": "Piacere, sono Anna.",
+   "examplePl": "Miło mi, jestem Anna.",
+   "level": "A1"
+  },
+  {
+   "id": "it-pow-17",
+   "pl": "skąd jesteś?",
+   "target": "di dove sei?",
+   "example": "Di dove sei? Sono polacco.",
+   "examplePl": "Skąd jesteś? Jestem Polakiem.",
+   "level": "A1"
+  },
+  {
+   "id": "it-pow-18",
+   "pl": "do zobaczenia wkrótce",
+   "target": "a presto",
+   "example": "Ci sentiamo, a presto!",
+   "examplePl": "Odezwiemy się, do zobaczenia!",
+   "level": "A1"
+  },
+  {
+   "id": "it-pow-19",
+   "pl": "smacznego",
+   "target": "buon appetito",
+   "example": "Buon appetito a tutti!",
+   "examplePl": "Smacznego wszystkim!",
+   "level": "A1"
+  },
+  {
+   "id": "it-pow-20",
+   "pl": "nie mówię po włosku",
+   "target": "non parlo italiano",
+   "example": "Scusi, non parlo bene italiano.",
+   "examplePl": "Przepraszam, nie mówię dobrze po włosku.",
+   "level": "A1"
+  },
+  {
+   "id": "it-pyt-01",
+   "pl": "co?",
+   "target": "che cosa?",
+   "example": "Che cosa vuoi?",
+   "examplePl": "Czego chcesz?",
+   "level": "A1"
+  },
+  {
+   "id": "it-pyt-02",
+   "pl": "kto?",
+   "target": "chi?",
+   "example": "Chi è?",
+   "examplePl": "Kto to?",
+   "level": "A1"
+  },
+  {
+   "id": "it-pyt-03",
+   "pl": "gdzie?",
+   "target": "dove?",
+   "example": "Dove abiti?",
+   "examplePl": "Gdzie mieszkasz?",
+   "level": "A1"
+  },
+  {
+   "id": "it-pyt-04",
+   "pl": "kiedy?",
+   "target": "quando?",
+   "example": "Quando parti?",
+   "examplePl": "Kiedy wyjeżdżasz?",
+   "level": "A1"
+  },
+  {
+   "id": "it-pyt-05",
+   "pl": "dlaczego?",
+   "target": "perché?",
+   "example": "Perché no?",
+   "examplePl": "Dlaczego nie?",
+   "level": "A1"
+  },
+  {
+   "id": "it-pyt-06",
+   "pl": "jak?",
+   "target": "come?",
+   "example": "Come si dice in italiano?",
+   "examplePl": "Jak to się mówi po włosku?",
+   "level": "A1"
+  },
+  {
+   "id": "it-pyt-07",
+   "pl": "ile?",
+   "target": "quanto?",
+   "example": "Quanto costa?",
+   "examplePl": "Ile to kosztuje?",
+   "level": "A1"
+  },
+  {
+   "id": "it-pyt-08",
+   "pl": "który?",
+   "target": "quale?",
+   "example": "Quale preferisci?",
+   "examplePl": "Który wolisz?",
+   "level": "A1"
+  },
+  {
+   "id": "it-pyt-09",
+   "pl": "i",
+   "target": "e",
+   "example": "Pane e acqua, per favore.",
+   "examplePl": "Chleb i wodę, proszę.",
+   "level": "A1"
+  },
+  {
+   "id": "it-pyt-10",
+   "pl": "ale",
+   "target": "ma",
+   "example": "È buono, ma caro.",
+   "examplePl": "Jest dobre, ale drogie.",
+   "level": "A1"
+  },
+  {
+   "id": "it-pyt-11",
+   "pl": "albo, czy",
+   "target": "o",
+   "example": "Tè o caffè?",
+   "examplePl": "Herbata czy kawa?",
+   "level": "A1"
+  },
+  {
+   "id": "it-pyt-12",
+   "pl": "bardzo",
+   "target": "molto",
+   "example": "Mi piace molto.",
+   "examplePl": "Bardzo mi się podoba.",
+   "level": "A1"
+  },
+  {
+   "id": "it-pyt-13",
+   "pl": "trochę",
+   "target": "un po'",
+   "example": "Parlo un po' di italiano.",
+   "examplePl": "Mówię trochę po włosku.",
+   "level": "A1"
+  },
+  {
+   "id": "it-pyt-14",
+   "pl": "też",
+   "target": "anche",
+   "example": "Anch'io.",
+   "examplePl": "Ja też.",
+   "level": "A1"
+  },
+  {
+   "id": "it-pyt-15",
+   "pl": "jeszcze",
+   "target": "ancora",
+   "example": "Ancora un caffè, per favore.",
+   "examplePl": "Jeszcze jedną kawę, proszę.",
+   "level": "A1"
+  },
+  {
+   "id": "it-lic-01",
+   "pl": "jeden",
+   "target": "uno",
+   "level": "A1"
+  },
+  {
+   "id": "it-lic-02",
+   "pl": "dwa",
+   "target": "due",
+   "level": "A1"
+  },
+  {
+   "id": "it-lic-03",
+   "pl": "trzy",
+   "target": "tre",
+   "level": "A1"
+  },
+  {
+   "id": "it-lic-04",
+   "pl": "cztery",
+   "target": "quattro",
+   "level": "A1"
+  },
+  {
+   "id": "it-lic-05",
+   "pl": "pięć",
+   "target": "cinque",
+   "level": "A1"
+  },
+  {
+   "id": "it-lic-06",
+   "pl": "sześć",
+   "target": "sei",
+   "level": "A1"
+  },
+  {
+   "id": "it-lic-07",
+   "pl": "siedem",
+   "target": "sette",
+   "level": "A1"
+  },
+  {
+   "id": "it-lic-08",
+   "pl": "osiem",
+   "target": "otto",
+   "level": "A1"
+  },
+  {
+   "id": "it-lic-09",
+   "pl": "dziewięć",
+   "target": "nove",
+   "level": "A1"
+  },
+  {
+   "id": "it-lic-10",
+   "pl": "dziesięć",
+   "target": "dieci",
+   "level": "A1"
+  },
+  {
+   "id": "it-lic-11",
+   "pl": "jedenaście",
+   "target": "undici",
+   "level": "A1"
+  },
+  {
+   "id": "it-lic-12",
+   "pl": "dwanaście",
+   "target": "dodici",
+   "level": "A1"
+  },
+  {
+   "id": "it-lic-13",
+   "pl": "piętnaście",
+   "target": "quindici",
+   "level": "A1"
+  },
+  {
+   "id": "it-lic-14",
+   "pl": "dwadzieścia",
+   "target": "venti",
+   "level": "A1"
+  },
+  {
+   "id": "it-lic-15",
+   "pl": "dwadzieścia jeden",
+   "target": "ventuno",
+   "level": "A1"
+  },
+  {
+   "id": "it-lic-16",
+   "pl": "trzydzieści",
+   "target": "trenta",
+   "level": "A1"
+  },
+  {
+   "id": "it-lic-17",
+   "pl": "pięćdziesiąt",
+   "target": "cinquanta",
+   "level": "A1"
+  },
+  {
+   "id": "it-lic-18",
+   "pl": "sto",
+   "target": "cento",
+   "example": "Costa cento euro.",
+   "examplePl": "Kosztuje sto euro.",
+   "level": "A1"
+  },
+  {
+   "id": "it-lic-19",
+   "pl": "tysiąc",
+   "target": "mille",
+   "level": "A1"
+  },
+  {
+   "id": "it-lic-20",
+   "pl": "pierwszy",
+   "target": "primo",
+   "example": "È la prima volta in Italia.",
+   "examplePl": "To pierwszy raz we Włoszech.",
+   "level": "A1"
+  },
+  {
+   "id": "it-cza-01",
+   "pl": "być",
+   "target": "essere",
+   "example": "Sono polacco.",
+   "examplePl": "Jestem Polakiem.",
+   "level": "A1"
+  },
+  {
+   "id": "it-cza-02",
+   "pl": "mieć",
+   "target": "avere",
+   "example": "Ho due figli.",
+   "examplePl": "Mam dwoje dzieci.",
+   "level": "A1"
+  },
+  {
+   "id": "it-cza-03",
+   "pl": "robić",
+   "target": "fare",
+   "example": "Cosa fai stasera?",
+   "examplePl": "Co robisz dziś wieczorem?",
+   "level": "A1"
+  },
+  {
+   "id": "it-cza-04",
+   "pl": "iść, jechać",
+   "target": "andare",
+   "example": "Vado a casa.",
+   "examplePl": "Idę do domu.",
+   "level": "A1"
+  },
+  {
+   "id": "it-cza-05",
+   "pl": "przychodzić",
+   "target": "venire",
+   "example": "Vieni con me?",
+   "examplePl": "Pójdziesz ze mną?",
+   "level": "A1"
+  },
+  {
+   "id": "it-cza-06",
+   "pl": "mówić",
+   "target": "parlare",
+   "example": "Parlo un po' di italiano.",
+   "examplePl": "Mówię trochę po włosku.",
+   "level": "A1"
+  },
+  {
+   "id": "it-cza-07",
+   "pl": "jeść",
+   "target": "mangiare",
+   "example": "Dove possiamo mangiare?",
+   "examplePl": "Gdzie możemy zjeść?",
+   "level": "A1"
+  },
+  {
+   "id": "it-cza-08",
+   "pl": "pić",
+   "target": "bere",
+   "example": "Cosa vuoi bere?",
+   "examplePl": "Co chcesz do picia?",
+   "level": "A1"
+  },
+  {
+   "id": "it-cza-09",
+   "pl": "chcieć",
+   "target": "volere",
+   "example": "Voglio un gelato.",
+   "examplePl": "Chcę lody.",
+   "level": "A1"
+  },
+  {
+   "id": "it-cza-10",
+   "pl": "móc",
+   "target": "potere",
+   "example": "Posso entrare?",
+   "examplePl": "Czy mogę wejść?",
+   "level": "A1"
+  },
+  {
+   "id": "it-cza-11",
+   "pl": "musieć",
+   "target": "dovere",
+   "example": "Domani devo lavorare.",
+   "examplePl": "Jutro muszę pracować.",
+   "level": "A1"
+  },
+  {
+   "id": "it-cza-12",
+   "pl": "wiedzieć",
+   "target": "sapere",
+   "example": "Non lo so.",
+   "examplePl": "Nie wiem.",
+   "level": "A1"
+  },
+  {
+   "id": "it-cza-13",
+   "pl": "widzieć",
+   "target": "vedere",
+   "example": "Ci vediamo domani.",
+   "examplePl": "Do zobaczenia jutro.",
+   "level": "A1"
+  },
+  {
+   "id": "it-cza-14",
+   "pl": "brać, wziąć",
+   "target": "prendere",
+   "example": "Prendo un caffè.",
+   "examplePl": "Wezmę kawę.",
+   "level": "A1"
+  },
+  {
+   "id": "it-cza-15",
+   "pl": "dawać",
+   "target": "dare",
+   "example": "Mi dai il sale?",
+   "examplePl": "Podasz mi sól?",
+   "level": "A1"
+  },
+  {
+   "id": "it-cza-16",
+   "pl": "mieszkać",
+   "target": "abitare",
+   "example": "Abito in Polonia.",
+   "examplePl": "Mieszkam w Polsce.",
+   "level": "A1"
+  },
+  {
+   "id": "it-cza-17",
+   "pl": "pracować",
+   "target": "lavorare",
+   "example": "Lavoro in un'azienda.",
+   "examplePl": "Pracuję w firmie.",
+   "level": "A1"
+  },
+  {
+   "id": "it-cza-18",
+   "pl": "rozumieć",
+   "target": "capire",
+   "example": "Capisci?",
+   "examplePl": "Rozumiesz?",
+   "level": "A1"
+  },
+  {
+   "id": "it-cza-19",
+   "pl": "kupować",
+   "target": "comprare",
+   "example": "Compro il pane.",
+   "examplePl": "Kupuję chleb.",
+   "level": "A1"
+  },
+  {
+   "id": "it-cza-20",
+   "pl": "płacić",
+   "target": "pagare",
+   "example": "Posso pagare con la carta?",
+   "examplePl": "Czy mogę zapłacić kartą?",
+   "level": "A1"
+  },
+  {
+   "id": "it-cza-21",
+   "pl": "czekać",
+   "target": "aspettare",
+   "example": "Aspetta un momento!",
+   "examplePl": "Poczekaj chwilę!",
+   "level": "A1"
+  },
+  {
+   "id": "it-cza-22",
+   "pl": "szukać",
+   "target": "cercare",
+   "example": "Cerco un albergo.",
+   "examplePl": "Szukam hotelu.",
+   "level": "A1"
+  },
+  {
+   "id": "it-cza-23",
+   "pl": "znaleźć",
+   "target": "trovare",
+   "example": "Non trovo le chiavi.",
+   "examplePl": "Nie mogę znaleźć kluczy.",
+   "level": "A1"
+  },
+  {
+   "id": "it-cza-24",
+   "pl": "otwierać",
+   "target": "aprire",
+   "example": "Apri la porta, per favore.",
+   "examplePl": "Otwórz drzwi, proszę.",
+   "level": "A1"
+  },
+  {
+   "id": "it-cza-25",
+   "pl": "zamykać",
+   "target": "chiudere",
+   "example": "Il negozio chiude alle otto.",
+   "examplePl": "Sklep zamykają o ósmej.",
+   "level": "A1"
+  },
+  {
+   "id": "it-cza-26",
+   "pl": "zaczynać",
+   "target": "cominciare",
+   "example": "Il film comincia alle nove.",
+   "examplePl": "Film zaczyna się o dziewiątej.",
+   "level": "A1"
+  },
+  {
+   "id": "it-cza-27",
+   "pl": "kończyć",
+   "target": "finire",
+   "example": "Finisco alle cinque.",
+   "examplePl": "Kończę o piątej.",
+   "level": "A1"
+  },
+  {
+   "id": "it-cza-28",
+   "pl": "spać",
+   "target": "dormire",
+   "example": "Ho dormito bene.",
+   "examplePl": "Dobrze spałem.",
+   "level": "A1"
+  },
+  {
+   "id": "it-cza-29",
+   "pl": "lubię, podoba mi się",
+   "target": "mi piace",
+   "example": "Mi piace la pizza.",
+   "examplePl": "Lubię pizzę.",
+   "level": "A1"
+  },
+  {
+   "id": "it-cza-30",
+   "pl": "dzwonić, wołać",
+   "target": "chiamare",
+   "example": "Ti chiamo dopo.",
+   "examplePl": "Zadzwonię później.",
+   "level": "A1"
+  },
+  {
+   "id": "it-cza-31",
+   "pl": "pisać",
+   "target": "scrivere",
+   "example": "Scrivo una mail.",
+   "examplePl": "Piszę maila.",
+   "level": "A1"
+  },
+  {
+   "id": "it-cza-32",
+   "pl": "czytać",
+   "target": "leggere",
+   "example": "Leggo il giornale.",
+   "examplePl": "Czytam gazetę.",
+   "level": "A1"
+  },
+  {
+   "id": "it-cza-33",
+   "pl": "słuchać",
+   "target": "ascoltare",
+   "example": "Ascolto la radio in macchina.",
+   "examplePl": "Słucham radia w samochodzie.",
+   "level": "A1"
+  },
+  {
+   "id": "it-cza-34",
+   "pl": "uczyć się",
+   "target": "imparare",
+   "example": "Sto imparando l'italiano.",
+   "examplePl": "Uczę się włoskiego.",
+   "level": "A1"
+  },
+  {
+   "id": "it-cza-35",
+   "pl": "wracać",
+   "target": "tornare",
+   "example": "Torno subito.",
+   "examplePl": "Zaraz wracam.",
+   "level": "A1"
+  },
+  {
+   "id": "it-cza-36",
+   "pl": "wychodzić",
+   "target": "uscire",
+   "example": "Esco alle otto.",
+   "examplePl": "Wychodzę o ósmej.",
+   "level": "A1"
+  },
+  {
+   "id": "it-rod-01",
+   "pl": "mężczyzna",
+   "target": "l'uomo",
+   "example": "Quell'uomo è il mio capo.",
+   "examplePl": "Ten mężczyzna to mój szef.",
+   "level": "A1"
+  },
+  {
+   "id": "it-rod-02",
+   "pl": "kobieta",
+   "target": "la donna",
+   "example": "La donna parla al telefono.",
+   "examplePl": "Kobieta rozmawia przez telefon.",
+   "level": "A1"
+  },
+  {
+   "id": "it-rod-03",
+   "pl": "dziecko",
+   "target": "il bambino",
+   "example": "Il bambino dorme.",
+   "examplePl": "Dziecko śpi.",
+   "level": "A1"
+  },
+  {
+   "id": "it-rod-04",
+   "pl": "matka",
+   "target": "la madre",
+   "example": "Mia madre abita a Varsavia.",
+   "examplePl": "Moja mama mieszka w Warszawie.",
+   "level": "A1"
+  },
+  {
+   "id": "it-rod-05",
+   "pl": "ojciec",
+   "target": "il padre",
+   "example": "Mio padre è in pensione.",
+   "examplePl": "Mój tata jest na emeryturze.",
+   "level": "A1"
+  },
+  {
+   "id": "it-rod-06",
+   "pl": "brat",
+   "target": "il fratello",
+   "example": "Ho un fratello.",
+   "examplePl": "Mam brata.",
+   "level": "A1"
+  },
+  {
+   "id": "it-rod-07",
+   "pl": "siostra",
+   "target": "la sorella",
+   "example": "Mia sorella è più giovane.",
+   "examplePl": "Moja siostra jest młodsza.",
+   "level": "A1"
+  },
+  {
+   "id": "it-rod-08",
+   "pl": "syn",
+   "target": "il figlio",
+   "example": "Mio figlio va a scuola.",
+   "examplePl": "Mój syn chodzi do szkoły.",
+   "level": "A1"
+  },
+  {
+   "id": "it-rod-09",
+   "pl": "córka",
+   "target": "la figlia",
+   "example": "Ho una figlia.",
+   "examplePl": "Mam córkę.",
+   "level": "A1"
+  },
+  {
+   "id": "it-rod-10",
+   "pl": "żona",
+   "target": "la moglie",
+   "example": "Ti presento mia moglie.",
+   "examplePl": "Przedstawiam ci moją żonę.",
+   "level": "A1"
+  },
+  {
+   "id": "it-rod-11",
+   "pl": "mąż",
+   "target": "il marito",
+   "example": "Suo marito lavora in banca.",
+   "examplePl": "Jej mąż pracuje w banku.",
+   "level": "A1"
+  },
+  {
+   "id": "it-rod-12",
+   "pl": "przyjaciel",
+   "target": "l'amico",
+   "example": "Lui è il mio migliore amico.",
+   "examplePl": "On jest moim najlepszym przyjacielem.",
+   "level": "A1"
+  },
+  {
+   "id": "it-rod-13",
+   "pl": "rodzina",
+   "target": "la famiglia",
+   "example": "La mia famiglia è grande.",
+   "examplePl": "Moja rodzina jest duża.",
+   "level": "A1"
+  },
+  {
+   "id": "it-rod-14",
+   "pl": "rodzice",
+   "target": "i genitori",
+   "example": "I miei genitori sono in vacanza.",
+   "examplePl": "Moi rodzice są na wakacjach.",
+   "level": "A1"
+  },
+  {
+   "id": "it-rod-15",
+   "pl": "kolega z pracy",
+   "target": "il collega",
+   "example": "Il mio collega è malato.",
+   "examplePl": "Mój kolega z pracy jest chory.",
+   "level": "A1"
+  },
+  {
+   "id": "it-czas-01",
+   "pl": "poniedziałek",
+   "target": "il lunedì",
+   "example": "Il lunedì lavoro molto.",
+   "examplePl": "W poniedziałki dużo pracuję.",
+   "level": "A1"
+  },
+  {
+   "id": "it-czas-02",
+   "pl": "wtorek",
+   "target": "il martedì",
+   "level": "A1"
+  },
+  {
+   "id": "it-czas-03",
+   "pl": "środa",
+   "target": "il mercoledì",
+   "level": "A1"
+  },
+  {
+   "id": "it-czas-04",
+   "pl": "czwartek",
+   "target": "il giovedì",
+   "level": "A1"
+  },
+  {
+   "id": "it-czas-05",
+   "pl": "piątek",
+   "target": "il venerdì",
+   "example": "Venerdì sera esco con gli amici.",
+   "examplePl": "W piątek wieczorem wychodzę z przyjaciółmi.",
+   "level": "A1"
+  },
+  {
+   "id": "it-czas-06",
+   "pl": "sobota",
+   "target": "il sabato",
+   "level": "A1"
+  },
+  {
+   "id": "it-czas-07",
+   "pl": "niedziela",
+   "target": "la domenica",
+   "example": "La domenica riposo.",
+   "examplePl": "W niedzielę odpoczywam.",
+   "level": "A1"
+  },
+  {
+   "id": "it-czas-08",
+   "pl": "dzień",
+   "target": "il giorno",
+   "example": "Lavoro otto ore al giorno.",
+   "examplePl": "Pracuję osiem godzin dziennie.",
+   "level": "A1"
+  },
+  {
+   "id": "it-czas-09",
+   "pl": "tydzień",
+   "target": "la settimana",
+   "example": "Lavoro cinque giorni alla settimana.",
+   "examplePl": "Pracuję pięć dni w tygodniu.",
+   "level": "A1"
+  },
+  {
+   "id": "it-czas-10",
+   "pl": "miesiąc",
+   "target": "il mese",
+   "example": "Il mese prossimo vado in Italia.",
+   "examplePl": "W przyszłym miesiącu jadę do Włoch.",
+   "level": "A1"
+  },
+  {
+   "id": "it-czas-11",
+   "pl": "rok",
+   "target": "l'anno",
+   "example": "Quest'anno studio l'italiano.",
+   "examplePl": "W tym roku uczę się włoskiego.",
+   "level": "A1"
+  },
+  {
+   "id": "it-czas-12",
+   "pl": "dzisiaj",
+   "target": "oggi",
+   "example": "Oggi fa caldo.",
+   "examplePl": "Dzisiaj jest gorąco.",
+   "level": "A1"
+  },
+  {
+   "id": "it-czas-13",
+   "pl": "jutro",
+   "target": "domani",
+   "example": "Ci vediamo domani.",
+   "examplePl": "Do zobaczenia jutro.",
+   "level": "A1"
+  },
+  {
+   "id": "it-czas-14",
+   "pl": "wczoraj",
+   "target": "ieri",
+   "example": "Ieri ho lavorato tanto.",
+   "examplePl": "Wczoraj dużo pracowałem.",
+   "level": "A1"
+  },
+  {
+   "id": "it-czas-15",
+   "pl": "rano",
+   "target": "la mattina",
+   "example": "La mattina bevo un caffè.",
+   "examplePl": "Rano piję kawę.",
+   "level": "A1"
+  },
+  {
+   "id": "it-czas-16",
+   "pl": "popołudnie",
+   "target": "il pomeriggio",
+   "example": "Ci vediamo nel pomeriggio.",
+   "examplePl": "Widzimy się po południu.",
+   "level": "A1"
+  },
+  {
+   "id": "it-czas-17",
+   "pl": "wieczór",
+   "target": "la sera",
+   "example": "Stasera sono a casa.",
+   "examplePl": "Dziś wieczorem jestem w domu.",
+   "level": "A1"
+  },
+  {
+   "id": "it-czas-18",
+   "pl": "noc",
+   "target": "la notte",
+   "example": "Di notte dormo poco.",
+   "examplePl": "W nocy mało śpię.",
+   "level": "A1"
+  },
+  {
+   "id": "it-czas-19",
+   "pl": "teraz",
+   "target": "adesso",
+   "example": "Adesso non posso.",
+   "examplePl": "Teraz nie mogę.",
+   "level": "A1"
+  },
+  {
+   "id": "it-czas-20",
+   "pl": "która godzina?",
+   "target": "che ore sono?",
+   "example": "Scusi, che ore sono? Sono le tre.",
+   "examplePl": "Przepraszam, która godzina? Jest trzecia.",
+   "level": "A1"
+  },
+  {
+   "id": "it-czas-21",
+   "pl": "godzina",
+   "target": "l'ora",
+   "example": "Il viaggio dura un'ora.",
+   "examplePl": "Podróż trwa godzinę.",
+   "level": "A1"
+  },
+  {
+   "id": "it-czas-22",
+   "pl": "minuta",
+   "target": "il minuto",
+   "example": "Arrivo tra cinque minuti.",
+   "examplePl": "Będę za pięć minut.",
+   "level": "A1"
+  },
+  {
+   "id": "it-czas-23",
+   "pl": "później",
+   "target": "più tardi",
+   "example": "Ti chiamo più tardi.",
+   "examplePl": "Zadzwonię do ciebie później.",
+   "level": "A1"
+  },
+  {
+   "id": "it-czas-24",
+   "pl": "późno",
+   "target": "tardi",
+   "example": "È tardi, devo andare.",
+   "examplePl": "Jest późno, muszę iść.",
+   "level": "A1"
+  },
+  {
+   "id": "it-czas-25",
+   "pl": "wcześnie",
+   "target": "presto",
+   "example": "Domani mi alzo presto.",
+   "examplePl": "Jutro wstaję wcześnie.",
+   "level": "A1"
+  },
+  {
+   "id": "it-czas-26",
+   "pl": "zawsze",
+   "target": "sempre",
+   "example": "Lui è sempre in ritardo.",
+   "examplePl": "On zawsze się spóźnia.",
+   "level": "A1"
+  },
+  {
+   "id": "it-czas-27",
+   "pl": "nigdy",
+   "target": "mai",
+   "example": "Non bevo mai caffè la sera.",
+   "examplePl": "Nigdy nie piję kawy wieczorem.",
+   "level": "A1"
+  },
+  {
+   "id": "it-jed-01",
+   "pl": "woda",
+   "target": "l'acqua",
+   "example": "Vorrei un bicchiere d'acqua.",
+   "examplePl": "Poproszę szklankę wody.",
+   "level": "A1"
+  },
+  {
+   "id": "it-jed-02",
+   "pl": "kawa",
+   "target": "il caffè",
+   "example": "Un caffè, per favore.",
+   "examplePl": "Kawę, proszę.",
+   "level": "A1"
+  },
+  {
+   "id": "it-jed-03",
+   "pl": "herbata",
+   "target": "il tè",
+   "example": "Prendo un tè al limone.",
+   "examplePl": "Wezmę herbatę z cytryną.",
+   "level": "A1"
+  },
+  {
+   "id": "it-jed-04",
+   "pl": "piwo",
+   "target": "la birra",
+   "example": "Una birra media, per favore.",
+   "examplePl": "Średnie piwo, proszę.",
+   "level": "A1"
+  },
+  {
+   "id": "it-jed-05",
+   "pl": "wino",
+   "target": "il vino",
+   "example": "Vino rosso o bianco?",
+   "examplePl": "Wino czerwone czy białe?",
+   "level": "A1"
+  },
+  {
+   "id": "it-jed-06",
+   "pl": "mleko",
+   "target": "il latte",
+   "example": "Un caffè con latte.",
+   "examplePl": "Kawa z mlekiem.",
+   "level": "A1"
+  },
+  {
+   "id": "it-jed-07",
+   "pl": "chleb",
+   "target": "il pane",
+   "example": "Il pane è fresco.",
+   "examplePl": "Chleb jest świeży.",
+   "level": "A1"
+  },
+  {
+   "id": "it-jed-08",
+   "pl": "ser",
+   "target": "il formaggio",
+   "example": "Mi piace il formaggio.",
+   "examplePl": "Lubię ser.",
+   "level": "A1"
+  },
+  {
+   "id": "it-jed-09",
+   "pl": "mięso",
+   "target": "la carne",
+   "example": "Non mangio carne.",
+   "examplePl": "Nie jem mięsa.",
+   "level": "A1"
+  },
+  {
+   "id": "it-jed-10",
+   "pl": "ryba",
+   "target": "il pesce",
+   "example": "Il pesce è buonissimo qui.",
+   "examplePl": "Ryba jest tu pyszna.",
+   "level": "A1"
+  },
+  {
+   "id": "it-jed-11",
+   "pl": "kurczak",
+   "target": "il pollo",
+   "example": "Pollo con patate.",
+   "examplePl": "Kurczak z ziemniakami.",
+   "level": "A1"
+  },
+  {
+   "id": "it-jed-12",
+   "pl": "jajko",
+   "target": "l'uovo",
+   "example": "Un uovo, due uova.",
+   "examplePl": "Jedno jajko, dwa jajka.",
+   "level": "A1"
+  },
+  {
+   "id": "it-jed-13",
+   "pl": "owoce",
+   "target": "la frutta",
+   "example": "Mangio frutta ogni giorno.",
+   "examplePl": "Codziennie jem owoce.",
+   "level": "A1"
+  },
+  {
+   "id": "it-jed-14",
+   "pl": "warzywa",
+   "target": "la verdura",
+   "example": "La verdura fa bene.",
+   "examplePl": "Warzywa są zdrowe.",
+   "level": "A1"
+  },
+  {
+   "id": "it-jed-15",
+   "pl": "jabłko",
+   "target": "la mela",
+   "example": "Una mela al giorno.",
+   "examplePl": "Jedno jabłko dziennie.",
+   "level": "A1"
+  },
+  {
+   "id": "it-jed-16",
+   "pl": "ziemniaki",
+   "target": "le patate",
+   "example": "Patate fritte, per favore.",
+   "examplePl": "Frytki, proszę.",
+   "level": "A1"
+  },
+  {
+   "id": "it-jed-17",
+   "pl": "makaron",
+   "target": "la pasta",
+   "example": "La pasta è pronta.",
+   "examplePl": "Makaron jest gotowy.",
+   "level": "A1"
+  },
+  {
+   "id": "it-jed-18",
+   "pl": "ryż",
+   "target": "il riso",
+   "example": "Riso con verdure.",
+   "examplePl": "Ryż z warzywami.",
+   "level": "A1"
+  },
+  {
+   "id": "it-jed-19",
+   "pl": "sól",
+   "target": "il sale",
+   "example": "Mi passi il sale?",
+   "examplePl": "Podasz mi sól?",
+   "level": "A1"
+  },
+  {
+   "id": "it-jed-20",
+   "pl": "cukier",
+   "target": "lo zucchero",
+   "example": "Il caffè senza zucchero.",
+   "examplePl": "Kawa bez cukru.",
+   "level": "A1"
+  },
+  {
+   "id": "it-jed-21",
+   "pl": "śniadanie",
+   "target": "la colazione",
+   "example": "Faccio colazione alle sette.",
+   "examplePl": "Jem śniadanie o siódmej.",
+   "level": "A1"
+  },
+  {
+   "id": "it-jed-22",
+   "pl": "obiad, posiłek w południe",
+   "target": "il pranzo",
+   "example": "Il pranzo è all'una.",
+   "examplePl": "Obiad jest o pierwszej.",
+   "level": "A1"
+  },
+  {
+   "id": "it-jed-23",
+   "pl": "kolacja",
+   "target": "la cena",
+   "example": "Andiamo a cena fuori?",
+   "examplePl": "Idziemy na kolację na miasto?",
+   "level": "A1"
+  },
+  {
+   "id": "it-jed-24",
+   "pl": "karta dań",
+   "target": "il menù",
+   "example": "Il menù, per favore.",
+   "examplePl": "Kartę, proszę.",
+   "level": "A1"
+  },
+  {
+   "id": "it-jed-25",
+   "pl": "rachunek w restauracji",
+   "target": "il conto",
+   "example": "Il conto, per favore.",
+   "examplePl": "Rachunek, proszę.",
+   "level": "A1"
+  },
+  {
+   "id": "it-jed-26",
+   "pl": "stolik dla dwóch osób",
+   "target": "un tavolo per due",
+   "example": "Vorrei un tavolo per due.",
+   "examplePl": "Poproszę stolik dla dwóch osób.",
+   "level": "A1"
+  },
+  {
+   "id": "it-jed-27",
+   "pl": "pyszny",
+   "target": "buonissimo",
+   "example": "La pizza è buonissima!",
+   "examplePl": "Pizza jest pyszna!",
+   "level": "A1"
+  },
+  {
+   "id": "it-jed-28",
+   "pl": "jestem głodny",
+   "target": "ho fame",
+   "example": "Ho fame, andiamo a mangiare.",
+   "examplePl": "Jestem głodny, chodźmy coś zjeść.",
+   "level": "A1"
+  },
+  {
+   "id": "it-jed-29",
+   "pl": "chce mi się pić",
+   "target": "ho sete",
+   "example": "Ho sete, c'è dell'acqua?",
+   "examplePl": "Chce mi się pić, jest woda?",
+   "level": "A1"
+  },
+  {
+   "id": "it-dom-01",
+   "pl": "dom",
+   "target": "la casa",
+   "example": "La mia casa è vicino al centro.",
+   "examplePl": "Mój dom jest blisko centrum.",
+   "level": "A1"
+  },
+  {
+   "id": "it-dom-02",
+   "pl": "mieszkanie",
+   "target": "l'appartamento",
+   "example": "Abito in un appartamento.",
+   "examplePl": "Mieszkam w mieszkaniu.",
+   "level": "A1"
+  },
+  {
+   "id": "it-dom-03",
+   "pl": "pokój",
+   "target": "la stanza",
+   "example": "La stanza è piccola.",
+   "examplePl": "Pokój jest mały.",
+   "level": "A1"
+  },
+  {
+   "id": "it-dom-04",
+   "pl": "kuchnia",
+   "target": "la cucina",
+   "example": "Mia moglie è in cucina.",
+   "examplePl": "Moja żona jest w kuchni.",
+   "level": "A1"
+  },
+  {
+   "id": "it-dom-05",
+   "pl": "łazienka",
+   "target": "il bagno",
+   "example": "Dov'è il bagno?",
+   "examplePl": "Gdzie jest łazienka?",
+   "level": "A1"
+  },
+  {
+   "id": "it-dom-06",
+   "pl": "sypialnia",
+   "target": "la camera da letto",
+   "example": "La camera da letto è grande.",
+   "examplePl": "Sypialnia jest duża.",
+   "level": "A1"
+  },
+  {
+   "id": "it-dom-07",
+   "pl": "drzwi",
+   "target": "la porta",
+   "example": "Chiudi la porta, per favore.",
+   "examplePl": "Zamknij drzwi, proszę.",
+   "level": "A1"
+  },
+  {
+   "id": "it-dom-08",
+   "pl": "okno",
+   "target": "la finestra",
+   "example": "Apri la finestra!",
+   "examplePl": "Otwórz okno!",
+   "level": "A1"
+  },
+  {
+   "id": "it-dom-09",
+   "pl": "stół",
+   "target": "il tavolo",
+   "example": "Le chiavi sono sul tavolo.",
+   "examplePl": "Klucze są na stole.",
+   "level": "A1"
+  },
+  {
+   "id": "it-dom-10",
+   "pl": "krzesło",
+   "target": "la sedia",
+   "example": "Prendi una sedia.",
+   "examplePl": "Weź krzesło.",
+   "level": "A1"
+  },
+  {
+   "id": "it-dom-11",
+   "pl": "łóżko",
+   "target": "il letto",
+   "example": "Vado a letto.",
+   "examplePl": "Idę do łóżka.",
+   "level": "A1"
+  },
+  {
+   "id": "it-dom-12",
+   "pl": "klucz",
+   "target": "la chiave",
+   "example": "Ho perso le chiavi.",
+   "examplePl": "Zgubiłem klucze.",
+   "level": "A1"
+  },
+  {
+   "id": "it-dom-13",
+   "pl": "ogród",
+   "target": "il giardino",
+   "example": "I bambini giocano in giardino.",
+   "examplePl": "Dzieci bawią się w ogrodzie.",
+   "level": "A1"
+  },
+  {
+   "id": "it-dom-14",
+   "pl": "schody",
+   "target": "le scale",
+   "example": "Prendo le scale.",
+   "examplePl": "Pójdę schodami.",
+   "level": "A1"
+  },
+  {
+   "id": "it-dom-15",
+   "pl": "telefon",
+   "target": "il telefono",
+   "example": "Il telefono non funziona.",
+   "examplePl": "Telefon nie działa.",
+   "level": "A1"
+  },
+  {
+   "id": "it-mia-01",
+   "pl": "miasto",
+   "target": "la città",
+   "example": "Roma è una città bellissima.",
+   "examplePl": "Rzym to piękne miasto.",
+   "level": "A1"
+  },
+  {
+   "id": "it-mia-02",
+   "pl": "ulica, przy adresie",
+   "target": "la via",
+   "example": "Abito in via Roma.",
+   "examplePl": "Mieszkam przy ulicy Roma.",
+   "level": "A1"
+  },
+  {
+   "id": "it-mia-03",
+   "pl": "droga",
+   "target": "la strada",
+   "example": "Questa strada è chiusa.",
+   "examplePl": "Ta droga jest zamknięta.",
+   "level": "A1"
+  },
+  {
+   "id": "it-mia-04",
+   "pl": "plac",
+   "target": "la piazza",
+   "example": "Ci vediamo in piazza.",
+   "examplePl": "Spotkajmy się na placu.",
+   "level": "A1"
+  },
+  {
+   "id": "it-mia-05",
+   "pl": "dworzec",
+   "target": "la stazione",
+   "example": "Dov'è la stazione?",
+   "examplePl": "Gdzie jest dworzec?",
+   "level": "A1"
+  },
+  {
+   "id": "it-mia-06",
+   "pl": "sklep",
+   "target": "il negozio",
+   "example": "Il negozio è chiuso.",
+   "examplePl": "Sklep jest zamknięty.",
+   "level": "A1"
+  },
+  {
+   "id": "it-mia-07",
+   "pl": "supermarket",
+   "target": "il supermercato",
+   "example": "Vado al supermercato.",
+   "examplePl": "Idę do supermarketu.",
+   "level": "A1"
+  },
+  {
+   "id": "it-mia-08",
+   "pl": "apteka",
+   "target": "la farmacia",
+   "example": "C'è una farmacia qui vicino?",
+   "examplePl": "Czy jest tu w pobliżu apteka?",
+   "level": "A1"
+  },
+  {
+   "id": "it-mia-09",
+   "pl": "szpital",
+   "target": "l'ospedale",
+   "example": "L'ospedale è lontano.",
+   "examplePl": "Szpital jest daleko.",
+   "level": "A1"
+  },
+  {
+   "id": "it-mia-10",
+   "pl": "bank",
+   "target": "la banca",
+   "example": "La banca apre alle nove.",
+   "examplePl": "Bank otwierają o dziewiątej.",
+   "level": "A1"
+  },
+  {
+   "id": "it-mia-11",
+   "pl": "poczta",
+   "target": "l'ufficio postale",
+   "example": "Cerco l'ufficio postale.",
+   "examplePl": "Szukam poczty.",
+   "level": "A1"
+  },
+  {
+   "id": "it-mia-12",
+   "pl": "kościół",
+   "target": "la chiesa",
+   "example": "La chiesa è in centro.",
+   "examplePl": "Kościół jest w centrum.",
+   "level": "A1"
+  },
+  {
+   "id": "it-mia-13",
+   "pl": "hotel",
+   "target": "l'albergo",
+   "example": "L'albergo è vicino al mare.",
+   "examplePl": "Hotel jest blisko morza.",
+   "level": "A1"
+  },
+  {
+   "id": "it-mia-14",
+   "pl": "restauracja",
+   "target": "il ristorante",
+   "example": "Conosci un buon ristorante?",
+   "examplePl": "Znasz dobrą restaurację?",
+   "level": "A1"
+  },
+  {
+   "id": "it-mia-15",
+   "pl": "gdzie jest?",
+   "target": "dov'è?",
+   "example": "Dov'è il bagno?",
+   "examplePl": "Gdzie jest łazienka?",
+   "level": "A1"
+  },
+  {
+   "id": "it-mia-16",
+   "pl": "w lewo",
+   "target": "a sinistra",
+   "example": "Giri a sinistra al semaforo.",
+   "examplePl": "Proszę skręcić w lewo na światłach.",
+   "level": "A1"
+  },
+  {
+   "id": "it-mia-17",
+   "pl": "w prawo",
+   "target": "a destra",
+   "example": "Il bar è a destra.",
+   "examplePl": "Bar jest po prawej.",
+   "level": "A1"
+  },
+  {
+   "id": "it-mia-18",
+   "pl": "prosto",
+   "target": "dritto",
+   "example": "Vada sempre dritto.",
+   "examplePl": "Proszę jechać cały czas prosto.",
+   "level": "A1"
+  },
+  {
+   "id": "it-mia-19",
+   "pl": "blisko",
+   "target": "vicino",
+   "example": "La stazione è vicino.",
+   "examplePl": "Dworzec jest blisko.",
+   "level": "A1"
+  },
+  {
+   "id": "it-mia-20",
+   "pl": "daleko",
+   "target": "lontano",
+   "example": "È lontano da qui?",
+   "examplePl": "Czy to daleko stąd?",
+   "level": "A1"
+  },
+  {
+   "id": "it-mia-21",
+   "pl": "tutaj",
+   "target": "qui",
+   "example": "Aspetto qui.",
+   "examplePl": "Czekam tutaj.",
+   "level": "A1"
+  },
+  {
+   "id": "it-mia-22",
+   "pl": "tam",
+   "target": "lì",
+   "example": "Il parcheggio è lì.",
+   "examplePl": "Parking jest tam.",
+   "level": "A1"
+  },
+  {
+   "id": "it-mia-23",
+   "pl": "skrzyżowanie",
+   "target": "l'incrocio",
+   "example": "Al prossimo incrocio giri a destra.",
+   "examplePl": "Na następnym skrzyżowaniu proszę skręcić w prawo.",
+   "level": "A1"
+  },
+  {
+   "id": "it-mia-24",
+   "pl": "światła drogowe",
+   "target": "il semaforo",
+   "example": "Il semaforo è rosso.",
+   "examplePl": "Światło jest czerwone.",
+   "level": "A1"
+  },
+  {
+   "id": "it-tra-01",
+   "pl": "samochód",
+   "target": "la macchina",
+   "example": "La macchina è nel garage.",
+   "examplePl": "Samochód jest w garażu.",
+   "level": "A1"
+  },
+  {
+   "id": "it-tra-02",
+   "pl": "autobus",
+   "target": "l'autobus",
+   "example": "Prendo l'autobus numero tre.",
+   "examplePl": "Jadę autobusem numer trzy.",
+   "level": "A1"
+  },
+  {
+   "id": "it-tra-03",
+   "pl": "pociąg",
+   "target": "il treno",
+   "example": "Il treno parte alle nove.",
+   "examplePl": "Pociąg odjeżdża o dziewiątej.",
+   "level": "A1"
+  },
+  {
+   "id": "it-tra-04",
+   "pl": "samolot",
+   "target": "l'aereo",
+   "example": "L'aereo è in ritardo.",
+   "examplePl": "Samolot jest opóźniony.",
+   "level": "A1"
+  },
+  {
+   "id": "it-tra-05",
+   "pl": "lotnisko",
+   "target": "l'aeroporto",
+   "example": "Come arrivo all'aeroporto?",
+   "examplePl": "Jak dojadę na lotnisko?",
+   "level": "A1"
+  },
+  {
+   "id": "it-tra-06",
+   "pl": "bilet",
+   "target": "il biglietto",
+   "example": "Un biglietto per Milano, per favore.",
+   "examplePl": "Bilet do Mediolanu, proszę.",
+   "level": "A1"
+  },
+  {
+   "id": "it-tra-07",
+   "pl": "kierowca",
+   "target": "l'autista",
+   "example": "L'autista è molto bravo.",
+   "examplePl": "Kierowca jest bardzo dobry.",
+   "level": "A1"
+  },
+  {
+   "id": "it-tra-08",
+   "pl": "prowadzić samochód",
+   "target": "guidare",
+   "example": "Guido ogni giorno.",
+   "examplePl": "Prowadzę codziennie.",
+   "level": "A1"
+  },
+  {
+   "id": "it-tra-09",
+   "pl": "parking",
+   "target": "il parcheggio",
+   "example": "C'è un parcheggio qui vicino?",
+   "examplePl": "Czy jest tu w pobliżu parking?",
+   "level": "A1"
+  },
+  {
+   "id": "it-tra-10",
+   "pl": "benzyna",
+   "target": "la benzina",
+   "example": "Il pieno di benzina, per favore.",
+   "examplePl": "Do pełna benzyną, proszę.",
+   "level": "A1"
+  },
+  {
+   "id": "it-tra-11",
+   "pl": "olej napędowy",
+   "target": "il gasolio",
+   "example": "Questa macchina va a gasolio.",
+   "examplePl": "Ten samochód jeździ na olej napędowy.",
+   "level": "A1"
+  },
+  {
+   "id": "it-tra-12",
+   "pl": "stacja benzynowa",
+   "target": "il distributore",
+   "example": "C'è un distributore qui vicino?",
+   "examplePl": "Czy jest tu w pobliżu stacja benzynowa?",
+   "level": "A1"
+  },
+  {
+   "id": "it-tra-13",
+   "pl": "autostrada",
+   "target": "l'autostrada",
+   "example": "Prendiamo l'autostrada.",
+   "examplePl": "Jedźmy autostradą.",
+   "level": "A1"
+  },
+  {
+   "id": "it-tra-14",
+   "pl": "korek uliczny",
+   "target": "l'ingorgo",
+   "example": "C'è un ingorgo sull'autostrada.",
+   "examplePl": "Na autostradzie jest korek.",
+   "level": "A1"
+  },
+  {
+   "id": "it-tra-15",
+   "pl": "opona",
+   "target": "la gomma",
+   "example": "Ho una gomma bucata.",
+   "examplePl": "Mam przebitą oponę.",
+   "level": "A1"
+  },
+  {
+   "id": "it-tra-16",
+   "pl": "wypadek",
+   "target": "l'incidente",
+   "example": "C'è stato un incidente.",
+   "examplePl": "Był wypadek.",
+   "level": "A1"
+  },
+  {
+   "id": "it-tra-17",
+   "pl": "podróż",
+   "target": "il viaggio",
+   "example": "Buon viaggio!",
+   "examplePl": "Szerokiej drogi!",
+   "level": "A1"
+  },
+  {
+   "id": "it-tra-18",
+   "pl": "walizka",
+   "target": "la valigia",
+   "example": "La mia valigia è pesante.",
+   "examplePl": "Moja walizka jest ciężka.",
+   "level": "A1"
+  },
+  {
+   "id": "it-tra-19",
+   "pl": "odjazd",
+   "target": "la partenza",
+   "example": "La partenza è alle otto.",
+   "examplePl": "Odjazd jest o ósmej.",
+   "level": "A1"
+  },
+  {
+   "id": "it-tra-20",
+   "pl": "przyjazd",
+   "target": "l'arrivo",
+   "example": "L'arrivo è previsto alle dieci.",
+   "examplePl": "Przyjazd planowany jest na dziesiątą.",
+   "level": "A1"
+  },
+  {
+   "id": "it-tra-21",
+   "pl": "ciężarówka",
+   "target": "il camion",
+   "example": "Il camion è troppo grande.",
+   "examplePl": "Ciężarówka jest za duża.",
+   "level": "A1"
+  },
+  {
+   "id": "it-tra-22",
+   "pl": "śmieciarka",
+   "target": "il camion della spazzatura",
+   "example": "Il camion della spazzatura passa il martedì.",
+   "examplePl": "Śmieciarka przyjeżdża we wtorek.",
+   "level": "A1"
+  },
+  {
+   "id": "it-prz-01",
+   "pl": "duży",
+   "target": "grande",
+   "example": "La casa è grande.",
+   "examplePl": "Dom jest duży.",
+   "level": "A1"
+  },
+  {
+   "id": "it-prz-02",
+   "pl": "mały",
+   "target": "piccolo",
+   "example": "Una birra piccola.",
+   "examplePl": "Małe piwo.",
+   "level": "A1"
+  },
+  {
+   "id": "it-prz-03",
+   "pl": "dobry",
+   "target": "buono",
+   "example": "Un buon caffè.",
+   "examplePl": "Dobra kawa.",
+   "level": "A1"
+  },
+  {
+   "id": "it-prz-04",
+   "pl": "zły, niedobry",
+   "target": "cattivo",
+   "example": "Il tempo è cattivo.",
+   "examplePl": "Pogoda jest zła.",
+   "level": "A1"
+  },
+  {
+   "id": "it-prz-05",
+   "pl": "piękny",
+   "target": "bello",
+   "example": "Che bella giornata!",
+   "examplePl": "Jaki piękny dzień!",
+   "level": "A1"
+  },
+  {
+   "id": "it-prz-06",
+   "pl": "brzydki",
+   "target": "brutto",
+   "example": "Oggi fa brutto tempo.",
+   "examplePl": "Dzisiaj jest brzydka pogoda.",
+   "level": "A1"
+  },
+  {
+   "id": "it-prz-07",
+   "pl": "nowy",
+   "target": "nuovo",
+   "example": "Ho una macchina nuova.",
+   "examplePl": "Mam nowy samochód.",
+   "level": "A1"
+  },
+  {
+   "id": "it-prz-08",
+   "pl": "stary",
+   "target": "vecchio",
+   "example": "Il camion è vecchio.",
+   "examplePl": "Ciężarówka jest stara.",
+   "level": "A1"
+  },
+  {
+   "id": "it-prz-09",
+   "pl": "młody",
+   "target": "giovane",
+   "example": "Il mio capo è giovane.",
+   "examplePl": "Mój szef jest młody.",
+   "level": "A1"
+  },
+  {
+   "id": "it-prz-10",
+   "pl": "drogi",
+   "target": "caro",
+   "example": "È troppo caro.",
+   "examplePl": "To za drogie.",
+   "level": "A1"
+  },
+  {
+   "id": "it-prz-11",
+   "pl": "tani",
+   "target": "economico",
+   "example": "Questo albergo è economico.",
+   "examplePl": "Ten hotel jest tani.",
+   "level": "A1"
+  },
+  {
+   "id": "it-prz-12",
+   "pl": "gorący, ciepły",
+   "target": "caldo",
+   "example": "Oggi fa caldo.",
+   "examplePl": "Dzisiaj jest gorąco.",
+   "level": "A1"
+  },
+  {
+   "id": "it-prz-13",
+   "pl": "zimny",
+   "target": "freddo",
+   "example": "Oggi fa freddo.",
+   "examplePl": "Dzisiaj jest zimno.",
+   "level": "A1"
+  },
+  {
+   "id": "it-prz-14",
+   "pl": "szybki",
+   "target": "veloce",
+   "example": "Il treno è veloce.",
+   "examplePl": "Pociąg jest szybki.",
+   "level": "A1"
+  },
+  {
+   "id": "it-prz-15",
+   "pl": "powolny",
+   "target": "lento",
+   "example": "Il traffico è lento.",
+   "examplePl": "Ruch jest powolny.",
+   "level": "A1"
+  },
+  {
+   "id": "it-prz-16",
+   "pl": "łatwy",
+   "target": "facile",
+   "example": "L'italiano è facile.",
+   "examplePl": "Włoski jest łatwy.",
+   "level": "A1"
+  },
+  {
+   "id": "it-prz-17",
+   "pl": "trudny",
+   "target": "difficile",
+   "example": "È un lavoro difficile.",
+   "examplePl": "To trudna praca.",
+   "level": "A1"
+  },
+  {
+   "id": "it-prz-18",
+   "pl": "zmęczony",
+   "target": "stanco",
+   "example": "Oggi sono molto stanco.",
+   "examplePl": "Dzisiaj jestem bardzo zmęczony.",
+   "level": "A1"
+  },
+  {
+   "id": "it-prz-19",
+   "pl": "zadowolony",
+   "target": "contento",
+   "example": "Sono contento di vederti.",
+   "examplePl": "Cieszę się, że cię widzę.",
+   "level": "A1"
+  },
+  {
+   "id": "it-prz-20",
+   "pl": "chory",
+   "target": "malato",
+   "example": "Mio figlio è malato.",
+   "examplePl": "Mój syn jest chory.",
+   "level": "A1"
+  },
+  {
+   "id": "it-prz-21",
+   "pl": "wolny, niezajęty",
+   "target": "libero",
+   "example": "Questo posto è libero?",
+   "examplePl": "Czy to miejsce jest wolne?",
+   "level": "A1"
+  },
+  {
+   "id": "it-prz-22",
+   "pl": "zajęty",
+   "target": "occupato",
+   "example": "Il bagno è occupato.",
+   "examplePl": "Łazienka jest zajęta.",
+   "level": "A1"
+  },
+  {
+   "id": "it-prz-23",
+   "pl": "otwarty",
+   "target": "aperto",
+   "example": "Il negozio è aperto.",
+   "examplePl": "Sklep jest otwarty.",
+   "level": "A1"
+  },
+  {
+   "id": "it-prz-24",
+   "pl": "zamknięty",
+   "target": "chiuso",
+   "example": "Il museo è chiuso il lunedì.",
+   "examplePl": "Muzeum jest zamknięte w poniedziałki.",
+   "level": "A1"
+  },
+  {
+   "id": "it-prz-25",
+   "pl": "pełny",
+   "target": "pieno",
+   "example": "Il serbatoio è pieno.",
+   "examplePl": "Bak jest pełny.",
+   "level": "A1"
+  },
+  {
+   "id": "it-prz-26",
+   "pl": "pusty",
+   "target": "vuoto",
+   "example": "Il cassonetto è vuoto.",
+   "examplePl": "Kontener jest pusty.",
+   "level": "A1"
+  },
+  {
+   "id": "it-zak-01",
+   "pl": "ile kosztuje?",
+   "target": "quanto costa?",
+   "example": "Quanto costa questo?",
+   "examplePl": "Ile to kosztuje?",
+   "level": "A1"
+  },
+  {
+   "id": "it-zak-02",
+   "pl": "chciałbym",
+   "target": "vorrei",
+   "example": "Vorrei questo, per favore.",
+   "examplePl": "Chciałbym to, proszę.",
+   "level": "A1"
+  },
+  {
+   "id": "it-zak-03",
+   "pl": "pieniądze",
+   "target": "i soldi",
+   "example": "Non ho soldi.",
+   "examplePl": "Nie mam pieniędzy.",
+   "level": "A1"
+  },
+  {
+   "id": "it-zak-04",
+   "pl": "karta płatnicza",
+   "target": "la carta",
+   "example": "Posso pagare con la carta?",
+   "examplePl": "Czy mogę zapłacić kartą?",
+   "level": "A1"
+  },
+  {
+   "id": "it-zak-05",
+   "pl": "gotówka",
+   "target": "i contanti",
+   "example": "Pago in contanti.",
+   "examplePl": "Płacę gotówką.",
+   "level": "A1"
+  },
+  {
+   "id": "it-zak-06",
+   "pl": "paragon",
+   "target": "lo scontrino",
+   "example": "Ecco lo scontrino.",
+   "examplePl": "Oto paragon.",
+   "level": "A1"
+  },
+  {
+   "id": "it-zak-07",
+   "pl": "kasa",
+   "target": "la cassa",
+   "example": "Si paga alla cassa.",
+   "examplePl": "Płaci się przy kasie.",
+   "level": "A1"
+  },
+  {
+   "id": "it-zak-08",
+   "pl": "zniżka",
+   "target": "lo sconto",
+   "example": "C'è uno sconto?",
+   "examplePl": "Czy jest zniżka?",
+   "level": "A1"
+  },
+  {
+   "id": "it-zak-09",
+   "pl": "rozmiar",
+   "target": "la taglia",
+   "example": "Che taglia porta?",
+   "examplePl": "Jaki rozmiar pan nosi?",
+   "level": "A1"
+  },
+  {
+   "id": "it-zak-10",
+   "pl": "za dużo, zbyt",
+   "target": "troppo",
+   "example": "È troppo grande.",
+   "examplePl": "To jest za duże.",
+   "level": "A1"
+  },
+  {
+   "id": "it-pra-01",
+   "pl": "praca",
+   "target": "il lavoro",
+   "example": "Vado al lavoro alle otto.",
+   "examplePl": "Idę do pracy o ósmej.",
+   "level": "A1"
+  },
+  {
+   "id": "it-pra-02",
+   "pl": "biuro",
+   "target": "l'ufficio",
+   "example": "Sono in ufficio.",
+   "examplePl": "Jestem w biurze.",
+   "level": "A1"
+  },
+  {
+   "id": "it-pra-03",
+   "pl": "szef",
+   "target": "il capo",
+   "example": "Il capo è in riunione.",
+   "examplePl": "Szef jest na spotkaniu.",
+   "level": "A1"
+  },
+  {
+   "id": "it-pra-04",
+   "pl": "spotkanie",
+   "target": "la riunione",
+   "example": "Ho una riunione alle dieci.",
+   "examplePl": "Mam spotkanie o dziesiątej.",
+   "level": "A1"
+  },
+  {
+   "id": "it-pra-05",
+   "pl": "firma",
+   "target": "l'azienda",
+   "example": "Lavoro in una grande azienda.",
+   "examplePl": "Pracuję w dużej firmie.",
+   "level": "A1"
+  },
+  {
+   "id": "it-pra-06",
+   "pl": "pracownik",
+   "target": "il dipendente",
+   "example": "L'azienda ha cento dipendenti.",
+   "examplePl": "Firma ma stu pracowników.",
+   "level": "A1"
+  },
+  {
+   "id": "it-pra-07",
+   "pl": "e-mail",
+   "target": "la mail",
+   "example": "Ti mando una mail.",
+   "examplePl": "Wyślę ci maila.",
+   "level": "A1"
+  },
+  {
+   "id": "it-pra-08",
+   "pl": "komputer",
+   "target": "il computer",
+   "example": "Il computer è lento.",
+   "examplePl": "Komputer jest wolny.",
+   "level": "A1"
+  },
+  {
+   "id": "it-pra-09",
+   "pl": "problem",
+   "target": "il problema",
+   "example": "Nessun problema!",
+   "examplePl": "Żaden problem!",
+   "level": "A1"
+  },
+  {
+   "id": "it-pra-10",
+   "pl": "zmiana w pracy",
+   "target": "il turno",
+   "example": "Oggi faccio il turno di notte.",
+   "examplePl": "Dzisiaj mam nocną zmianę.",
+   "level": "A1"
+  },
+  {
+   "id": "it-pra-11",
+   "pl": "urlop",
+   "target": "le ferie",
+   "example": "Vado in ferie ad agosto.",
+   "examplePl": "W sierpniu idę na urlop.",
+   "level": "A1"
+  },
+  {
+   "id": "it-pra-12",
+   "pl": "odpady",
+   "target": "i rifiuti",
+   "example": "Dove si buttano i rifiuti?",
+   "examplePl": "Gdzie się wyrzuca odpady?",
+   "level": "A1"
+  },
+  {
+   "id": "it-pra-13",
+   "pl": "segregacja odpadów",
+   "target": "la raccolta differenziata",
+   "example": "La raccolta differenziata è obbligatoria.",
+   "examplePl": "Segregacja odpadów jest obowiązkowa.",
+   "level": "A1"
+  }
+ ],
+ "lectures": [
+  {
+   "id": "g01",
+   "title": "1. Wymowa – jak czytać po włosku",
+   "segments": [
+    {
+     "lang": "pl",
+     "text": "Wymowa włoska jest prosta i regularna. Czytamy prawie tak, jak piszemy. Kilka zasad różni się jednak od polskiego.",
+     "pause": 500
+    },
+    {
+     "lang": "pl",
+     "text": "Litera c przed a, o oraz u brzmi jak k.",
+     "pause": 500
+    },
+    {
+     "lang": "it",
+     "text": "casa, come, cuore",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Ale przed e oraz i litera c brzmi jak polskie cz.",
+     "pause": 500
+    },
+    {
+     "lang": "it",
+     "text": "cena, ciao, cinque",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Jeśli chcemy twarde k przed e albo i, piszemy ch.",
+     "pause": 500
+    },
+    {
+     "lang": "it",
+     "text": "che, chiave, chiesa",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Podobnie g: przed e oraz i brzmi jak dż, a gh czytamy jak twarde g.",
+     "pause": 500
+    },
+    {
+     "lang": "it",
+     "text": "gelato, giorno, spaghetti",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Połączenie gn czytamy jak polskie ń.",
+     "pause": 500
+    },
+    {
+     "lang": "it",
+     "text": "bagno, lasagne, signora",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Połączenie gli brzmi podobnie do polskiego li w słowie liść.",
+     "pause": 500
+    },
+    {
+     "lang": "it",
+     "text": "famiglia, figlio, aglio",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Sc przed e oraz i czytamy jak sz.",
+     "pause": 500
+    },
+    {
+     "lang": "it",
+     "text": "pesce, uscita, scienza",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Litery h nie wymawiamy nigdy.",
+     "pause": 500
+    },
+    {
+     "lang": "it",
+     "text": "ho, hanno, hotel",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Bardzo ważne są podwójne spółgłoski: wymawiamy je dłużej. Porównaj.",
+     "pause": 500
+    },
+    {
+     "lang": "it",
+     "text": "pena, penna. caro, carro.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Akcent pada zwykle na przedostatnią sylabę. Jeśli pada na ostatnią, nad samogłoską jest znak akcentu.",
+     "pause": 500
+    },
+    {
+     "lang": "it",
+     "text": "caffè, città, perché",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Teraz powtarzaj za lektorem.",
+     "pause": 500
+    },
+    {
+     "lang": "it",
+     "text": "Buongiorno, signora.",
+     "pause": 3500
+    },
+    {
+     "lang": "it",
+     "text": "La famiglia è in cucina.",
+     "pause": 3500
+    },
+    {
+     "lang": "it",
+     "text": "Ciao, grazie mille!",
+     "pause": 3500
+    },
+    {
+     "lang": "pl",
+     "text": "Koniec wykładu.",
+     "pause": 500
+    }
+   ]
+  },
+  {
+   "id": "g02",
+   "title": "2. Rodzajniki określone",
+   "segments": [
+    {
+     "lang": "pl",
+     "text": "Rodzajniki określone w języku włoskim. Rodzajnik stoi przed rzeczownikiem i zależy od rodzaju, liczby oraz od tego, na jaką literę zaczyna się słowo.",
+     "pause": 500
+    },
+    {
+     "lang": "pl",
+     "text": "Rodzaj męski, przed większością spółgłosek: il.",
+     "pause": 500
+    },
+    {
+     "lang": "it",
+     "text": "il libro, il treno, il lavoro",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "W liczbie mnogiej il zamienia się w i.",
+     "pause": 500
+    },
+    {
+     "lang": "it",
+     "text": "i libri, i treni",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Przed samogłoską używamy l z apostrofem. Przed literą s, po której stoi spółgłoska, oraz przed literą z, używamy lo.",
+     "pause": 500
+    },
+    {
+     "lang": "it",
+     "text": "l'aeroporto, lo studente, lo zaino",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Liczba mnoga dla obu tych form to gli.",
+     "pause": 500
+    },
+    {
+     "lang": "it",
+     "text": "gli aeroporti, gli studenti",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Rodzaj żeński: la, przed samogłoską l z apostrofem, a w liczbie mnogiej le.",
+     "pause": 500
+    },
+    {
+     "lang": "it",
+     "text": "la casa, l'acqua, le case",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Sprawdź się. Jak powiesz: pociągi?",
+     "pause": 3500
+    },
+    {
+     "lang": "it",
+     "text": "i treni",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Domy?",
+     "pause": 3500
+    },
+    {
+     "lang": "it",
+     "text": "le case",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Lotnisko?",
+     "pause": 3500
+    },
+    {
+     "lang": "it",
+     "text": "l'aeroporto",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Koniec wykładu.",
+     "pause": 500
+    }
+   ]
+  },
+  {
+   "id": "g03",
+   "title": "3. Rodzaj i liczba mnoga rzeczowników",
+   "segments": [
+    {
+     "lang": "pl",
+     "text": "Każdy włoski rzeczownik ma rodzaj: męski albo żeński. Najczęściej poznasz go po końcówce.",
+     "pause": 500
+    },
+    {
+     "lang": "pl",
+     "text": "Rzeczowniki zakończone na o są zwykle męskie. W liczbie mnogiej o zmienia się w i.",
+     "pause": 500
+    },
+    {
+     "lang": "it",
+     "text": "un libro, due libri. un treno, due treni.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Rzeczowniki zakończone na a są zwykle żeńskie. W liczbie mnogiej a zmienia się w e.",
+     "pause": 500
+    },
+    {
+     "lang": "it",
+     "text": "una casa, due case. una macchina, due macchine.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Rzeczowniki zakończone na e mogą być męskie albo żeńskie. W liczbie mnogiej e zmienia się w i.",
+     "pause": 500
+    },
+    {
+     "lang": "it",
+     "text": "il padre, i padri. la chiave, le chiavi.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Rzeczowniki z akcentem na końcu i słowa obce się nie zmieniają.",
+     "pause": 500
+    },
+    {
+     "lang": "it",
+     "text": "un caffè, due caffè. un bar, due bar.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Uwaga na słowo problema: kończy się na a, ale jest męskie.",
+     "pause": 500
+    },
+    {
+     "lang": "it",
+     "text": "il problema, i problemi",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Sprawdź się. Jak powiesz: dwa samochody?",
+     "pause": 3500
+    },
+    {
+     "lang": "it",
+     "text": "due macchine",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Dwa klucze?",
+     "pause": 3500
+    },
+    {
+     "lang": "it",
+     "text": "due chiavi",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Trzy kawy?",
+     "pause": 3500
+    },
+    {
+     "lang": "it",
+     "text": "tre caffè",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Koniec wykładu.",
+     "pause": 500
+    }
+   ]
+  },
+  {
+   "id": "g04",
+   "title": "4. Rodzajniki nieokreślone",
+   "segments": [
+    {
+     "lang": "pl",
+     "text": "Rodzajnik nieokreślony odpowiada słowom jakiś albo jeden. Używamy go, gdy mówimy o czymś po raz pierwszy.",
+     "pause": 500
+    },
+    {
+     "lang": "pl",
+     "text": "Rodzaj męski: un.",
+     "pause": 500
+    },
+    {
+     "lang": "it",
+     "text": "un libro, un amico, un treno",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Przed s ze spółgłoską oraz przed z: uno.",
+     "pause": 500
+    },
+    {
+     "lang": "it",
+     "text": "uno studente, uno zaino",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Rodzaj żeński: una.",
+     "pause": 500
+    },
+    {
+     "lang": "it",
+     "text": "una casa, una birra",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "A przed samogłoską w rodzaju żeńskim: un z apostrofem.",
+     "pause": 500
+    },
+    {
+     "lang": "it",
+     "text": "un'amica, un'ora",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Przykładowe zdanie: mam brata i siostrę.",
+     "pause": 500
+    },
+    {
+     "lang": "it",
+     "text": "Ho un fratello e una sorella.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Sprawdź się. Jedno piwo, proszę.",
+     "pause": 3500
+    },
+    {
+     "lang": "it",
+     "text": "Una birra, per favore.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Jeden student.",
+     "pause": 3500
+    },
+    {
+     "lang": "it",
+     "text": "uno studente",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Godzina.",
+     "pause": 3500
+    },
+    {
+     "lang": "it",
+     "text": "un'ora",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Koniec wykładu.",
+     "pause": 500
+    }
+   ]
+  },
+  {
+   "id": "g05",
+   "title": "5. Essere i avere – być i mieć",
+   "segments": [
+    {
+     "lang": "pl",
+     "text": "Dwa najważniejsze czasowniki: essere, czyli być, oraz avere, czyli mieć. Najpierw essere.",
+     "pause": 500
+    },
+    {
+     "lang": "it",
+     "text": "io sono, tu sei, lui è, noi siamo, voi siete, loro sono",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Przykład: jestem zmęczony.",
+     "pause": 500
+    },
+    {
+     "lang": "it",
+     "text": "Sono stanco.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Teraz avere. Uwaga: litery h nie wymawiamy.",
+     "pause": 500
+    },
+    {
+     "lang": "it",
+     "text": "io ho, tu hai, lui ha, noi abbiamo, voi avete, loro hanno",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Przykład: mam samochód.",
+     "pause": 500
+    },
+    {
+     "lang": "it",
+     "text": "Ho una macchina.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Po włosku wiek się ma, a nie jest. Mam trzydzieści lat to:",
+     "pause": 500
+    },
+    {
+     "lang": "it",
+     "text": "Ho trent'anni.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Bardzo przydatne: c'è znaczy jest albo znajduje się, a ci sono znaczy są.",
+     "pause": 500
+    },
+    {
+     "lang": "it",
+     "text": "C'è un bar qui vicino? Ci sono due camere.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Sprawdź się. Jesteśmy w domu.",
+     "pause": 3500
+    },
+    {
+     "lang": "it",
+     "text": "Siamo a casa.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Oni mają czas.",
+     "pause": 3500
+    },
+    {
+     "lang": "it",
+     "text": "Loro hanno tempo.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Czy jest tu apteka?",
+     "pause": 3500
+    },
+    {
+     "lang": "it",
+     "text": "C'è una farmacia qui?",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Koniec wykładu.",
+     "pause": 500
+    }
+   ]
+  },
+  {
+   "id": "g06",
+   "title": "6. Czasowniki regularne na -are",
+   "segments": [
+    {
+     "lang": "pl",
+     "text": "Włoskie czasowniki dzielą się na trzy grupy według końcówki bezokolicznika: are, ere oraz ire. Zacznijmy od największej grupy: are.",
+     "pause": 500
+    },
+    {
+     "lang": "pl",
+     "text": "Weźmy czasownik parlare, czyli mówić. Odcinamy are i dodajemy końcówki.",
+     "pause": 500
+    },
+    {
+     "lang": "it",
+     "text": "io parlo, tu parli, lui parla, noi parliamo, voi parlate, loro parlano",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Zwróć uwagę: w formie oni akcent pada na początek słowa.",
+     "pause": 500
+    },
+    {
+     "lang": "pl",
+     "text": "Zaimki osobowe zwykle pomijamy, bo końcówka już mówi, kto działa.",
+     "pause": 500
+    },
+    {
+     "lang": "it",
+     "text": "Parlo italiano. Lavoriamo insieme.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Tak samo odmieniają się: lavorare, abitare, mangiare, comprare, ascoltare.",
+     "pause": 500
+    },
+    {
+     "lang": "it",
+     "text": "Abito in Polonia. Ascoltiamo la radio.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Sprawdź się. Pracuję w biurze.",
+     "pause": 3500
+    },
+    {
+     "lang": "it",
+     "text": "Lavoro in ufficio.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Mówisz po angielsku?",
+     "pause": 3500
+    },
+    {
+     "lang": "it",
+     "text": "Parli inglese?",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Oni mieszkają w Rzymie.",
+     "pause": 3500
+    },
+    {
+     "lang": "it",
+     "text": "Abitano a Roma.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Koniec wykładu.",
+     "pause": 500
+    }
+   ]
+  },
+  {
+   "id": "g07",
+   "title": "7. Czasowniki na -ere i -ire",
+   "segments": [
+    {
+     "lang": "pl",
+     "text": "Druga grupa to czasowniki na ere, na przykład prendere, czyli brać.",
+     "pause": 500
+    },
+    {
+     "lang": "it",
+     "text": "io prendo, tu prendi, lui prende, noi prendiamo, voi prendete, loro prendono",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Trzecia grupa to czasowniki na ire, na przykład dormire, czyli spać.",
+     "pause": 500
+    },
+    {
+     "lang": "it",
+     "text": "io dormo, tu dormi, lui dorme, noi dormiamo, voi dormite, loro dormono",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Część czasowników na ire dodaje wstawkę isc. Na przykład finire, czyli kończyć.",
+     "pause": 500
+    },
+    {
+     "lang": "it",
+     "text": "io finisco, tu finisci, lui finisce, noi finiamo, voi finite, loro finiscono",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Tak odmieniają się też capire i preferire.",
+     "pause": 500
+    },
+    {
+     "lang": "it",
+     "text": "Capisco. Preferisco il tè.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Sprawdź się. Biorę taksówkę.",
+     "pause": 3500
+    },
+    {
+     "lang": "it",
+     "text": "Prendo un taxi.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Rozumiesz?",
+     "pause": 3500
+    },
+    {
+     "lang": "it",
+     "text": "Capisci?",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Kończymy o piątej.",
+     "pause": 3500
+    },
+    {
+     "lang": "it",
+     "text": "Finiamo alle cinque.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Koniec wykładu.",
+     "pause": 500
+    }
+   ]
+  },
+  {
+   "id": "g08",
+   "title": "8. Przeczenie i pytania",
+   "segments": [
+    {
+     "lang": "pl",
+     "text": "Przeczenie jest bardzo proste: przed czasownikiem stawiamy non.",
+     "pause": 500
+    },
+    {
+     "lang": "it",
+     "text": "Non capisco. Oggi non lavoro.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Włosi chętnie używają podwójnego przeczenia, tak jak my.",
+     "pause": 500
+    },
+    {
+     "lang": "it",
+     "text": "Non bevo mai caffè. Non c'è nessuno.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Pytanie tworzymy samą intonacją. Szyk zdania się nie zmienia. Posłuchaj różnicy.",
+     "pause": 500
+    },
+    {
+     "lang": "it",
+     "text": "Parli italiano. Parli italiano?",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Najważniejsze słowa pytające: che cosa, chi, dove, quando, perché, come, quanto.",
+     "pause": 500
+    },
+    {
+     "lang": "it",
+     "text": "Dove abiti? Quando arrivi? Quanto costa?",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Perché znaczy dlaczego, ale też ponieważ.",
+     "pause": 500
+    },
+    {
+     "lang": "it",
+     "text": "Perché no? Perché sono stanco.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Sprawdź się. Nie mówię po włosku.",
+     "pause": 3500
+    },
+    {
+     "lang": "it",
+     "text": "Non parlo italiano.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Gdzie pracujesz?",
+     "pause": 3500
+    },
+    {
+     "lang": "it",
+     "text": "Dove lavori?",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Dlaczego jesteś zmęczony?",
+     "pause": 3500
+    },
+    {
+     "lang": "it",
+     "text": "Perché sei stanco?",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Koniec wykładu.",
+     "pause": 500
+    }
+   ]
+  },
+  {
+   "id": "g09",
+   "title": "9. Przymiotniki",
+   "segments": [
+    {
+     "lang": "pl",
+     "text": "Przymiotnik zgadza się z rzeczownikiem w rodzaju i liczbie. Zwykle stoi po rzeczowniku.",
+     "pause": 500
+    },
+    {
+     "lang": "pl",
+     "text": "Przymiotniki na o mają cztery formy.",
+     "pause": 500
+    },
+    {
+     "lang": "it",
+     "text": "un ragazzo alto, una ragazza alta, ragazzi alti, ragazze alte",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Przymiotniki na e mają tylko dwie formy: e w liczbie pojedynczej oraz i w mnogiej.",
+     "pause": 500
+    },
+    {
+     "lang": "it",
+     "text": "un uomo gentile, una donna gentile, persone gentili",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Kilka częstych przymiotników stoi przed rzeczownikiem, na przykład bello, buono, grande i piccolo.",
+     "pause": 500
+    },
+    {
+     "lang": "it",
+     "text": "una bella giornata, un buon caffè",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Bardzo to molto. Dom jest bardzo duży.",
+     "pause": 500
+    },
+    {
+     "lang": "it",
+     "text": "La casa è molto grande.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Sprawdź się. Czerwony samochód.",
+     "pause": 3500
+    },
+    {
+     "lang": "it",
+     "text": "una macchina rossa",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Nowe samochody.",
+     "pause": 3500
+    },
+    {
+     "lang": "it",
+     "text": "macchine nuove",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Piękny dzień.",
+     "pause": 3500
+    },
+    {
+     "lang": "it",
+     "text": "una bella giornata",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Koniec wykładu.",
+     "pause": 500
+    }
+   ]
+  },
+  {
+   "id": "g10",
+   "title": "10. Najważniejsze czasowniki nieregularne",
+   "segments": [
+    {
+     "lang": "pl",
+     "text": "Najczęstsze czasowniki są nieregularne, więc warto osłuchać się z nimi jak z piosenką. Andare, czyli iść albo jechać.",
+     "pause": 500
+    },
+    {
+     "lang": "it",
+     "text": "vado, vai, va, andiamo, andate, vanno",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Fare, czyli robić.",
+     "pause": 500
+    },
+    {
+     "lang": "it",
+     "text": "faccio, fai, fa, facciamo, fate, fanno",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Venire, czyli przychodzić.",
+     "pause": 500
+    },
+    {
+     "lang": "it",
+     "text": "vengo, vieni, viene, veniamo, venite, vengono",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Volere, czyli chcieć.",
+     "pause": 500
+    },
+    {
+     "lang": "it",
+     "text": "voglio, vuoi, vuole, vogliamo, volete, vogliono",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Potere, czyli móc.",
+     "pause": 500
+    },
+    {
+     "lang": "it",
+     "text": "posso, puoi, può, possiamo, potete, possono",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Dovere, czyli musieć. Po tych trzech czasownikach stawiamy bezokolicznik.",
+     "pause": 500
+    },
+    {
+     "lang": "it",
+     "text": "devo, devi, deve, dobbiamo, dovete, devono",
+     "pause": 900
+    },
+    {
+     "lang": "it",
+     "text": "Voglio mangiare. Posso entrare? Devo lavorare.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Sprawdź się. Jadę do domu.",
+     "pause": 3500
+    },
+    {
+     "lang": "it",
+     "text": "Vado a casa.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Co robisz?",
+     "pause": 3500
+    },
+    {
+     "lang": "it",
+     "text": "Che cosa fai?",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Muszę iść.",
+     "pause": 3500
+    },
+    {
+     "lang": "it",
+     "text": "Devo andare.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Czy możemy zapłacić kartą?",
+     "pause": 3500
+    },
+    {
+     "lang": "it",
+     "text": "Possiamo pagare con la carta?",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Koniec wykładu.",
+     "pause": 500
+    }
+   ]
+  },
+  {
+   "id": "g11",
+   "title": "11. Mi piace – jak mówić, co lubimy",
+   "segments": [
+    {
+     "lang": "pl",
+     "text": "Po włosku nie mówimy ja lubię, tylko coś mi się podoba: mi piace.",
+     "pause": 500
+    },
+    {
+     "lang": "it",
+     "text": "Mi piace la pizza. Mi piace viaggiare.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Gdy lubimy wiele rzeczy, piace zmienia się w piacciono.",
+     "pause": 500
+    },
+    {
+     "lang": "it",
+     "text": "Mi piacciono i film italiani.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Ti piace to lubisz, gli piace to on lubi, a le piace to ona lubi.",
+     "pause": 500
+    },
+    {
+     "lang": "it",
+     "text": "Ti piace il vino? Le piace il mare.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Przeczenie: non mi piace.",
+     "pause": 500
+    },
+    {
+     "lang": "it",
+     "text": "Non mi piace il caffè freddo.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Sprawdź się. Lubię kawę.",
+     "pause": 3500
+    },
+    {
+     "lang": "it",
+     "text": "Mi piace il caffè.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Lubisz piłkę nożną?",
+     "pause": 3500
+    },
+    {
+     "lang": "it",
+     "text": "Ti piace il calcio?",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Nie lubię korków.",
+     "pause": 3500
+    },
+    {
+     "lang": "it",
+     "text": "Non mi piacciono gli ingorghi.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Koniec wykładu.",
+     "pause": 500
+    }
+   ]
+  },
+  {
+   "id": "g12",
+   "title": "12. Czas przeszły passato prossimo",
+   "segments": [
+    {
+     "lang": "pl",
+     "text": "Passato prossimo to podstawowy czas przeszły. Składa się z dwóch części: czasownika avere albo essere w czasie teraźniejszym oraz imiesłowu.",
+     "pause": 500
+    },
+    {
+     "lang": "pl",
+     "text": "Imiesłów tworzymy tak: are zmienia się w ato, ere w uto, a ire w ito.",
+     "pause": 500
+    },
+    {
+     "lang": "it",
+     "text": "parlare, parlato. avere, avuto. dormire, dormito.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Większość czasowników łączy się z avere.",
+     "pause": 500
+    },
+    {
+     "lang": "it",
+     "text": "Ho mangiato. Abbiamo lavorato tutto il giorno.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Czasowniki ruchu i zmiany stanu, takie jak andare, venire, arrivare i partire, łączą się z essere. Wtedy imiesłów zgadza się z podmiotem.",
+     "pause": 500
+    },
+    {
+     "lang": "it",
+     "text": "Sono andato a Roma. Lei è arrivata ieri.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Częste imiesłowy nieregularne to fatto, detto, preso, visto i scritto.",
+     "pause": 500
+    },
+    {
+     "lang": "it",
+     "text": "Ho fatto la spesa. Hai visto Marco?",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Sprawdź się. Wczoraj pracowałem.",
+     "pause": 3500
+    },
+    {
+     "lang": "it",
+     "text": "Ieri ho lavorato.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Zjedliśmy pizzę.",
+     "pause": 3500
+    },
+    {
+     "lang": "it",
+     "text": "Abbiamo mangiato la pizza.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Ona pojechała do Mediolanu.",
+     "pause": 3500
+    },
+    {
+     "lang": "it",
+     "text": "È andata a Milano.",
+     "pause": 900
+    },
+    {
+     "lang": "pl",
+     "text": "Koniec wykładu.",
+     "pause": 500
+    }
+   ]
+  }
+ ]
+}
