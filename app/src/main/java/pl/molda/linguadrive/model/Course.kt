@@ -13,6 +13,8 @@ data class Card(
     val example: String?,
     val examplePl: String?,
     val level: String?,
+    /** Dodatkowe akceptowane odpowiedzi (np. "3" dla "tre"). */
+    val accept: List<String> = emptyList(),
 )
 
 /** Fragment wykładu: [lang] = "pl" albo kod języka kursu; [pauseMs] = cisza po fragmencie. */
@@ -55,6 +57,8 @@ object Courses {
                 example = o.optText("example"),
                 examplePl = o.optText("examplePl"),
                 level = o.optText("level"),
+                accept = o.optJSONArray("accept")?.let { a -> (0 until a.length()).map { a.getString(it) } }
+                    ?: emptyList(),
             )
         }
 

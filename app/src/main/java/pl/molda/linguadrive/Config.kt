@@ -25,6 +25,12 @@ object Config {
     /** Czy na początku sesji przypominać, co robią przyciski. */
     const val SPEAK_BUTTON_HINT = true
 
+    /** Tryb głosowy: cisza na odpowiedź (mikrofon słucha w tym czasie). */
+    const val VOICE_PAUSE_MS = 8000L
+
+    /** Tryb głosowy: maksymalny czas słuchania odpowiedzi. */
+    const val VOICE_LISTEN_MS = 6500L
+
     const val RATE_PL = 1.0f
     const val RATE_TARGET = 0.9f
 

@@ -546,4 +546,4 @@ P Koniec wykładu.
 
 levels = {k: "A1" for k, _ in T}
 lectures = [parse_lecture(i, t, txt, "it") for i, t, txt in L]
-write("it", "Włoski", "it-IT", parse_cards("it", T, levels), lectures, sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../app/src/main/assets/courses"))
+write("it", "Włoski", "it-IT", add_number_accepts(parse_cards("it", T, levels)), lectures, sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../app/src/main/assets/courses"))

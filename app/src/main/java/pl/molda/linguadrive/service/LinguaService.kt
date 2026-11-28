@@ -1,11 +1,14 @@
 package pl.molda.linguadrive.service
 
 import android.content.Intent
+import android.os.Handler
+import android.os.Looper
 import androidx.media3.common.AudioAttributes
 import androidx.media3.common.C
 import androidx.media3.common.MediaItem
 import androidx.media3.common.MediaMetadata
 import androidx.media3.exoplayer.ExoPlayer
+import androidx.media3.exoplayer.PlayerMessage
 import androidx.media3.session.LibraryResult
 import androidx.media3.session.MediaLibraryService
 import androidx.media3.session.MediaLibraryService.LibraryParams
@@ -24,9 +27,11 @@ import kotlinx.coroutines.guava.future
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withTimeoutOrNull
 import pl.molda.linguadrive.Config
+import pl.molda.linguadrive.Prefs
 import pl.molda.linguadrive.audio.CompositionRegistry
 import pl.molda.linguadrive.audio.LessonBuilder
 import pl.molda.linguadrive.audio.LessonMediaSourceFactory
+import pl.molda.linguadrive.audio.Part
 import pl.molda.linguadrive.model.Card
 import pl.molda.linguadrive.model.Course
 import pl.molda.linguadrive.model.Courses
@@ -34,7 +39,14 @@ import pl.molda.linguadrive.model.Lecture
 import pl.molda.linguadrive.playback.LessonPlayer
 import pl.molda.linguadrive.srs.Rating
 import pl.molda.linguadrive.srs.SrsStore
+import pl.molda.linguadrive.stats.ProgressLog
 import pl.molda.linguadrive.tts.TtsRenderer
+import pl.molda.linguadrive.voice.AnswerChecker
+import pl.molda.linguadrive.voice.MicService
+import pl.molda.linguadrive.voice.VoiceGrader
+import pl.molda.linguadrive.voice.VoiceLog
+import java.util.Locale
+import java.util.concurrent.ConcurrentHashMap
 import kotlin.math.min
 
 /**
@@ -59,12 +71,30 @@ class LinguaService : MediaLibraryService() {
     private var sessionNo = 0
     private var requeueNo = 0
 
+    // ---- tryb głosowy
+    private val handler = Handler(Looper.getMainLooper())
+    private lateinit var voice: VoiceGrader
+    private var voiceMessage: PlayerMessage? = null
+    private var pendingSeek: Runnable? = null
+    private val timings = ConcurrentHashMap<String, CardTiming>()
+
+    /** Gdzie w ścieżce karty kończy się pytanie i zaczyna odpowiedź – do zsynchronizowania mikrofonu. */
+    private data class CardTiming(
+        val promptEndMs: Long,
+        val answerStartMs: Long,
+        val expected: String,
+        val accept: List<String>,
+        val lang: String,
+        val locale: Locale,
+    )
+
     private val playerCallbacks = object : LessonPlayer.Callbacks {
         override fun onGrade(item: MediaItem, rating: Rating) {
             val parts = item.mediaId.substringBefore('#').split("|")
             if (parts.size < 3) return
             val code = parts[1]
             SrsStore.get(this@LinguaService, code).grade(parts[2], rating)
+            ProgressLog.get(this@LinguaService).record(rating)
             session.notifyChildrenChanged(ROOT, Courses.CODES.size, null)
             session.notifyChildrenChanged("course|$code", 2, null)
         }
@@ -80,11 +110,26 @@ class LinguaService : MediaLibraryService() {
                 .build()
             exo.addMediaItem(at, copy)
         }
+
+        override fun onItemStarted(item: MediaItem?) {
+            stopListening()
+            if (item == null || !LessonPlayer.isCard(item) || !voiceActive()) return
+            val key = item.localConfiguration?.uri?.toString() ?: return
+            val timing = timings[key] ?: return
+            voiceMessage = exo.createMessage { _, _ -> startListening(item, timing) }
+                .setLooper(Looper.getMainLooper())
+                .setPosition(exo.currentMediaItemIndex, timing.promptEndMs)
+                .setDeleteAfterDelivery(true)
+                .send()
+        }
+
+        override fun onUserAction() = stopListening()
     }
 
     override fun onCreate() {
         super.onCreate()
         tts = TtsRenderer.get(this)
+        voice = VoiceGrader(this)
         exo = ExoPlayer.Builder(this)
             .setMediaSourceFactory(LessonMediaSourceFactory(this))
             .setAudioAttributes(
@@ -109,6 +154,8 @@ class LinguaService : MediaLibraryService() {
     }
 
     override fun onDestroy() {
+        stopListening()
+        voice.release()
         fillJob?.cancel()
         scope.cancel()
         session.release()
@@ -147,18 +194,24 @@ class LinguaService : MediaLibraryService() {
         }
 
         val newCount = cards.count { srs.isNew(it.id) }
-        val hint = if (Config.SPEAK_BUTTON_HINT) " Dalej znaczy umiem, wstecz znaczy nie umiem." else ""
+        val voiceNow = voiceActive()
+        val hint = when {
+            voiceNow -> " Po sygnale powiedz odpowiedź na głos."
+            Prefs.voiceEnabled(this) -> " Odpowiedzi głosowe są nieaktywne. Włącz je w aplikacji na telefonie."
+            Config.SPEAK_BUTTON_HINT -> " Dalej znaczy umiem, wstecz znaczy nie umiem."
+            else -> ""
+        }
         val intro = spokenItem(
             mediaId = "intro|$code|s$sessionNo",
             text = "${course.name}. Do powtórki ${cards.size - newCount}, nowe $newCount.$hint",
             title = "${course.name} – powtórka",
             subtitle = "${cards.size} kart",
         )
-        val first = cards.take(Config.PRERENDER_FIRST).mapIndexed { i, c -> cardItem(course, c, i, cards.size) }
+        val first = cards.take(Config.PRERENDER_FIRST).mapIndexed { i, c -> cardItem(course, c, i, cards.size, voiceNow) }
 
         launchFill(intro.mediaId) {
             cards.drop(Config.PRERENDER_FIRST).forEachIndexed { j, c ->
-                exo.addMediaItem(cardItem(course, c, j + Config.PRERENDER_FIRST, cards.size))
+                exo.addMediaItem(cardItem(course, c, j + Config.PRERENDER_FIRST, cards.size, voiceNow))
             }
             exo.addMediaItem(
                 spokenItem("end|s$sessionNo", "Koniec powtórki. Dobra robota!", "Koniec powtórki", course.name),
@@ -196,9 +249,21 @@ class LinguaService : MediaLibraryService() {
         }
     }
 
-    private suspend fun cardItem(course: Course, card: Card, index: Int, total: Int): MediaItem {
-        val key = "lesson://card/${course.code}/${card.id}"
-        CompositionRegistry.put(key, LessonBuilder.render(tts, LessonBuilder.cardSpecs(course, card)))
+    private suspend fun cardItem(course: Course, card: Card, index: Int, total: Int, voiceMode: Boolean): MediaItem {
+        val key = "lesson://card/${course.code}/${card.id}" + if (voiceMode) "?v=1" else ""
+        val parts = LessonBuilder.render(tts, LessonBuilder.cardSpecs(course, card, voiceMode))
+        CompositionRegistry.put(key, parts)
+        (parts.firstOrNull() as? Part.Clip)?.let { prompt ->
+            val pause = if (voiceMode) Config.VOICE_PAUSE_MS else Config.ANSWER_PAUSE_MS
+            timings[key] = CardTiming(
+                promptEndMs = prompt.durationMs,
+                answerStartMs = prompt.durationMs + pause,
+                expected = card.target,
+                accept = card.accept,
+                lang = course.code,
+                locale = course.locale,
+            )
+        }
         // Na ekranie celowo nie ma słówka – kierowca ma słuchać, nie czytać.
         return playableQueueItem(
             "card|${course.code}|${card.id}|s$sessionNo", key,
@@ -234,6 +299,67 @@ class LinguaService : MediaLibraryService() {
                     .build(),
             )
             .build()
+
+    // ---------------------------------------------------------------- tryb głosowy
+
+    private fun voiceActive(): Boolean =
+        Prefs.voiceEnabled(this) && MicService.running && voice.isAvailable()
+
+    private fun stopListening() {
+        voiceMessage?.cancel()
+        voiceMessage = null
+        voice.cancel()
+        pendingSeek?.let { handler.removeCallbacks(it) }
+        pendingSeek = null
+    }
+
+    /** Wywoływane dokładnie po zakończeniu pytania – w trakcie ciszy na odpowiedź. */
+    private fun startListening(item: MediaItem, t: CardTiming) {
+        if (exo.currentMediaItem?.mediaId != item.mediaId) return
+        voice.tone(VoiceGrader.Tone.LISTEN)
+        voice.listen(t.locale, Config.VOICE_LISTEN_MS, startDelayMs = 250) { outcome ->
+            if (exo.currentMediaItem?.mediaId != item.mediaId) return@listen
+
+            val verdict: AnswerChecker.Verdict? = when (outcome) {
+                is VoiceGrader.Outcome.Heard -> AnswerChecker.check(t.expected, t.accept, outcome.texts, t.lang)
+                VoiceGrader.Outcome.Silence -> AnswerChecker.Verdict.WRONG
+                is VoiceGrader.Outcome.Failed -> null
+            }
+            when (verdict) {
+                AnswerChecker.Verdict.CORRECT -> {
+                    voice.tone(VoiceGrader.Tone.CORRECT); player.gradeFromVoice(item, Rating.KNOWN)
+                }
+                AnswerChecker.Verdict.CLOSE -> {
+                    voice.tone(VoiceGrader.Tone.CLOSE); player.gradeFromVoice(item, Rating.NONE)
+                }
+                AnswerChecker.Verdict.WRONG -> {
+                    voice.tone(VoiceGrader.Tone.WRONG); player.gradeFromVoice(item, Rating.UNKNOWN)
+                }
+                null -> Unit // błąd rozpoznawania – ocena jak bez trybu głosowego
+            }
+            VoiceLog.post(describe(outcome, verdict, t.expected))
+
+            // Przeskocz resztę ciszy – od razu poprawna odpowiedź (po krótkim sygnale).
+            val seek = Runnable {
+                if (exo.currentMediaItem?.mediaId == item.mediaId && exo.currentPosition < t.answerStartMs) {
+                    exo.seekTo(t.answerStartMs)
+                }
+            }
+            pendingSeek = seek
+            handler.postDelayed(seek, 450)
+        }
+    }
+
+    private fun describe(outcome: VoiceGrader.Outcome, verdict: AnswerChecker.Verdict?, expected: String): String {
+        val heard = (outcome as? VoiceGrader.Outcome.Heard)?.texts?.firstOrNull()
+        val what = heard?.let { "„$it”" } ?: "cisza"
+        return when (verdict) {
+            AnswerChecker.Verdict.CORRECT -> "🎤 $what  ✓ dobrze"
+            AnswerChecker.Verdict.CLOSE -> "🎤 $what  ≈ prawie: $expected"
+            AnswerChecker.Verdict.WRONG -> "🎤 $what  ✗ poprawnie: $expected"
+            null -> "🎤 " + VoiceGrader.describeError((outcome as? VoiceGrader.Outcome.Failed)?.code ?: -1)
+        }
+    }
 
     /** Komendy głosowe typu "Hej Google, puść włoski w LinguaDrive". */
     private fun matchQuery(query: String?): String? {

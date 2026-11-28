@@ -286,103 +286,154 @@
    "id": "it-lic-01",
    "pl": "jeden",
    "target": "uno",
-   "level": "A1"
+   "level": "A1",
+   "accept": [
+    "1"
+   ]
   },
   {
    "id": "it-lic-02",
    "pl": "dwa",
    "target": "due",
-   "level": "A1"
+   "level": "A1",
+   "accept": [
+    "2"
+   ]
   },
   {
    "id": "it-lic-03",
    "pl": "trzy",
    "target": "tre",
-   "level": "A1"
+   "level": "A1",
+   "accept": [
+    "3"
+   ]
   },
   {
    "id": "it-lic-04",
    "pl": "cztery",
    "target": "quattro",
-   "level": "A1"
+   "level": "A1",
+   "accept": [
+    "4"
+   ]
   },
   {
    "id": "it-lic-05",
    "pl": "pięć",
    "target": "cinque",
-   "level": "A1"
+   "level": "A1",
+   "accept": [
+    "5"
+   ]
   },
   {
    "id": "it-lic-06",
    "pl": "sześć",
    "target": "sei",
-   "level": "A1"
+   "level": "A1",
+   "accept": [
+    "6"
+   ]
   },
   {
    "id": "it-lic-07",
    "pl": "siedem",
    "target": "sette",
-   "level": "A1"
+   "level": "A1",
+   "accept": [
+    "7"
+   ]
   },
   {
    "id": "it-lic-08",
    "pl": "osiem",
    "target": "otto",
-   "level": "A1"
+   "level": "A1",
+   "accept": [
+    "8"
+   ]
   },
   {
    "id": "it-lic-09",
    "pl": "dziewięć",
    "target": "nove",
-   "level": "A1"
+   "level": "A1",
+   "accept": [
+    "9"
+   ]
   },
   {
    "id": "it-lic-10",
    "pl": "dziesięć",
    "target": "dieci",
-   "level": "A1"
+   "level": "A1",
+   "accept": [
+    "10"
+   ]
   },
   {
    "id": "it-lic-11",
    "pl": "jedenaście",
    "target": "undici",
-   "level": "A1"
+   "level": "A1",
+   "accept": [
+    "11"
+   ]
   },
   {
    "id": "it-lic-12",
    "pl": "dwanaście",
    "target": "dodici",
-   "level": "A1"
+   "level": "A1",
+   "accept": [
+    "12"
+   ]
   },
   {
    "id": "it-lic-13",
    "pl": "piętnaście",
    "target": "quindici",
-   "level": "A1"
+   "level": "A1",
+   "accept": [
+    "15"
+   ]
   },
   {
    "id": "it-lic-14",
    "pl": "dwadzieścia",
    "target": "venti",
-   "level": "A1"
+   "level": "A1",
+   "accept": [
+    "20"
+   ]
   },
   {
    "id": "it-lic-15",
    "pl": "dwadzieścia jeden",
    "target": "ventuno",
-   "level": "A1"
+   "level": "A1",
+   "accept": [
+    "21"
+   ]
   },
   {
    "id": "it-lic-16",
    "pl": "trzydzieści",
    "target": "trenta",
-   "level": "A1"
+   "level": "A1",
+   "accept": [
+    "30"
+   ]
   },
   {
    "id": "it-lic-17",
    "pl": "pięćdziesiąt",
    "target": "cinquanta",
-   "level": "A1"
+   "level": "A1",
+   "accept": [
+    "50"
+   ]
   },
   {
    "id": "it-lic-18",
@@ -390,13 +441,19 @@
    "target": "cento",
    "example": "Costa cento euro.",
    "examplePl": "Kosztuje sto euro.",
-   "level": "A1"
+   "level": "A1",
+   "accept": [
+    "100"
+   ]
   },
   {
    "id": "it-lic-19",
    "pl": "tysiąc",
    "target": "mille",
-   "level": "A1"
+   "level": "A1",
+   "accept": [
+    "1000"
+   ]
   },
   {
    "id": "it-lic-20",

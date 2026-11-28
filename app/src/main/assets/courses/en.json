@@ -848,7 +848,10 @@
    "target": "a key performance indicator",
    "example": "Fuel consumption is one of our key performance indicators.",
    "examplePl": "Zużycie paliwa to jeden z naszych kluczowych wskaźników.",
-   "level": "B2"
+   "level": "B2",
+   "accept": [
+    "KPI"
+   ]
   },
   {
    "id": "en-neg-14",
@@ -1152,7 +1155,10 @@
    "target": "due diligence",
    "example": "We did our due diligence before signing.",
    "examplePl": "Przed podpisaniem dochowaliśmy należytej staranności.",
-   "level": "C1"
+   "level": "C1",
+   "accept": [
+    "due diligence"
+   ]
   },
   {
    "id": "en-ops-19",

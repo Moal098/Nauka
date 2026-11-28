@@ -31,9 +31,9 @@ object CompositionRegistry {
 object LessonBuilder {
 
     /** Karta: PL -> pauza na odpowiedź -> wersja obca -> przykład -> tłumaczenie przykładu. */
-    fun cardSpecs(course: Course, card: Card): List<PartSpec> = buildList {
+    fun cardSpecs(course: Course, card: Card, voice: Boolean = false): List<PartSpec> = buildList {
         add(PartSpec.Speak(card.pl, Config.POLISH, Config.RATE_PL))
-        add(PartSpec.Pause(Config.ANSWER_PAUSE_MS))
+        add(PartSpec.Pause(if (voice) Config.VOICE_PAUSE_MS else Config.ANSWER_PAUSE_MS))
         add(PartSpec.Speak(card.target, course.locale, Config.RATE_TARGET))
         add(PartSpec.Pause(Config.AFTER_ANSWER_PAUSE_MS))
         card.example?.let {

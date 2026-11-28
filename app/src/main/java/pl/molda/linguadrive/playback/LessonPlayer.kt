@@ -11,6 +11,7 @@ import pl.molda.linguadrive.srs.Rating
  *  - "dalej"  (⏭ na kierownicy / w Android Auto) = UMIEM
  *  - "wstecz" (⏮) = NIE UMIEM -> karta wraca za kilka pozycji
  *  - karta skończyła się sama = brak reakcji (traktowane jak "trudne")
+ * W trybie głosowym ocenę może wystawić rozpoznawanie mowy ([gradeFromVoice]).
  * Dla wykładów i komunikatów przyciski działają normalnie.
  */
 class LessonPlayer(
@@ -21,6 +22,8 @@ class LessonPlayer(
     interface Callbacks {
         fun onGrade(item: MediaItem, rating: Rating)
         fun onRequeue(item: MediaItem)
+        fun onItemStarted(item: MediaItem?) {}
+        fun onUserAction() {}
     }
 
     private val graded = HashSet<String>()
@@ -34,6 +37,7 @@ class LessonPlayer(
                     gradeOnce(previous, Rating.NONE)
                 }
                 lastItem = mediaItem
+                callbacks.onItemStarted(mediaItem)
             }
 
             override fun onPlaybackStateChanged(playbackState: Int) {
@@ -47,12 +51,18 @@ class LessonPlayer(
         lastItem = null
     }
 
+    /** Ocena z rozpoznawania mowy. Nie przewija – po ocenie i tak słychać poprawną odpowiedź. */
+    fun gradeFromVoice(item: MediaItem, rating: Rating) {
+        if (gradeOnce(item, rating) && rating == Rating.UNKNOWN) callbacks.onRequeue(item)
+    }
+
     override fun seekToNext() = handleNext()
     override fun seekToNextMediaItem() = handleNext()
     override fun seekToPrevious() = handlePrevious()
     override fun seekToPreviousMediaItem() = handlePrevious()
 
     private fun handleNext() {
+        callbacks.onUserAction()
         val item = currentMediaItem
         if (item == null || !isCard(item)) {
             super.seekToNextMediaItem()
@@ -63,6 +73,7 @@ class LessonPlayer(
     }
 
     private fun handlePrevious() {
+        callbacks.onUserAction()
         val item = currentMediaItem
         if (item == null || !isCard(item)) {
             super.seekToPrevious()

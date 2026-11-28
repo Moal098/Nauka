@@ -75,6 +75,36 @@ Zasady:
 > Format: jedna linia na słówko: `polski | włoski | krótkie naturalne zdanie po włosku | tłumaczenie zdania`.
 > Rzeczowniki podawaj z rodzajnikiem. Nie powtarzaj słów z listy: [wklej istniejące].
 
+
+## Tryb głosowy – aplikacja sama ocenia odpowiedzi
+
+Włączasz go przełącznikiem **🎤 Odpowiedzi głosowe** w aplikacji na telefonie. Za pierwszym razem trzeba zgodzić się na mikrofon.
+
+Jak to działa przy każdej karcie:
+1. Słyszysz polskie słowo, a potem krótki sygnał.
+2. Mówisz odpowiedź na głos. Masz na to do ok. 6 sekund.
+3. Aplikacja ocenia odpowiedź i daje sygnał:
+   - wysoki dźwięk – dobrze (zapisane jako „umiem”),
+   - podwójny dźwięk – prawie, np. bez rodzajnika albo z innym rodzajnikiem (zapisane jako „trudne”),
+   - niski dźwięk albo cisza – źle (słówko wróci za kilka kart).
+4. Od razu słyszysz poprawną wersję i przykład.
+
+Uwagi:
+- Przyciski ⏭/⏮ nadal działają i mają pierwszeństwo.
+- Ocena jest wyrozumiała: ignoruje akcenty i interpunkcję, toleruje drobne przekłamania rozpoznawania. Krótkie słowa ocenia surowiej, żeby np. *cosa* nie zaliczało się jako *casa*.
+- **Przed jazdą włącz tryb głosowy na telefonie.** Android pozwala uruchomić mikrofon w tle tylko z otwartej aplikacji. Później działa już przy wygaszonym ekranie i w Android Auto, a w powiadomieniach widać „Odpowiedzi głosowe włączone”.
+- Mikrofon słucha wyłącznie w kilkusekundowym oknie na odpowiedź.
+- Rozpoznawaniem zajmuje się usługa mowy Google. Bez internetu działa, jeśli w ustawieniach Google pobrane są języki offline: angielski, włoski, hiszpański.
+- Ostatni wynik rozpoznawania (co aplikacja usłyszała) widać w karcie *Odtwarzacz* na telefonie. Przydaje się do sprawdzenia, czy mikrofon dobrze słyszy w aucie.
+- W Android Auto aplikacja korzysta z mikrofonu telefonu, nie auta. Telefon w uchwycie blisko kierowcy sprawdza się najlepiej.
+
+## Postępy
+
+Ekran główny pokazuje serię dni nauki z rzędu, dzisiejszą liczbę powtórek, trafność z 7 dni, wykres 14 dni oraz pasek postępu przy każdym kursie. Na pasku zielony kolor oznacza opanowane, niebieski – w nauce.
+
+Alternatywne poprawne odpowiedzi możesz dopisać w skryptach treści jako piąte pole wiersza, rozdzielając je średnikiem:
+`kluczowy wskaźnik | a key performance indicator | przykład | tłumaczenie | KPI`
+
 ## 4. Strojenie
 
 Wszystkie parametry są w `Config.kt`: liczba nowych słówek na sesję (10), długość sesji (40),

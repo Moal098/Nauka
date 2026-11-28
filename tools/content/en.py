@@ -45,7 +45,7 @@ obciążenie pracą | a workload | My workload has doubled. | Moje obciążenie 
 zwiększyć skalę | to scale up | We plan to scale up the service. | Planujemy rozszerzyć usługę.
 wdrożyć | to implement | We implemented a new system last year. | W zeszłym roku wdrożyliśmy nowy system.
 usprawnić | to streamline | We need to streamline the process. | Musimy usprawnić ten proces.
-kluczowy wskaźnik efektywności | a key performance indicator | Fuel consumption is one of our key performance indicators. | Zużycie paliwa to jeden z naszych kluczowych wskaźników.
+kluczowy wskaźnik efektywności | a key performance indicator | Fuel consumption is one of our key performance indicators. | Zużycie paliwa to jeden z naszych kluczowych wskaźników. | KPI
 przekroczony budżet | over budget | The project is over budget. | Projekt przekroczył budżet.
 zgodnie z planem, na dobrej drodze | on track | We're on track to finish by May. | Jesteśmy na dobrej drodze, by skończyć do maja.
 informacja zwrotna | feedback | Thanks for your feedback. | Dziękuję za informację zwrotną.
@@ -82,7 +82,7 @@ rozwiązać umowę | to terminate a contract | They terminated the contract earl
 roszczenie | a claim | We filed an insurance claim. | Złożyliśmy roszczenie ubezpieczeniowe.
 odszkodowanie | compensation | They paid compensation for the damage. | Zapłacili odszkodowanie za szkodę.
 faktura korygująca | a credit note | Please issue a credit note. | Proszę wystawić fakturę korygującą.
-należyta staranność | due diligence | We did our due diligence before signing. | Przed podpisaniem dochowaliśmy należytej staranności.
+należyta staranność | due diligence | We did our due diligence before signing. | Przed podpisaniem dochowaliśmy należytej staranności. | due diligence
 wymóg | a requirement | The offer meets all the requirements. | Oferta spełnia wszystkie wymogi.
 """),
 ("ops", """
